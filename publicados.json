@@ -250,6 +250,15 @@
         "data": "2026-11-29",
         "sha256": "f24e9cd05d9f6874331b5226304aeb9e38b3e5a2527eefdf447dd0c8f3c17263",
         "agendado_para": "2026-11-30T08:50"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "f4NMkHvzyWA",
+        "url": "https://youtube.com/shorts/f4NMkHvzyWA",
+        "titulo": "\"Bom, era isso, pessoal\" está matando seu vídeo #shorts",
+        "data": "2026-11-29",
+        "sha256": "45f59fe4616b7369f4994c5410c4a051c7f777ca495346e9a07ac43b409417aa",
+        "agendado_para": "2026-12-01T21:00"
       }
     }
   }
