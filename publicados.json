@@ -241,6 +241,15 @@
         "data": "2026-11-29",
         "sha256": "200702d2472ddd38ca08968bb046706e150aa0cf6ee18c2318cf3ebe3f6f1407",
         "agendado_para": "2026-11-30T09:00"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "86M12AhPD78",
+        "url": "https://youtube.com/shorts/86M12AhPD78",
+        "titulo": "As pessoas não saem no começo do seu vídeo. Saem aqui #shorts",
+        "data": "2026-11-29",
+        "sha256": "f24e9cd05d9f6874331b5226304aeb9e38b3e5a2527eefdf447dd0c8f3c17263",
+        "agendado_para": "2026-11-30T08:50"
       }
     }
   }
