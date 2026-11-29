@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "14a": dict(video="video-14-assistir-ate-o-fim/video-14-final.mp4", palavras="motion/v14/palavras.json",
+                trechos=[(0.0, 29.14)], recorte="1440:860:240:14", capuz="motion/hf/v14/img/v34.jpg",  # "Todo mundo fala do começo..." ... "motivo pra ficar"
+                musica="motion/hf/v14/out/batida.wav", musica_em=60.0,
+                manchete=("NÃO É NO COMEÇO", "QUE ELES SAEM"),
+                saida="video-14-assistir-ate-o-fim/shorts/short-1.mp4"),
+    "14b": dict(video="video-14-assistir-ate-o-fim/video-14-final.mp4", palavras="motion/v14/palavras.json",
+                trechos=[(378.95, 419.43)], recorte="1440:860:240:14", capuz="motion/hf/v14/img/v34.jpg",  # "Sabe quando o vídeo ainda tem dois minutos..." ... "depois de entregar"
+                musica="motion/hf/v14/out/batida.wav", musica_em=350.0,
+                manchete=("\"BOM, ERA ISSO\"", "MATA SEU VÍDEO"),
+                saida="video-14-assistir-ate-o-fim/shorts/short-2.mp4"),
     "13a": dict(video="video-13-video-morre-48h/video-13-final.mp4", palavras="motion/v13/palavras.json",
                 trechos=[(0.0, 36.52)], recorte="1440:860:240:14", capuz="motion/hf/v13/img/v34.jpg",  # "Você posta..." ... "morre em dois dias"
                 musica="motion/hf/v13/out/batida.wav", musica_em=60.0,
