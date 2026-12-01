@@ -270,6 +270,15 @@
         "data": "2026-12-01",
         "sha256": "1433b0160b9f2c5f1c277c8428187dc0d66865463fe4acd7b58ce1ab05b826ce",
         "agendado_para": "2026-12-01T21:00"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "O7XE2h8zi5o",
+        "url": "https://youtube.com/shorts/O7XE2h8zi5o",
+        "titulo": "Canal pequeno tem uma vantagem que canal gigante perdeu #shorts",
+        "data": "2026-12-01",
+        "sha256": "6d25bb6fc2de86e519a0a37a17c58c168ba64d1fb7f1750159cb492b3f5fac6a",
+        "agendado_para": "2026-12-01T20:50"
       }
     }
   }
