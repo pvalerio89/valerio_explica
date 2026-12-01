@@ -279,6 +279,15 @@
         "data": "2026-12-01",
         "sha256": "6d25bb6fc2de86e519a0a37a17c58c168ba64d1fb7f1750159cb492b3f5fac6a",
         "agendado_para": "2026-12-01T20:50"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "spGBe-hcNzo",
+        "url": "https://youtube.com/shorts/spGBe-hcNzo",
+        "titulo": "Pare de terminar o vídeo com \"deixa seu comentário aí\" #shorts",
+        "data": "2026-12-01",
+        "sha256": "18366386f54b6c9b0384e5831e6db31be55f28283dd76ef6a96e37ddbd9b015a",
+        "agendado_para": "2026-12-03T09:00"
       }
     }
   }
