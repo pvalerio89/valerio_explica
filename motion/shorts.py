@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "15a": dict(video="video-15-comentarios/video-15-final.mp4", palavras="motion/v15/palavras.json",
+                trechos=[(0.0, 46.04)], recorte="1440:860:240:14", capuz="motion/hf/v15/img/v34.jpg",  # "Tem uma coisa que canal pequeno..." ... "comunidade"
+                musica="motion/hf/v15/out/batida.wav", musica_em=60.0,
+                manchete=("CANAL PEQUENO", "TEM ESSA VANTAGEM"),
+                saida="video-15-comentarios/shorts/short-1.mp4"),
+    "15b": dict(video="video-15-comentarios/video-15-final.mp4", palavras="motion/v15/palavras.json",
+                trechos=[(126.68, 168.76)], recorte="1440:860:240:14", capuz="motion/hf/v15/img/v34.jpg",  # "Passo número um: pede o comentário..." ... "a pessoa só escolhe"
+                musica="motion/hf/v15/out/batida.wav", musica_em=120.0,
+                manchete=("PARE DE PEDIR", "\"COMENTA AÍ\""),
+                saida="video-15-comentarios/shorts/short-2.mp4"),
     "14a": dict(video="video-14-assistir-ate-o-fim/video-14-final.mp4", palavras="motion/v14/palavras.json",
                 trechos=[(0.0, 29.14)], recorte="1440:860:240:14", capuz="motion/hf/v14/img/v34.jpg",  # "Todo mundo fala do começo..." ... "motivo pra ficar"
                 musica="motion/hf/v14/out/batida.wav", musica_em=60.0,
