@@ -260,6 +260,17 @@
         "sha256": "45f59fe4616b7369f4994c5410c4a051c7f777ca495346e9a07ac43b409417aa",
         "agendado_para": "2026-12-01T21:00"
       }
+    },
+    "video-15-comentarios": {
+      "titulo": "Os comentários podem fazer seu canal crescer (se você fizer isso)",
+      "youtube": {
+        "status": "agendado",
+        "id": "beTO5brHeyY",
+        "url": "https://youtu.be/beTO5brHeyY",
+        "data": "2026-12-01",
+        "sha256": "1433b0160b9f2c5f1c277c8428187dc0d66865463fe4acd7b58ce1ab05b826ce",
+        "agendado_para": "2026-12-01T21:00"
+      }
     }
   }
 }
