@@ -279,6 +279,15 @@
         "data": "2026-12-02",
         "sha256": "4a026f9749abc92846c0258d8b4f0ca13eb46791fb15e8ef1a34e73e5102c699",
         "agendado_para": "2026-12-03T08:50"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "tAPNnxcfymg",
+        "url": "https://youtube.com/shorts/tAPNnxcfymg",
+        "titulo": "O truque da letra pra achar ideias de vídeo #shorts",
+        "data": "2026-12-02",
+        "sha256": "092c4054abe9e33e3c84fb1fb4983866d3e393f9bd4e3172ef8834aa8f396a2e",
+        "agendado_para": "2026-12-04T21:00"
       }
     }
   }
