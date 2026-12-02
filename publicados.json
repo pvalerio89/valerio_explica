@@ -260,6 +260,17 @@
         "sha256": "45f59fe4616b7369f4994c5410c4a051c7f777ca495346e9a07ac43b409417aa",
         "agendado_para": "2026-12-01T21:00"
       }
+    },
+    "video-16-ideias-procuradas": {
+      "titulo": "Como achar ideias de vídeo que as pessoas já estão procurando (5 lugares grátis)",
+      "youtube": {
+        "status": "agendado",
+        "id": "xP_CHchvUMc",
+        "url": "https://youtu.be/xP_CHchvUMc",
+        "data": "2026-12-02",
+        "sha256": "42faceae17d233f0e48edf3a162fb5fd3010f06fd72f6aa3721f650b73cd63ec",
+        "agendado_para": "2026-12-03T09:00"
+      }
     }
   }
 }
