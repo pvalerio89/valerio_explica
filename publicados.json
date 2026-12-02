@@ -270,6 +270,15 @@
         "data": "2026-12-02",
         "sha256": "42faceae17d233f0e48edf3a162fb5fd3010f06fd72f6aa3721f650b73cd63ec",
         "agendado_para": "2026-12-03T09:00"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "bfzzlnaxPLs",
+        "url": "https://youtube.com/shorts/bfzzlnaxPLs",
+        "titulo": "Seu vídeo ficou em 20 views? O problema pode ser a ideia #shorts",
+        "data": "2026-12-02",
+        "sha256": "4a026f9749abc92846c0258d8b4f0ca13eb46791fb15e8ef1a34e73e5102c699",
+        "agendado_para": "2026-12-03T08:50"
       }
     }
   }
