@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "16a": dict(video="video-16-ideias-procuradas/video-16-final.mp4", palavras="motion/v16/palavras.json",
+                trechos=[(0.0, 41.18)], recorte="1440:860:240:14", capuz="motion/hf/v16/img/v34.jpg",  # "Você passa dias fazendo um vídeo..." ... "pra qualquer um ver"
+                musica="motion/hf/v16/out/batida.wav", musica_em=60.0,
+                manchete=("20 VIEWS?", "O PROBLEMA É A IDEIA"),
+                saida="video-16-ideias-procuradas/shorts/short-1.mp4"),
+    "16b": dict(video="video-16-ideias-procuradas/video-16-final.mp4", palavras="motion/v16/palavras.json",
+                trechos=[(174.72, 226.96)], recorte="1440:860:240:14", capuz="motion/hf/v16/img/v34.jpg",  # "Lugar número um: o autocompletar..." ... "o que a pessoa não sabe"
+                musica="motion/hf/v16/out/batida.wav", musica_em=170.0,
+                manchete=("O TRUQUE DA LETRA", "PRA ACHAR IDEIAS"),
+                saida="video-16-ideias-procuradas/shorts/short-2.mp4"),
     "15a": dict(video="video-15-comentarios/video-15-final.mp4", palavras="motion/v15/palavras.json",
                 trechos=[(0.0, 46.04)], recorte="1440:860:240:14", capuz="motion/hf/v15/img/v34.jpg",  # "Tem uma coisa que canal pequeno..." ... "comunidade"
                 musica="motion/hf/v15/out/batida.wav", musica_em=60.0,
