@@ -279,6 +279,15 @@
         "data": "2026-12-03",
         "sha256": "597d82bb67616158a15d66d734699bc97cb7761ae450b9a5f27be30cc0c3e006",
         "agendado_para": "2026-12-04T20:50"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "dqwDkjazOfA",
+        "url": "https://youtube.com/shorts/dqwDkjazOfA",
+        "titulo": "Constância vence intensidade (faz essa conta) #shorts",
+        "data": "2026-12-03",
+        "sha256": "37ab8ab1c6105a8370fc005eb084e97cce2c519c8626327d40bd141be12b5ca0",
+        "agendado_para": "2026-12-06T09:00"
       }
     }
   }
