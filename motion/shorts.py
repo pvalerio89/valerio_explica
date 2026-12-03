@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "17a": dict(video="video-17-frequencia-postar/video-17-final.mp4", palavras="motion/v17/palavras.json",
+                trechos=[(0.0, 33.5)], recorte="1440:860:240:14", capuz="motion/hf/v17/img/v34.jpg",  # "Tem gente que diz..." ... "o número certo pra você"
+                musica="motion/hf/v17/out/batida.wav", musica_em=60.0,
+                manchete=("POSTAR TODO DIA", "PODE MATAR SEU CANAL"),
+                saida="video-17-frequencia-postar/shorts/short-1.mp4"),
+    "17b": dict(video="video-17-frequencia-postar/video-17-final.mp4", palavras="motion/v17/palavras.json",
+                trechos=[(311.47, 370.25)], recorte="1440:860:240:14", capuz="motion/hf/v17/img/v34.jpg",  # "Fator número quatro: a constância..." ... "Sem drama"
+                musica="motion/hf/v17/out/batida.wav", musica_em=300.0,
+                manchete=("CONSTÂNCIA", "VENCE INTENSIDADE"),
+                saida="video-17-frequencia-postar/shorts/short-2.mp4"),
     "16a": dict(video="video-16-ideias-procuradas/video-16-final.mp4", palavras="motion/v16/palavras.json",
                 trechos=[(0.0, 41.18)], recorte="1440:860:240:14", capuz="motion/hf/v16/img/v34.jpg",  # "Você passa dias fazendo um vídeo..." ... "pra qualquer um ver"
                 musica="motion/hf/v16/out/batida.wav", musica_em=60.0,
