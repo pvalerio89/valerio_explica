@@ -270,6 +270,15 @@
         "data": "2026-12-03",
         "sha256": "7237938072f54eb496fe2c0d9ee638265ca7b6607b6cad8b77a16f2e393eb1a6",
         "agendado_para": "2026-12-04T21:00"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "0eCd3uifF_c",
+        "url": "https://youtube.com/shorts/0eCd3uifF_c",
+        "titulo": "Postar todo dia pode matar seu canal #shorts",
+        "data": "2026-12-03",
+        "sha256": "597d82bb67616158a15d66d734699bc97cb7761ae450b9a5f27be30cc0c3e006",
+        "agendado_para": "2026-12-04T20:50"
       }
     }
   }
