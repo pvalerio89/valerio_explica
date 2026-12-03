@@ -260,6 +260,17 @@
         "sha256": "45f59fe4616b7369f4994c5410c4a051c7f777ca495346e9a07ac43b409417aa",
         "agendado_para": "2026-12-01T21:00"
       }
+    },
+    "video-17-frequencia-postar": {
+      "titulo": "Quantas vezes por semana postar no YouTube? (a resposta honesta)",
+      "youtube": {
+        "status": "agendado",
+        "id": "cGKm3bIwC4g",
+        "url": "https://youtu.be/cGKm3bIwC4g",
+        "data": "2026-12-03",
+        "sha256": "7237938072f54eb496fe2c0d9ee638265ca7b6607b6cad8b77a16f2e393eb1a6",
+        "agendado_para": "2026-12-04T21:00"
+      }
     }
   }
 }
