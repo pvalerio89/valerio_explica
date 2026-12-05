@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "18a": dict(video="video-18-ver-o-proximo/video-18-final.mp4", palavras="motion/v18/palavras.json",
+                trechos=[(0.0, 38.26)], recorte="1440:860:240:14", capuz="motion/hf/v18/img/v34.jpg",  # "Conseguir que alguém clique..." ... "volte depois"
+                musica="motion/hf/v18/out/batida.wav", musica_em=60.0,
+                manchete=("ASSISTIU INTEIRO", "E FOI EMBORA"),
+                saida="video-18-ver-o-proximo/shorts/short-1.mp4"),
+    "18b": dict(video="video-18-ver-o-proximo/video-18-final.mp4", palavras="motion/v18/palavras.json",
+                trechos=[(181.55, 231.89)], recorte="1440:860:240:14", capuz="motion/hf/v18/img/v34.jpg",  # "Ferramenta número dois: a tela final..." ... "costumam bastar"
+                musica="motion/hf/v18/out/batida.wav", musica_em=170.0,
+                manchete=("TELA FINAL:", "VOCÊ USA ERRADO"),
+                saida="video-18-ver-o-proximo/shorts/short-2.mp4"),
     "17a": dict(video="video-17-frequencia-postar/video-17-final.mp4", palavras="motion/v17/palavras.json",
                 trechos=[(0.0, 33.5)], recorte="1440:860:240:14", capuz="motion/hf/v17/img/v34.jpg",  # "Tem gente que diz..." ... "o número certo pra você"
                 musica="motion/hf/v17/out/batida.wav", musica_em=60.0,
