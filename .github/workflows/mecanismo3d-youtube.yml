@@ -1,0 +1,56 @@
+# Canal Mecanismo 3D: envia um Short da Release de rascunho "mecanismo3d-<video>" ao YouTube.
+# 1) Rode com "endereco" vazio: o resumo mostra o link de autorização (entre com a conta do Mecanismo 3D).
+# 2) A página final "não abre" (127.0.0.1): rode de novo colando o endereço inteiro. Nenhum token é salvo nem impresso.
+name: Mecanismo 3D - Enviar ao YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Pasta em mecanismo3d/ (ex.: pc-gamer)"
+        required: true
+        default: pc-gamer
+        type: string
+      endereco:
+        description: "Endereço 127.0.0.1 depois do login (vazio = pegar o link)"
+        required: false
+        type: string
+      privacidade:
+        description: "publico ou privado"
+        required: true
+        default: privado
+        type: choice
+        options: [publico, privado]
+
+permissions:
+  contents: read
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      VIDEO: ${{ inputs.video }}
+      ENDERECO: ${{ inputs.endereco }}
+      PRIV: ${{ inputs.privacidade }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Link de autorização
+        if: ${{ inputs.endereco == '' }}
+        run: |
+          { echo "### Abra e autorize com a conta do Mecanismo 3D"; echo; python mecanismo3d/youtube_mecanismo3d.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Baixar e enviar
+        if: ${{ inputs.endereco != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "::add-mask::$ENDERECO"
+          mkdir -p baixado
+          gh release download "mecanismo3d-$VIDEO" --dir baixado --pattern '*.mp4'
+          MP4=$(ls baixado/*.mp4 | head -1)
+          python mecanismo3d/youtube_mecanismo3d.py enviar "$ENDERECO" "mecanismo3d/$VIDEO" "$MP4" "$PRIV" | tee -a "$GITHUB_STEP_SUMMARY"
