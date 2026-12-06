@@ -308,6 +308,15 @@
         "data": "2026-12-06",
         "sha256": "2e5bea2bd84aca1a97969b969b78d16872f0c5b358ebe56c1fff3741d25c36e9",
         "agendado_para": "2026-12-06T21:20"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "kOaFIpMHDbg",
+        "url": "https://youtube.com/shorts/kOaFIpMHDbg",
+        "titulo": "Você está usando a tela final errado #shorts",
+        "data": "2026-12-06",
+        "sha256": "eabcfd6170bc809fea1e0d83f89f65814ef1f0e62487c2877836dfae38e1cd92",
+        "agendado_para": "2026-12-07T21:00"
       }
     }
   }
