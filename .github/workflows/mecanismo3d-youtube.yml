@@ -1,4 +1,5 @@
-# Canal Mecanismo 3D: envia um Short da Release de rascunho "mecanismo3d-<video>" ao YouTube.
+# Canal Mecanismo 3D: envia ao YouTube o Short guardado na branch temporária "mecanismo3d-video"
+# (mecanismo3d/<video>/video.mp4). Apague a branch depois de postar.
 # 1) Rode com "endereco" vazio: o resumo mostra o link de autorização (entre com a conta do Mecanismo 3D).
 # 2) A página final "não abre" (127.0.0.1): rode de novo colando o endereço inteiro. Nenhum token é salvo nem impresso.
 name: Mecanismo 3D - Enviar ao YouTube
@@ -46,11 +47,10 @@ jobs:
           { echo "### Abra e autorize com a conta do Mecanismo 3D"; echo; python mecanismo3d/youtube_mecanismo3d.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Baixar e enviar
         if: ${{ inputs.endereco != '' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           echo "::add-mask::$ENDERECO"
-          mkdir -p baixado
-          gh release download "mecanismo3d-$VIDEO" --dir baixado --pattern '*.mp4'
-          MP4=$(ls baixado/*.mp4 | head -1)
+          git fetch --depth 1 origin mecanismo3d-video
+          git checkout FETCH_HEAD -- "mecanismo3d/$VIDEO/video.mp4"
+          MP4="mecanismo3d/$VIDEO/video.mp4"
+          echo "Arquivo: $MP4 ($(du -h "$MP4" | cut -f1))"
           python mecanismo3d/youtube_mecanismo3d.py enviar "$ENDERECO" "mecanismo3d/$VIDEO" "$MP4" "$PRIV" | tee -a "$GITHUB_STEP_SUMMARY"
