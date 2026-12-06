@@ -289,6 +289,17 @@
         "sha256": "092c4054abe9e33e3c84fb1fb4983866d3e393f9bd4e3172ef8834aa8f396a2e",
         "agendado_para": "2026-12-04T21:00"
       }
+    },
+    "video-18-ver-o-proximo": {
+      "titulo": "Como fazer a pessoa assistir mais de um vídeo seu (5 ferramentas grátis do YouTube)",
+      "youtube": {
+        "status": "agendado",
+        "id": "aDMX8zFq0FQ",
+        "url": "https://youtu.be/aDMX8zFq0FQ",
+        "data": "2026-12-06",
+        "sha256": "39900c0da9da771b12c0e58012068033b586af3dd629e210c5d56912a36de0f2",
+        "agendado_para": "2026-12-06T21:30"
+      }
     }
   }
 }
