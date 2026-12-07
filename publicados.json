@@ -328,6 +328,15 @@
         "data": "2026-12-07",
         "sha256": "ebe5165c541b7cc45f86a1a8b4068eb0014e9818327503c08db42ea57a6fb4ee",
         "agendado_para": "2026-12-08T09:30"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "PPbqh2Dt6OU",
+        "url": "https://youtube.com/shorts/PPbqh2Dt6OU",
+        "titulo": "Todo mundo reconhece vídeo de IA em 2 segundos #shorts",
+        "data": "2026-12-07",
+        "sha256": "7ae1baab367f0df2b10e5529641723e336ad9d96d4ec32e6e7e7924fdffd7ecc",
+        "agendado_para": "2026-12-08T09:20"
       }
     }
   }
