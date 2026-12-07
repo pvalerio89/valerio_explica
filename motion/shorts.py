@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "19a": dict(video="video-19-ia-sem-cara-de-ia/video-19-final.mp4", palavras="motion/v19/palavras.json",
+                trechos=[(0.0, 42.14)], recorte="1440:860:240:14", capuz="motion/hf/v19/img/v34.jpg",  # "Nunca foi tão fácil..." ... "animação de verdade"
+                musica="motion/hf/v19/out/batida.wav", musica_em=60.0,
+                manchete=("VÍDEO COM", "CARA DE IA?"),
+                saida="video-19-ia-sem-cara-de-ia/shorts/short-1.mp4"),
+    "19b": dict(video="video-19-ia-sem-cara-de-ia/video-19-final.mp4", palavras="motion/v19/palavras.json",
+                trechos=[(278.21, 305.09)], recorte="1440:860:240:14", capuz="motion/hf/v19/img/v34.jpg",  # "Passo número três..." ... "menos genérico fica"
+                musica="motion/hf/v19/out/batida.wav", musica_em=200.0,
+                manchete=("PARE DE PEDIR", "\"CENA BONITA\""),
+                saida="video-19-ia-sem-cara-de-ia/shorts/short-2.mp4"),
     "18a": dict(video="video-18-ver-o-proximo/video-18-final.mp4", palavras="motion/v18/palavras.json",
                 trechos=[(0.0, 38.26)], recorte="1440:860:240:14", capuz="motion/hf/v18/img/v34.jpg",  # "Conseguir que alguém clique..." ... "volte depois"
                 musica="motion/hf/v18/out/batida.wav", musica_em=60.0,
