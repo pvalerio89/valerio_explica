@@ -87,7 +87,7 @@ def link():
     (cid,) = env("YT_CLIENT_ID")
     print("https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
         "client_id": cid, "redirect_uri": REDIRECT, "response_type": "code", "scope": ESCOPOS,
-        "access_type": "offline", "prompt": "consent", "state": "valerioexplica"}))
+        "access_type": "offline", "prompt": "consent select_account", "state": "valerioexplica"}))
 
 
 def trocar(endereco):
@@ -102,6 +102,11 @@ def trocar(endereco):
         sys.exit(f"ERRO na troca do código (HTTP {e.code}): {e.read().decode(errors='replace')[:300]}")
     if "refresh_token" not in r:
         sys.exit("O Google não devolveu o token de longa duração. Gere o link de novo e autorize outra vez.")
+    meu = json.load(urllib.request.urlopen(urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+        headers={"Authorization": f"Bearer {r['access_token']}"}), timeout=30)).get("items", [])
+    if [c["id"] for c in meu] != [CANAL_CERTO]:
+        sys.exit("PARADO: essa autorização é de OUTRO canal. Gere o link de novo e, na tela do Google, escolha o canal Valerio Explica. Nada foi guardado.")
     # repositório público: o token nunca aparece no log; vai cifrado para automacao/yt-token.enc
     open(TOKEN_ARQ, "w").write(cifrar(r["refresh_token"], cs) + "\n")
     print("OK: token novo guardado (cifrado) em automacao/yt-token.enc. Não precisa mexer nos Secrets.")
