@@ -318,6 +318,17 @@
         "sha256": "eabcfd6170bc809fea1e0d83f89f65814ef1f0e62487c2877836dfae38e1cd92",
         "agendado_para": "2026-12-07T21:00"
       }
+    },
+    "video-19-ia-sem-cara-de-ia": {
+      "titulo": "Vídeo com cara de IA não cresce: o jeito de usar IA que deixa seu vídeo profissional",
+      "youtube": {
+        "status": "agendado",
+        "id": "_-2OH6EQM4o",
+        "url": "https://youtu.be/_-2OH6EQM4o",
+        "data": "2026-12-07",
+        "sha256": "ebe5165c541b7cc45f86a1a8b4068eb0014e9818327503c08db42ea57a6fb4ee",
+        "agendado_para": "2026-12-08T09:30"
+      }
     }
   }
 }
