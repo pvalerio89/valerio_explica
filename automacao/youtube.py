@@ -28,6 +28,7 @@ def env(*nomes):
     return [os.environ[n] for n in nomes]
 
 
+CANAL_CERTO = "UCpt3lpOipp-lWumvdIUD9jg"
 TOKEN_ARQ = os.path.join(RAIZ, "automacao", "yt-token.enc")
 
 
@@ -176,6 +177,12 @@ def enviar(pasta_arg, mp4, publico=False, agendar=None, short=None):
     meta = {"snippet": {"title": titulo, "description": descricao, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"}, "status": status}
     tk = token()
+    # trava: só envia se o token for do canal Valerio Explica (em 06/12 um token de outro canal fez os envios caírem lá)
+    meu = json.load(urllib.request.urlopen(urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+        headers={"Authorization": f"Bearer {tk}"}), timeout=30)).get("items", [])
+    if [c["id"] for c in meu] != [CANAL_CERTO]:
+        sys.exit("PARADO: o token do YouTube não é do canal Valerio Explica. Rode 'Autorizar YouTube' e escolha o canal certo. Nada foi enviado.")
     tam = os.path.getsize(mp4)
     req = urllib.request.Request(
         f"{API_UP}/videos?uploadType=resumable&part=snippet,status", data=json.dumps(meta).encode(),
