@@ -1,0 +1,20 @@
+TÍTULO
+Vídeo com cara de IA não cresce: o jeito de usar IA que deixa seu vídeo profissional
+
+Outras opções:
+- Pare de gerar vídeo pronto com IA: faça a IA trabalhar pra você do jeito certo
+- Animação profissional com IA sem saber animar (o método que quase ninguém usa)
+
+DESCRIÇÃO
+Boa parte dos vídeos feitos com IA tem a mesma cara: mãos estranhas, objetos que mudam de forma, brilho artificial. Neste vídeo: um jeito diferente de usar IA, como assistente que monta a cena com você num programa de animação (como o Blender, que é grátis), em 5 passos. E no final, os cuidados que quase ninguém conta, incluindo a regra do YouTube sobre conteúdo alterado ou sintético.
+
+Os 5 passos
+1. A IA como assistente, não como câmera
+2. Referência visual primeiro
+3. Pedir com linguagem de cinema
+4. Lista de cenas em lote
+5. Testar um quadro antes do render
+
+Me conta nos comentários: você já usa IA nos seus vídeos? Pra quê?
+
+#youtube #crescernoyoutube #ia #inteligenciaartificial #blender
