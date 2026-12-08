@@ -292,7 +292,7 @@
     },
     "video-18-ver-o-proximo": {
       "titulo": "Como fazer a pessoa assistir mais de um vídeo seu (5 ferramentas grátis do YouTube)",
-      "youtube": {
+      "youtube-outro-canal-privado": {
         "status": "agendado",
         "id": "aDMX8zFq0FQ",
         "url": "https://youtu.be/aDMX8zFq0FQ",
@@ -300,7 +300,7 @@
         "sha256": "39900c0da9da771b12c0e58012068033b586af3dd629e210c5d56912a36de0f2",
         "agendado_para": "2026-12-06T21:30"
       },
-      "short-1": {
+      "short-1-outro-canal-privado": {
         "status": "agendado",
         "id": "R4Ww0uPZlHc",
         "url": "https://youtube.com/shorts/R4Ww0uPZlHc",
@@ -309,7 +309,7 @@
         "sha256": "2e5bea2bd84aca1a97969b969b78d16872f0c5b358ebe56c1fff3741d25c36e9",
         "agendado_para": "2026-12-06T21:20"
       },
-      "short-2": {
+      "short-2-outro-canal-privado": {
         "status": "agendado",
         "id": "kOaFIpMHDbg",
         "url": "https://youtube.com/shorts/kOaFIpMHDbg",
@@ -321,7 +321,7 @@
     },
     "video-19-ia-sem-cara-de-ia": {
       "titulo": "Vídeo com cara de IA não cresce: o jeito de usar IA que deixa seu vídeo profissional",
-      "youtube": {
+      "youtube-outro-canal-privado": {
         "status": "agendado",
         "id": "_-2OH6EQM4o",
         "url": "https://youtu.be/_-2OH6EQM4o",
@@ -329,7 +329,7 @@
         "sha256": "ebe5165c541b7cc45f86a1a8b4068eb0014e9818327503c08db42ea57a6fb4ee",
         "agendado_para": "2026-12-08T09:30"
       },
-      "short-1": {
+      "short-1-outro-canal-privado": {
         "status": "agendado",
         "id": "PPbqh2Dt6OU",
         "url": "https://youtube.com/shorts/PPbqh2Dt6OU",
@@ -338,7 +338,7 @@
         "sha256": "7ae1baab367f0df2b10e5529641723e336ad9d96d4ec32e6e7e7924fdffd7ecc",
         "agendado_para": "2026-12-08T09:20"
       },
-      "short-2": {
+      "short-2-outro-canal-privado": {
         "status": "agendado",
         "id": "zVH1tVoe2yA",
         "url": "https://youtube.com/shorts/zVH1tVoe2yA",
