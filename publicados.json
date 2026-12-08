@@ -317,6 +317,14 @@
         "data": "2026-12-06",
         "sha256": "eabcfd6170bc809fea1e0d83f89f65814ef1f0e62487c2877836dfae38e1cd92",
         "agendado_para": "2026-12-07T21:00"
+      },
+      "youtube": {
+        "status": "agendado",
+        "id": "jjg-pYNByCo",
+        "url": "https://youtu.be/jjg-pYNByCo",
+        "data": "2026-12-08",
+        "sha256": "39900c0da9da771b12c0e58012068033b586af3dd629e210c5d56912a36de0f2",
+        "agendado_para": "2026-12-08T21:30"
       }
     },
     "video-19-ia-sem-cara-de-ia": {
