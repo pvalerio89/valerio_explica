@@ -325,6 +325,15 @@
         "data": "2026-12-08",
         "sha256": "39900c0da9da771b12c0e58012068033b586af3dd629e210c5d56912a36de0f2",
         "agendado_para": "2026-12-08T21:30"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "6J1ezJA0PaQ",
+        "url": "https://youtube.com/shorts/6J1ezJA0PaQ",
+        "titulo": "Ele assistiu seu vídeo inteiro... e foi embora #shorts",
+        "data": "2026-12-08",
+        "sha256": "2e5bea2bd84aca1a97969b969b78d16872f0c5b358ebe56c1fff3741d25c36e9",
+        "agendado_para": "2026-12-08T21:20"
       }
     },
     "video-19-ia-sem-cara-de-ia": {
