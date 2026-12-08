@@ -2,7 +2,7 @@ name: Checar canal
 on:
   push:
     branches: [checar-canal]
-    paths: [automacao/checar_canal.py, .github/workflows/checar-canal.yml]
+    paths: [automacao/privar_outro_canal.py, automacao/checar_canal.py, .github/workflows/checar-canal.yml]
 permissions:
   contents: read
 jobs:
@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python automacao/checar_canal.py
+      - run: python automacao/privar_outro_canal.py && python automacao/checar_canal.py
         env:
           YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
