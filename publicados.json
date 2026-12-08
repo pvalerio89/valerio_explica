@@ -372,6 +372,14 @@
         "data": "2026-12-07",
         "sha256": "5bb1dff2931be9c8aa979773b072a13fc513d0627c3e9fe25b00aeb0e240e29c",
         "agendado_para": "2026-12-09T21:00"
+      },
+      "youtube": {
+        "status": "agendado",
+        "id": "fg0-aDnSl50",
+        "url": "https://youtu.be/fg0-aDnSl50",
+        "data": "2026-12-08",
+        "sha256": "ebe5165c541b7cc45f86a1a8b4068eb0014e9818327503c08db42ea57a6fb4ee",
+        "agendado_para": "2026-12-09T21:30"
       }
     }
   }
