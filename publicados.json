@@ -418,6 +418,15 @@
         "data": "2026-12-10",
         "sha256": "435f752c629c3dc0d411d99ef91f18f55132a94db193987a6f2624c34473f858",
         "agendado_para": "2026-12-11T09:20"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "cQGztSvIt0I",
+        "url": "https://youtube.com/shorts/cQGztSvIt0I",
+        "titulo": "Tag não é o segredo do YouTube #shorts",
+        "data": "2026-12-10",
+        "sha256": "4c2ebb24fd4f4a1090f960fc5625e166bdf453ee023b2f69a354f83de6aba01b",
+        "agendado_para": "2026-12-12T21:00"
       }
     }
   }
