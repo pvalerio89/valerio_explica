@@ -399,6 +399,17 @@
         "sha256": "5bb1dff2931be9c8aa979773b072a13fc513d0627c3e9fe25b00aeb0e240e29c",
         "agendado_para": "2026-12-10T21:00"
       }
+    },
+    "video-20-palavra-certa": {
+      "titulo": "O YouTube não sabe sobre o que é o seu vídeo: 6 lugares pra colocar a palavra certa",
+      "youtube": {
+        "status": "agendado",
+        "id": "giey1hbJmiU",
+        "url": "https://youtu.be/giey1hbJmiU",
+        "data": "2026-12-10",
+        "sha256": "181de304fee58e8112c2abbf3bae520b62d17d1c5700b91d5b7e7ca74eaeed35",
+        "agendado_para": "2026-12-11T09:30"
+      }
     }
   }
 }
