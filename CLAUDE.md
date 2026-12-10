@@ -17,6 +17,11 @@ Canal **Valerio Explica** (@ValerioExplica, ID `UCpt3lpOipp-lWumvdIUD9jg`) sobre
 - `render.mjs` aceita `CHROME=<caminho>` (e `CHROME_NO_SANDBOX=1` no Linux) para rodar fora do PC.
 
 ## Regras principais
+- **ÂNGULO DO CANAL (desde 10/dez/2026, diagnóstico aprovado pelo Patrick):** o canal é "o experimento": um canal feito 100% com IA, do zero, mostrando tudo (números reais do Studio, o que deu certo e errado, processo, custos). Dicas sempre amarradas ao experimento ("testamos X no canal, olha o que aconteceu"), nada de lista genérica tipo "7 erros"/"6 truques". Temas que funcionam: dinheiro, IA, opinião forte. Só usar números reais do canal (nunca inventar). Antes de produzir, conferir se o tema tem vídeos recentes bombando no nicho.
+- **CADÊNCIA (desde 10/dez/2026, substitui o "1 a cada 36 h"):** 3 longos por semana, **terça, quinta e sábado às 12:00 (Brasília)**. Shorts: 2–3 por semana nos dias SEM longo (seg/qua/sex 12:00), 25–40% dos envios, opinião forte que funciona sozinha (não só corte do longo), frase forte nos 2 primeiros segundos, "Vídeo relacionado" = longo.
+- **Títulos:** promessa concreta, número real, de preferência a experiência do canal ("Postamos a cada 36 horas por 1 mês: valeu a pena?"). Evitar título com cara de aula.
+- **Thumbs (reforço 10/dez):** capuz GRANDE com emoção forte (como a dos 15 nichos chatos), 3–4 palavras que COMPLETAM o título (não repetem), objeto que conta a história (dinheiro, gráfico, print do Studio). Evitar fundo roxo escuro com personagem apagado.
+- **Comentários:** fixar um comentário com pergunta simples em cada vídeo.
 - Voz oficial: Gemini **Sadaltager**, estilo "youtuber brasileiro explicando um segredo". Grátis = 10 pedidos/dia (renova às 5h de Brasília) → narrar em blocos grandes; o Gemini às vezes dá 503 (o script tenta de novo e o workflow guarda os blocos prontos na Release).
 - **Duração (desde 04/nov/2026): vídeos longos com 8 minutos ou mais** (cerca de 1.300+ palavras de narração; planejar 9–10 blocos, respeitando a cota de 10 vozes/dia).
 - **Sem gancho pro próximo vídeo (desde 09/nov/2026):** o fim do vídeo não promete nem anuncia o próximo vídeo (nada de "no próximo vídeo eu mostro..."); fechar com resumo + inscrição. Também não citar que "o vídeo anterior prometeu este".

@@ -16,7 +16,7 @@ import base64, datetime, glob, hashlib, hmac, json, os, re, sys, urllib.error, u
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRO = os.path.join(RAIZ, "publicados.json")
 API_UP = "https://www.googleapis.com/upload/youtube/v3"
-ESCOPOS = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
+ESCOPOS = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly"
 REDIRECT = "http://127.0.0.1:8765"
 TAGS_FIXAS = ["youtube", "como crescer no youtube", "monetização", "dicas para youtubers", "valerio explica"]
 
