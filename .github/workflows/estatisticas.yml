@@ -1,0 +1,27 @@
+# Só leitura: números públicos do canal e de canais do mesmo nicho (análise de 10/12/2026).
+name: Estatisticas do canal
+on:
+  push:
+    branches: [estatisticas]
+    paths: [".github/workflows/estatisticas.yml", "automacao/estatisticas.py"]
+permissions:
+  contents: write
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ler números
+        env:
+          YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python automacao/estatisticas.py
+      - name: Guardar na branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add saida/estatisticas.json && git commit -m "estatisticas $(date -u +%F)" && git push
