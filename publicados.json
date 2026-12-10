@@ -409,6 +409,15 @@
         "data": "2026-12-10",
         "sha256": "181de304fee58e8112c2abbf3bae520b62d17d1c5700b91d5b7e7ca74eaeed35",
         "agendado_para": "2026-12-11T09:30"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "EOylV2z7MX8",
+        "url": "https://youtube.com/shorts/EOylV2z7MX8",
+        "titulo": "Seu vídeo não aparece na busca? O motivo pode ser esse #shorts",
+        "data": "2026-12-10",
+        "sha256": "435f752c629c3dc0d411d99ef91f18f55132a94db193987a6f2624c34473f858",
+        "agendado_para": "2026-12-11T09:20"
       }
     }
   }
