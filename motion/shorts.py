@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "20a": dict(video="video-20-palavra-certa/video-20-final.mp4", palavras="motion/v20/palavras.json",
+                trechos=[(0.0, 37.44)], recorte="1440:860:240:14", capuz="motion/hf/v20/img/v34.jpg",  # "Você grava, edita..." ... "nos lugares certos"
+                musica="motion/hf/v20/out/batida.wav", musica_em=60.0,
+                manchete=("SEU VÍDEO NÃO", "APARECE NA BUSCA?"),
+                saida="video-20-palavra-certa/shorts/short-1.mp4"),
+    "20b": dict(video="video-20-palavra-certa/video-20-final.mp4", palavras="motion/v20/palavras.json",
+                trechos=[(406.9, 434.84)], recorte="1440:860:240:14", capuz="motion/hf/v20/img/v34.jpg",  # "E o lugar número seis..." ... "segue a vida"
+                musica="motion/hf/v20/out/batida.wav", musica_em=200.0,
+                manchete=("TAG NÃO É", "O SEGREDO"),
+                saida="video-20-palavra-certa/shorts/short-2.mp4"),
     "19a": dict(video="video-19-ia-sem-cara-de-ia/video-19-final.mp4", palavras="motion/v19/palavras.json",
                 trechos=[(0.0, 42.14)], recorte="1440:860:240:14", capuz="motion/hf/v19/img/v34.jpg",  # "Nunca foi tão fácil..." ... "animação de verdade"
                 musica="motion/hf/v19/out/batida.wav", musica_em=60.0,
