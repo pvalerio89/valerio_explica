@@ -447,6 +447,15 @@
         "data": "2026-12-11",
         "sha256": "ee88a73518716dbe2011888e8954b0db847254a1e877ab9b976651c7ed87d2a6",
         "agendado_para": "2026-12-14T12:00"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "l4wElBTdfts",
+        "url": "https://youtube.com/shorts/l4wElBTdfts",
+        "titulo": "43 dias de canal feito com IA: 35 inscritos #shorts",
+        "data": "2026-12-11",
+        "sha256": "5453b766fb2b02e0592f67e0cfe8215d6735c9404950dd011cdb6aba12ca8d0a",
+        "agendado_para": "2026-12-16T12:00"
       }
     }
   }
