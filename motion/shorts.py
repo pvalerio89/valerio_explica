@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "21a": dict(video="video-21-experimento/video-21-final.mp4", palavras="motion/v21/palavras.json",
+                trechos=[(311.33, 347.51)], recorte="1440:860:240:14", capuz="motion/hf/v21/img/v34.jpg",  # "O pior vídeo longo do canal..." ... "por que ela clicaria no seu?"
+                musica="motion/hf/v21/out/batida.wav", musica_em=200.0,
+                manchete=("A IA FAZ A LISTA", "PERFEITA. E DEU 6 VIEWS"),
+                saida="video-21-experimento/shorts/short-1.mp4"),
+    "21b": dict(video="video-21-experimento/video-21-final.mp4", palavras="motion/v21/palavras.json",
+                trechos=[(0.0, 39.28)], recorte="1440:860:240:14", capuz="motion/hf/v21/img/v34.jpg",  # "Quarenta e três dias..." ... "deu praticamente zero"
+                musica="motion/hf/v21/out/batida.wav", musica_em=60.0,
+                manchete=("CANAL FEITO COM IA:", "43 DIAS, 35 INSCRITOS"),
+                saida="video-21-experimento/shorts/short-2.mp4"),
     "20a": dict(video="video-20-palavra-certa/video-20-final.mp4", palavras="motion/v20/palavras.json",
                 trechos=[(0.0, 37.44)], recorte="1440:860:240:14", capuz="motion/hf/v20/img/v34.jpg",  # "Você grava, edita..." ... "nos lugares certos"
                 musica="motion/hf/v20/out/batida.wav", musica_em=60.0,
