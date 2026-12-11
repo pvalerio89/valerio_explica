@@ -438,6 +438,15 @@
         "data": "2026-12-11",
         "sha256": "59ca0df308b4678e1e17a203143245c9eb46f0352c2165c844f692c20ca40af7",
         "agendado_para": "2026-12-12T12:00"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "L8vBfWOYFBc",
+        "url": "https://youtube.com/shorts/L8vBfWOYFBc",
+        "titulo": "A IA faz a lista de dicas perfeita. Esse é o problema #shorts",
+        "data": "2026-12-11",
+        "sha256": "ee88a73518716dbe2011888e8954b0db847254a1e877ab9b976651c7ed87d2a6",
+        "agendado_para": "2026-12-14T12:00"
       }
     }
   }
