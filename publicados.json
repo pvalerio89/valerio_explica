@@ -428,6 +428,17 @@
         "sha256": "4c2ebb24fd4f4a1090f960fc5625e166bdf453ee023b2f69a354f83de6aba01b",
         "agendado_para": "2026-12-12T21:00"
       }
+    },
+    "video-21-experimento": {
+      "titulo": "Criamos um canal 100% com IA: 43 dias, 47 vídeos, 35 inscritos (os números reais)",
+      "youtube": {
+        "status": "agendado",
+        "id": "haFTETtRKDo",
+        "url": "https://youtu.be/haFTETtRKDo",
+        "data": "2026-12-11",
+        "sha256": "59ca0df308b4678e1e17a203143245c9eb46f0352c2165c844f692c20ca40af7",
+        "agendado_para": "2026-12-12T12:00"
+      }
     }
   }
 }
