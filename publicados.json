@@ -476,6 +476,15 @@
         "data": "2026-12-14",
         "sha256": "232676f60e8e7ec0ed311631fe3a6ed675034941eeb58d82644639881dacfb43",
         "agendado_para": "2026-12-18T12:00"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "XY8g5xxfgOk",
+        "url": "https://youtube.com/shorts/XY8g5xxfgOk",
+        "titulo": "Ficamos 8 dias sem postar. Olha o que aconteceu #shorts",
+        "data": "2026-12-14",
+        "sha256": "46ff419aab2ed29d482798933d86514f653c2d12e6841e681fa1f5caa977b491",
+        "agendado_para": "2026-12-21T12:00"
       }
     }
   }
