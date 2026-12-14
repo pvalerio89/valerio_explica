@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "22a": dict(video="video-22-36-horas/video-22-final.mp4", palavras="motion/v22/palavras.json",
+                trechos=[(214.29, 247.65)], recorte="1440:860:240:14", capuz="motion/hf/v22/img/v34.jpg",  # "Como isso é possível?" ... "de vez em quando um puxa tudo."
+                musica="motion/hf/v22/out/batida.wav", musica_em=120.0,
+                manchete=("O SHORT CAMPEÃO DIZIA:", "NÃO POSTE DEMAIS"),
+                saida="video-22-36-horas/shorts/short-1.mp4"),
+    "22b": dict(video="video-22-36-horas/video-22-final.mp4", palavras="motion/v22/palavras.json",
+                trechos=[(327.76, 382.21)], recorte="1440:860:240:14", capuz="motion/hf/v22/img/v34.jpg",  # "A pausa." ... "do que nunca ter parado."
+                musica="motion/hf/v22/out/batida.wav", musica_em=60.0,
+                manchete=("8 DIAS SEM POSTAR.", "O ALGORITMO ESQUECEU?"),
+                saida="video-22-36-horas/shorts/short-2.mp4"),
     "21a": dict(video="video-21-experimento/video-21-final.mp4", palavras="motion/v21/palavras.json",
                 trechos=[(311.33, 347.51)], recorte="1440:860:240:14", capuz="motion/hf/v21/img/v34.jpg",  # "O pior vídeo longo do canal..." ... "por que ela clicaria no seu?"
                 musica="motion/hf/v21/out/batida.wav", musica_em=200.0,
