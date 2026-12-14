@@ -1,4 +1,5 @@
 """Leitura (só leitura) dos números públicos do canal e de canais do mesmo nicho, para a análise do canal."""
+# atualizado em 2026-12-14
 import json, os, sys, urllib.parse, urllib.request, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from youtube import token, CANAL_CERTO
