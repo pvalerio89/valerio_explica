@@ -4,22 +4,87 @@
   "titulo": "Valerio Explica",
   "criado": "2026-10-28T20:42:22.085453Z",
   "stats": {
-   "viewCount": "4588",
-   "subscriberCount": "37",
+   "viewCount": "5032",
+   "subscriberCount": "41",
    "hiddenSubscriberCount": false,
-   "videoCount": "52"
+   "videoCount": "57"
   },
   "descricao": "Um canal de YouTube feito com inteligência artificial, do zero, mostrando tudo: os números reais, o que deu certo, o que deu errado e quanto custa.\n\nAqui você acompanha o experimento e aprende junto: algoritmo, títulos, thumbnails, Shorts e como usar IA no YouTube sem cara de IA.\n\nVídeo novo toda terça, quinta e sábado ao meio-dia.",
   "keywords": "\"canal com IA\" \"youtube com ia\" \"canal feito com ia\" \"como crescer no youtube\" \"canal sem aparecer\" \"monetizar youtube\" \"algoritmo do youtube\" \"dicas para youtubers\" \"canal pequeno\" \"valerio explica\""
  },
  "videos": [
   {
+   "id": "XY8g5xxfgOk",
+   "titulo": "Ficamos 8 dias sem postar. Olha o que aconteceu #shorts",
+   "publicado": "2026-12-21T15:00:29Z",
+   "duracao": "PT1M1S",
+   "stats": {
+    "viewCount": "8",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "Q1P9QiOFz2o",
+   "titulo": "Nosso melhor Short dizia pra não postar demais #shorts",
+   "publicado": "2026-12-18T15:00:01Z",
+   "duracao": "PT40S",
+   "stats": {
+    "viewCount": "26",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "l4wElBTdfts",
+   "titulo": "43 dias de canal feito com IA: 35 inscritos #shorts",
+   "publicado": "2026-12-16T15:00:31Z",
+   "duracao": "PT46S",
+   "stats": {
+    "viewCount": "45",
+    "likeCount": "5",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "1"
+   }
+  },
+  {
+   "id": "V2jRgKbMWv4",
+   "titulo": "Postamos 1 vídeo a cada 36 horas: valeu a pena? (os números reais)",
+   "publicado": "2026-12-15T15:00:37Z",
+   "duracao": "PT8M48S",
+   "stats": {
+    "viewCount": "148",
+    "likeCount": "3",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
+   "id": "L8vBfWOYFBc",
+   "titulo": "A IA faz a lista de dicas perfeita. Esse é o problema #shorts",
+   "publicado": "2026-12-14T15:00:17Z",
+   "duracao": "PT43S",
+   "stats": {
+    "viewCount": "12",
+    "likeCount": "0",
+    "dislikeCount": "0",
+    "favoriteCount": "0",
+    "commentCount": "0"
+   }
+  },
+  {
    "id": "cQGztSvIt0I",
    "titulo": "Tag não é o segredo do YouTube #shorts",
    "publicado": "2026-12-13T00:00:39Z",
    "duracao": "PT35S",
    "stats": {
-    "viewCount": "9",
+    "viewCount": "15",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -32,7 +97,7 @@
    "publicado": "2026-12-12T15:00:05Z",
    "duracao": "PT8M49S",
    "stats": {
-    "viewCount": "22",
+    "viewCount": "28",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -45,7 +110,7 @@
    "publicado": "2026-12-11T12:30:20Z",
    "duracao": "PT9M5S",
    "stats": {
-    "viewCount": "21",
+    "viewCount": "22",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -58,20 +123,12 @@
    "publicado": "2026-12-11T12:20:28Z",
    "duracao": "PT44S",
    "stats": {
-    "viewCount": "15",
+    "viewCount": "21",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "1"
+    "commentCount": "0"
    }
-  },
-  {
-   "privacidade": "private",
-   "agendado": "2026-12-16T15:00:00Z"
-  },
-  {
-   "privacidade": "private",
-   "agendado": "2026-12-14T15:00:00Z"
   },
   {
    "id": "wrUIhSu-HZU",
@@ -92,7 +149,7 @@
    "publicado": "2026-12-10T00:30:36Z",
    "duracao": "PT10M",
    "stats": {
-    "viewCount": "56",
+    "viewCount": "57",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -105,7 +162,7 @@
    "publicado": "2026-12-10T00:20:02Z",
    "duracao": "PT49S",
    "stats": {
-    "viewCount": "18",
+    "viewCount": "19",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -131,8 +188,8 @@
    "publicado": "2026-12-09T00:30:36Z",
    "duracao": "PT8M46S",
    "stats": {
-    "viewCount": "109",
-    "likeCount": "4",
+    "viewCount": "116",
+    "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -157,7 +214,7 @@
    "publicado": "2026-12-06T12:00:09Z",
    "duracao": "PT1M5S",
    "stats": {
-    "viewCount": "9",
+    "viewCount": "11",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -183,7 +240,7 @@
    "publicado": "2026-12-05T00:00:01Z",
    "duracao": "PT8M56S",
    "stats": {
-    "viewCount": "152",
+    "viewCount": "156",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -196,7 +253,7 @@
    "publicado": "2026-12-04T23:50:14Z",
    "duracao": "PT40S",
    "stats": {
-    "viewCount": "873",
+    "viewCount": "877",
     "likeCount": "19",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -222,7 +279,7 @@
    "publicado": "2026-12-03T12:00:16Z",
    "duracao": "PT9M50S",
    "stats": {
-    "viewCount": "28",
+    "viewCount": "39",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -261,8 +318,8 @@
    "publicado": "2026-12-02T00:00:11Z",
    "duracao": "PT8M57S",
    "stats": {
-    "viewCount": "86",
-    "likeCount": "4",
+    "viewCount": "106",
+    "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
     "commentCount": "0"
@@ -287,11 +344,11 @@
    "publicado": "2026-11-30T12:00:11Z",
    "duracao": "PT9M12S",
    "stats": {
-    "viewCount": "36",
+    "viewCount": "69",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
-    "commentCount": "0"
+    "commentCount": "1"
    }
   },
   {
@@ -352,7 +409,7 @@
    "publicado": "2026-11-28T12:00:07Z",
    "duracao": "PT46S",
    "stats": {
-    "viewCount": "26",
+    "viewCount": "29",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -365,7 +422,7 @@
    "publicado": "2026-11-27T12:00:23Z",
    "duracao": "PT9M37S",
    "stats": {
-    "viewCount": "11",
+    "viewCount": "12",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -404,7 +461,7 @@
    "publicado": "2026-11-18T10:09:18Z",
    "duracao": "PT46S",
    "stats": {
-    "viewCount": "0",
+    "viewCount": "1",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -443,7 +500,7 @@
    "publicado": "2026-11-17T11:58:46Z",
    "duracao": "PT48S",
    "stats": {
-    "viewCount": "10",
+    "viewCount": "11",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -456,7 +513,7 @@
    "publicado": "2026-11-17T11:58:18Z",
    "duracao": "PT10M14S",
    "stats": {
-    "viewCount": "869",
+    "viewCount": "949",
     "likeCount": "30",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -469,7 +526,7 @@
    "publicado": "2026-11-15T03:19:05Z",
    "duracao": "PT52S",
    "stats": {
-    "viewCount": "5",
+    "viewCount": "6",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -521,7 +578,7 @@
    "publicado": "2026-11-13T17:57:21Z",
    "duracao": "PT36S",
    "stats": {
-    "viewCount": "38",
+    "viewCount": "39",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -599,7 +656,7 @@
    "publicado": "2026-11-04T21:46:44Z",
    "duracao": "PT48S",
    "stats": {
-    "viewCount": "124",
+    "viewCount": "125",
     "likeCount": "1",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -625,7 +682,7 @@
    "publicado": "2026-10-31T22:11:26Z",
    "duracao": "PT4M41S",
    "stats": {
-    "viewCount": "130",
+    "viewCount": "134",
     "likeCount": "5",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -638,7 +695,7 @@
    "publicado": "2026-10-31T02:55:41Z",
    "duracao": "PT6M37S",
    "stats": {
-    "viewCount": "93",
+    "viewCount": "95",
     "likeCount": "8",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -664,7 +721,7 @@
    "publicado": "2026-10-30T03:11:35Z",
    "duracao": "PT36S",
    "stats": {
-    "viewCount": "63",
+    "viewCount": "64",
     "likeCount": "0",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -677,7 +734,7 @@
    "publicado": "2026-10-30T02:03:24Z",
    "duracao": "PT7M16S",
    "stats": {
-    "viewCount": "112",
+    "viewCount": "117",
     "likeCount": "12",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -690,7 +747,7 @@
    "publicado": "2026-10-29T01:37:34Z",
    "duracao": "PT7M50S",
    "stats": {
-    "viewCount": "147",
+    "viewCount": "149",
     "likeCount": "7",
     "dislikeCount": "0",
     "favoriteCount": "0",
@@ -705,9 +762,19 @@
    "titulo": "الصين تصدم أمريكا من جديد: روبوتات بشرية ومصانع ذكية وسيارات خارقة! 🇨🇳",
    "publicado": "2026-11-25",
    "duracao": "PT35M44S",
-   "views": 16772424,
-   "likes": 152073,
-   "coments": 6793
+   "views": 20706926,
+   "likes": 170973,
+   "coments": 7376
+  },
+  {
+   "canal": "Banheiristas",
+   "canalId": "UCriRvZSnEFPSMqSya2s2U6g",
+   "titulo": "Como começou o canal Banheiristas? ⚽️📹",
+   "publicado": "2026-10-05",
+   "duracao": "PT2M53S",
+   "views": 13225391,
+   "likes": 412881,
+   "coments": 3638
   },
   {
    "canal": "Josvi",
@@ -715,9 +782,9 @@
    "titulo": "por que as unhas precisam crescer?",
    "publicado": "2026-09-11",
    "duracao": "PT30S",
-   "views": 5702514,
-   "likes": 188713,
-   "coments": 1034
+   "views": 5714954,
+   "likes": 188210,
+   "coments": 1030
   },
   {
    "canal": "Aptyn",
@@ -725,49 +792,29 @@
    "titulo": "Pro Tips for Beginners in Lumber Tycoon 2 Roblox",
    "publicado": "2026-09-12",
    "duracao": "PT1M42S",
-   "views": 1878447,
-   "likes": 44449,
-   "coments": 459
+   "views": 1888725,
+   "likes": 44584,
+   "coments": 467
   },
   {
-   "canal": "PAULINHO O LOKO",
-   "canalId": "UCdlJx-w37viXFNq__qZ7ARQ",
-   "titulo": "TIREI X1 COM 5 INSCRITOS VALENDO 💰 no GTA ONLINE! (Paulinho o LOKO)",
-   "publicado": "2026-08-29",
-   "duracao": "PT30M38S",
-   "views": 1153324,
-   "likes": 54776,
-   "coments": 1126
+   "canal": "Jon Youshaei",
+   "canalId": "UCj8DGOv5P7Ngsh-telMG-pw",
+   "titulo": "How MrBeast Made Beast Games (World Champions)",
+   "publicado": "2026-12-17",
+   "duracao": "PT45M57S",
+   "views": 1417527,
+   "likes": 16127,
+   "coments": 671
   },
   {
-   "canal": "Renanzin Curiosidades",
-   "canalId": "UCf-J7J8-mCYONfT8OLFrEVw",
-   "titulo": "É ASSIM QUE COMENTA GIFS NO YOUTUBE! 😱",
-   "publicado": "2026-10-17",
-   "duracao": "PT29S",
-   "views": 971989,
-   "likes": 45037,
-   "coments": 35561
-  },
-  {
-   "canal": "Science and Fun Motivation",
-   "canalId": "UCLKvIYLsQISgd0FTl6OdF0A",
-   "titulo": "Start a Faceless YouTube Channel From ZERO in 2027! (Full Guide)",
-   "publicado": "2026-12-08",
-   "duracao": "PT16M49S",
-   "views": 882728,
-   "likes": 15845,
-   "coments": 3069
-  },
-  {
-   "canal": "Xavier Mitjana",
-   "canalId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
-   "titulo": "Crea tu primer AGENTE de IA en 15 minutos (sin programar)",
-   "publicado": "2026-09-20",
-   "duracao": "PT17M46S",
-   "views": 856603,
-   "likes": 14221,
-   "coments": 218
+   "canal": "Metics Media",
+   "canalId": "UCuwpzP90g1LuGk6JUNms_AQ",
+   "titulo": "Build Your First AI Agent in 20 Minutes (No Coding)",
+   "publicado": "2026-10-19",
+   "duracao": "PT21M14S",
+   "views": 1292807,
+   "likes": 14473,
+   "coments": 226
   },
   {
    "canal": "Danny Why",
@@ -775,39 +822,19 @@
    "titulo": "The Easiest Way To Get Monetized on YouTube",
    "publicado": "2026-10-04",
    "duracao": "PT18M52S",
-   "views": 780758,
-   "likes": 17755,
-   "coments": 3020
+   "views": 929333,
+   "likes": 20168,
+   "coments": 3393
   },
   {
-   "canal": "Thalera - Dicas GTA 6",
-   "canalId": "UCVTvTCJ9YoOstfR46mBH4jA",
-   "titulo": "5 DICAS PRA COMEÇAR BEM NO GTA 6! #gta6 #gtavi #rockstar",
-   "publicado": "2026-11-19",
-   "duracao": "PT2M7S",
-   "views": 616775,
-   "likes": 31298,
-   "coments": 245
-  },
-  {
-   "canal": "Allison Baek",
-   "canalId": "UCEzPt33mdyhRs3aQPhiN_pA",
-   "titulo": "the 3 biggest tips for small youtubers (2026)",
-   "publicado": "2026-09-01",
-   "duracao": "PT1M53S",
-   "views": 577807,
-   "likes": 21001,
-   "coments": 1508
-  },
-  {
-   "canal": "NorZZa",
-   "canalId": "UCs-wgS3MTkROUFE9_FhvVLQ",
-   "titulo": "Top 3 Tips You Should Know For Witcher 3 Remastered! | Witcher 3 Remastered Beginner's Guide & Tips",
-   "publicado": "2026-09-29",
-   "duracao": "PT53S",
-   "views": 570167,
-   "likes": 9665,
-   "coments": 190
+   "canal": "Xavier Mitjana",
+   "canalId": "UCp2Zmdh40GJJJ2T5vWsMZDA",
+   "titulo": "Crea tu primer AGENTE de IA en 15 minutos (sin programar)",
+   "publicado": "2026-09-20",
+   "duracao": "PT17M46S",
+   "views": 914915,
+   "likes": 15071,
+   "coments": 226
   },
   {
    "canal": "George Clicks",
@@ -815,49 +842,29 @@
    "titulo": "How My Faceless Channel Made $300/day in 2 Weeks (Claude Only)",
    "publicado": "2026-11-12",
    "duracao": "PT8M50S",
-   "views": 562213,
-   "likes": 10057,
-   "coments": 344
+   "views": 734368,
+   "likes": 12941,
+   "coments": 371
   },
   {
-   "canal": "E'Calm",
-   "canalId": "UCHgNhvr0Z46KN12mSFmgTRA",
-   "titulo": "How I Created a $30,000/month Faceless YouTube Channel Using AI Tools",
-   "publicado": "2026-08-26",
-   "duracao": "PT16M22S",
-   "views": 554111,
-   "likes": 11407,
-   "coments": 105
+   "canal": "oCastrin",
+   "canalId": "UCRC6b2-aPg5qIgwf2Qz2I0w",
+   "titulo": "como eu faço pra ter ideias de vídeo *publi",
+   "publicado": "2026-11-05",
+   "duracao": "PT50S",
+   "views": 722361,
+   "likes": 40610,
+   "coments": 241
   },
   {
-   "canal": "Alan Schencke",
-   "canalId": "UCLv1EAFOAWVetWyrzSz1JtA",
-   "titulo": "Ninguém Assistia os Meus Vídeos, Até que fiz Isso",
-   "publicado": "2026-09-25",
-   "duracao": "PT12M3S",
-   "views": 548464,
-   "likes": 15640,
-   "coments": 1134
-  },
-  {
-   "canal": "Sóbrio",
-   "canalId": "UCOW4Vo9pkwXLsVtskxiE3CA",
-   "titulo": "Crie um canal no youtube e me agradeça depois",
-   "publicado": "2026-10-16",
-   "duracao": "PT8M17S",
-   "views": 545509,
-   "likes": 11895,
-   "coments": 542
-  },
-  {
-   "canal": "David Hurtado Torán",
-   "canalId": "UC9tLh54YXtlv8swYRw4_RxA",
-   "titulo": "Te Explico los Agentes de IA en 20 minutos (Lo que NADIE Entiende)",
-   "publicado": "2026-09-14",
-   "duracao": "PT27M40S",
-   "views": 530857,
-   "likes": 13545,
-   "coments": 259
+   "canal": "Allison Baek",
+   "canalId": "UCEzPt33mdyhRs3aQPhiN_pA",
+   "titulo": "the 3 biggest tips for small youtubers (2026)",
+   "publicado": "2026-09-01",
+   "duracao": "PT1M53S",
+   "views": 670024,
+   "likes": 24361,
+   "coments": 1675
   },
   {
    "canal": "Chiamaka Okoli",
@@ -865,39 +872,39 @@
    "titulo": "Do These 6 Things AFTER Every YouTube Upload (Get More Views)",
    "publicado": "2026-10-26",
    "duracao": "PT10M20S",
-   "views": 529646,
-   "likes": 12424,
-   "coments": 7734
+   "views": 658537,
+   "likes": 16057,
+   "coments": 9457
   },
   {
-   "canal": "Adrián Sáenz",
-   "canalId": "UCVt4ugq2txl_szlXAO7B3-g",
-   "titulo": "He Creado Un Canal De YouTube Solo Con Claude",
-   "publicado": "2026-09-26",
-   "duracao": "PT31M48S",
-   "views": 523234,
-   "likes": 11414,
-   "coments": 304
+   "canal": "Thalera - Dicas GTA 6",
+   "canalId": "UCVTvTCJ9YoOstfR46mBH4jA",
+   "titulo": "5 DICAS PRA COMEÇAR BEM NO GTA 6! #gta6 #gtavi #rockstar",
+   "publicado": "2026-11-19",
+   "duracao": "PT2M7S",
+   "views": 632046,
+   "likes": 31839,
+   "coments": 250
   },
   {
-   "canal": "Talkomek",
-   "canalId": "UC5HTtvm7h-Wsh-bk2XduSUA",
-   "titulo": "How to Monetize YouTube Channel FAST Before 2027 🤫",
-   "publicado": "2026-08-31",
-   "duracao": "PT53S",
-   "views": 520007,
-   "likes": 15587,
-   "coments": 397
+   "canal": "Alan Schencke",
+   "canalId": "UCLv1EAFOAWVetWyrzSz1JtA",
+   "titulo": "Ninguém Assistia os Meus Vídeos, Até que fiz Isso",
+   "publicado": "2026-09-25",
+   "duracao": "PT12M3S",
+   "views": 628431,
+   "likes": 17602,
+   "coments": 1273
   },
   {
-   "canal": "Adrián Sáenz",
-   "canalId": "UCVt4ugq2txl_szlXAO7B3-g",
-   "titulo": "He Probado 14 Negocios IA, Estos 3 Te Harán Rico",
-   "publicado": "2026-09-15",
-   "duracao": "PT23M31S",
-   "views": 514088,
-   "likes": 9326,
-   "coments": 154
+   "canal": "Doover",
+   "canalId": "UC-2YKDXxUx1ax6Q2JLUt3Dw",
+   "titulo": "Dicas para iniciantes pt. 1",
+   "publicado": "2026-11-02",
+   "duracao": "PT11S",
+   "views": 615190,
+   "likes": 13618,
+   "coments": 345
   },
   {
    "canal": "Willian IA",
@@ -905,9 +912,9 @@
    "titulo": "Como Criar Esses Vídeos 3D Virais com IA (Grátis)",
    "publicado": "2026-11-04",
    "duracao": "PT26M56S",
-   "views": 484423,
-   "likes": 15566,
-   "coments": 916
+   "views": 604051,
+   "likes": 19396,
+   "coments": 1084
   },
   {
    "canal": "Adrián Sáenz",
@@ -915,29 +922,59 @@
    "titulo": "Claude Acaba De Cambiar YouTube Para Siempre",
    "publicado": "2026-12-01",
    "duracao": "PT25M1S",
-   "views": 459686,
-   "likes": 12082,
-   "coments": 324
+   "views": 587196,
+   "likes": 14916,
+   "coments": 410
   },
   {
-   "canal": "Dan the creator",
-   "canalId": "UCn9_a-TE-rPiqvOFS3oqwOQ",
-   "titulo": "The New Era of YouTube Has Just Begun (get ready)",
-   "publicado": "2026-09-11",
-   "duracao": "PT13M15S",
-   "views": 442410,
-   "likes": 7800,
-   "coments": 1208
+   "canal": "Sóbrio",
+   "canalId": "UCOW4Vo9pkwXLsVtskxiE3CA",
+   "titulo": "Crie um canal no youtube e me agradeça depois",
+   "publicado": "2026-10-16",
+   "duracao": "PT8M17S",
+   "views": 577405,
+   "likes": 12681,
+   "coments": 589
   },
   {
-   "canal": "Camino Digital",
-   "canalId": "UCXDxA5NEq5Kf3BayUrOM0Ww",
-   "titulo": "AL FIN… Meta Acaba de Lanzar una IA de Video GRATIS y SIN LÍMITES",
-   "publicado": "2026-09-01",
-   "duracao": "PT11M31S",
-   "views": 438332,
-   "likes": 11856,
-   "coments": 389
+   "canal": "Adrián Sáenz",
+   "canalId": "UCVt4ugq2txl_szlXAO7B3-g",
+   "titulo": "He Creado Un Canal De YouTube Solo Con Claude",
+   "publicado": "2026-09-26",
+   "duracao": "PT31M48S",
+   "views": 544961,
+   "likes": 11720,
+   "coments": 294
+  },
+  {
+   "canal": "Adrián Sáenz",
+   "canalId": "UCVt4ugq2txl_szlXAO7B3-g",
+   "titulo": "He Probado 14 Negocios IA, Estos 3 Te Harán Rico",
+   "publicado": "2026-09-15",
+   "duracao": "PT23M31S",
+   "views": 526592,
+   "likes": 9492,
+   "coments": 156
+  },
+  {
+   "canal": "LABS",
+   "canalId": "UC71-YIjjuj6TeVj_cRqQMGQ",
+   "titulo": "Esqueça CLAUDE… Essa IA Cria Qualquer ESTILO de VÍDEO (GRÁTIS)",
+   "publicado": "2026-12-02",
+   "duracao": "PT10M7S",
+   "views": 512820,
+   "likes": 13863,
+   "coments": 378
+  },
+  {
+   "canal": "Adrián Sáenz",
+   "canalId": "UCVt4ugq2txl_szlXAO7B3-g",
+   "titulo": "Guía Para Principiantes De Dropshipping IA En 2027 | Curso Gratis",
+   "publicado": "2026-11-23",
+   "duracao": "PT3H45M",
+   "views": 488004,
+   "likes": 13232,
+   "coments": 379
   },
   {
    "canal": "E'Calm",
@@ -945,79 +982,29 @@
    "titulo": "Free Claude AI Monetize My YouTube Channel In 7 Days (Full System)",
    "publicado": "2026-11-12",
    "duracao": "PT20M41S",
-   "views": 432912,
-   "likes": 10608,
-   "coments": 87
+   "views": 487010,
+   "likes": 11709,
+   "coments": 86
   },
   {
-   "canal": "Candel+",
-   "canalId": "UCO5SwVNEMRERoOhhI0L-upw",
-   "titulo": "Adiós a tu sueño de ser YouTuber ⚠️ #shorts #youtube",
-   "publicado": "2026-08-20",
-   "duracao": "PT30S",
-   "views": 431598,
-   "likes": 23197,
-   "coments": 542
+   "canal": "Camino Digital",
+   "canalId": "UCXDxA5NEq5Kf3BayUrOM0Ww",
+   "titulo": "AL FIN… Meta Acaba de Lanzar una IA de Video GRATIS y SIN LÍMITES",
+   "publicado": "2026-09-01",
+   "duracao": "PT11M31S",
+   "views": 464264,
+   "likes": 12340,
+   "coments": 391
   },
   {
-   "canal": "Daniel Player 1",
-   "canalId": "UCkIj6nFNqqM3QHB9Es5V-ow",
-   "titulo": "5 Truques Para Liberar a Loja Grátis no Fortnite! 😱",
-   "publicado": "2026-11-03",
-   "duracao": "PT32S",
-   "views": 401717,
-   "likes": 13964,
-   "coments": 100
-  },
-  {
-   "canal": "BMA",
-   "canalId": "UChusAok6psdzSxZFL_nEHAg",
-   "titulo": "fiz esse vídeo INTEIRO com CLAUDE CODE sem editar NADA (mostrei tudo)",
-   "publicado": "2026-10-30",
-   "duracao": "PT11M45S",
-   "views": 380230,
-   "likes": 10445,
-   "coments": 389
-  },
-  {
-   "canal": "Danny Why",
-   "canalId": "UC_ILSBQyvg-TlqVt9DJGWPQ",
-   "titulo": "Claude Code Monetized My YouTube Channel in 14 Days",
-   "publicado": "2026-10-26",
-   "duracao": "PT12M3S",
-   "views": 369532,
-   "likes": 8562,
-   "coments": 521
-  },
-  {
-   "canal": "Nate Herk | AI Automation",
-   "canalId": "UC2ojq-nuP8ceeHqiroeKhBA",
-   "titulo": "GPT-6 Astra Finally Solves AI Video Editing (full guide)",
-   "publicado": "2026-09-08",
-   "duracao": "PT29M58S",
-   "views": 361967,
-   "likes": 4385,
-   "coments": 229
-  },
-  {
-   "canal": "Higgsfield AI",
-   "canalId": "UCh13OyDSm-Kb8ij3yZArtFg",
-   "titulo": "I Made a Faceless YouTube Channel With Only AI in 3 Steps",
-   "publicado": "2026-09-04",
-   "duracao": "PT7M28S",
-   "views": 358360,
-   "likes": 6023,
-   "coments": 135
-  },
-  {
-   "canal": "Higgsfield AI",
-   "canalId": "UCh13OyDSm-Kb8ij3yZArtFg",
-   "titulo": "The Secret YouTube Strategy Dominating in 2027",
-   "publicado": "2026-11-11",
-   "duracao": "PT15M50S",
-   "views": 350503,
-   "likes": 6708,
-   "coments": 146
+   "canal": "Dan the creator",
+   "canalId": "UCn9_a-TE-rPiqvOFS3oqwOQ",
+   "titulo": "The New Era of YouTube Has Just Begun (get ready)",
+   "publicado": "2026-09-11",
+   "duracao": "PT13M15S",
+   "views": 445572,
+   "likes": 7816,
+   "coments": 1210
   },
   {
    "canal": "bárbara ",
@@ -1025,9 +1012,19 @@
    "titulo": "10 motivos para você criar um canal no YouTube (mesmo que ninguém assista).",
    "publicado": "2026-11-10",
    "duracao": "PT14M36S",
-   "views": 341160,
-   "likes": 10819,
-   "coments": 892
+   "views": 422389,
+   "likes": 12767,
+   "coments": 1050
+  },
+  {
+   "canal": "Aftab Khan",
+   "canalId": "UC50i0desIu8UvQCtZSVgoEA",
+   "titulo": "The Real Reason AI Channels Get Rejected (It's Not AI)",
+   "publicado": "2026-11-30",
+   "duracao": "PT14M8S",
+   "views": 417016,
+   "likes": 5256,
+   "coments": 253
   },
   {
    "canal": "Dark Vins",
@@ -1035,449 +1032,29 @@
    "titulo": "é RIDÍCULO, mas faz Qualquer canal de Games Monetizar em 7 Dias",
    "publicado": "2026-10-26",
    "duracao": "PT8M7S",
-   "views": 339634,
-   "likes": 7450,
-   "coments": 192
+   "views": 401294,
+   "likes": 8410,
+   "coments": 209
   },
   {
-   "canal": "Edu Dark",
-   "canalId": "UCKSxZ8TGnC6nNiScflcCS_Q",
-   "titulo": "A Maneira Mais Fácil de Monetizar no YouTube (sem papo de guru)",
-   "publicado": "2026-10-07",
-   "duracao": "PT9M47S",
-   "views": 316567,
-   "likes": 10303,
-   "coments": 895
-  },
-  {
-   "canal": "Jon Fortuna IA",
-   "canalId": "UCMWTFvZ6Wo-vnEYH2LRQI5Q",
-   "titulo": "Crie VÍDEOS LONGOS com essa Nova IA CHINESA 100% GRÁTIS E ILIMITADA",
-   "publicado": "2026-09-26",
-   "duracao": "PT25M8S",
-   "views": 312807,
-   "likes": 12990,
-   "coments": 4186
-  },
-  {
-   "canal": "Hora de Negócios",
-   "canalId": "UCIe04HVUJNcZOEwXML6DDSA",
-   "titulo": "BILIBILI: O NOVO RIVAL DO YOUTUBE CHEGOU NO BRASIL E QUEM ENTRAR AGORA VAI MONETIZAR PRIMEIRO",
-   "publicado": "2026-09-01",
-   "duracao": "PT9M31S",
-   "views": 289148,
-   "likes": 8249,
-   "coments": 422
-  },
-  {
-   "canal": "Nerds de Negócios",
-   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
-   "titulo": "O YOUTUBE MUDOU PRA SEMPRE - FAÇA ISSO OU PERCA VIEWS",
-   "publicado": "2026-10-11",
-   "duracao": "PT30M6S",
-   "views": 285842,
-   "likes": 8581,
-   "coments": 584
-  },
-  {
-   "canal": "Alejavi Rivera",
-   "canalId": "UCxcDzs-4quJV4QsairlFYNg",
-   "titulo": "Por fin... ¡Muse AI lo consiguió! Su Agente IA hace de TODO GRATIS 🔥",
-   "publicado": "2026-09-13",
-   "duracao": "PT34M56S",
-   "views": 281700,
-   "likes": 4000,
-   "coments": 327
-  },
-  {
-   "canal": "Dilchand Soni",
-   "canalId": "UCUIIVyoSVhWED11CItNRuNQ",
-   "titulo": "YouTube Account Status कैसे Check करें? 🔥 Monetization Problem Solution 2026 #shorts",
-   "publicado": "2026-10-10",
-   "duracao": "PT13S",
-   "views": 274258,
-   "likes": 0,
-   "coments": 4
-  },
-  {
-   "canal": "Camino Digital",
-   "canalId": "UCXDxA5NEq5Kf3BayUrOM0Ww",
-   "titulo": "Creamos una IA para generar videos GRATIS e ILIMITADOS",
-   "publicado": "2026-10-11",
-   "duracao": "PT12M44S",
-   "views": 262449,
-   "likes": 11395,
-   "coments": 689
-  },
-  {
-   "canal": "E'Calm",
-   "canalId": "UCHgNhvr0Z46KN12mSFmgTRA",
-   "titulo": "How I Make $120,642.83/month Posting AI Videos On YouTube (Full System)",
-   "publicado": "2026-10-16",
-   "duracao": "PT25M20S",
-   "views": 261229,
-   "likes": 5996,
-   "coments": 107
-  },
-  {
-   "canal": "Mago do Algoritmo",
-   "canalId": "UC-xAY8Ix7leBmV48IvMyTlA",
-   "titulo": "como uso CLAUDE pra monetizar canais toda semana (MOSTREI TUDO)",
-   "publicado": "2026-11-03",
-   "duracao": "PT29M30S",
-   "views": 253534,
-   "likes": 6932,
-   "coments": 366
-  },
-  {
-   "canal": "Technical Yogi",
-   "canalId": "UCA7RxVq2pMGYp_-Qo4S2dEw",
-   "titulo": "YouTube Monetization Rules 2026 | हर Creator को ये Rules पता होने चाहिए",
-   "publicado": "2026-09-04",
-   "duracao": "PT1M49S",
-   "views": 234494,
-   "likes": 4358,
-   "coments": 122
-  },
-  {
-   "canal": "Nerds de Negócios",
-   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
-   "titulo": "FALTAM 20 DIAS! CRIE SEU CANAL DE GTA 6",
-   "publicado": "2026-11-02",
-   "duracao": "PT16M36S",
-   "views": 229201,
-   "likes": 6937,
-   "coments": 410
-  },
-  {
-   "canal": "Ronald De la hoz - Mensajero de Dios",
-   "canalId": "UCT_H6mZ15SWOo0akXpit2kA",
-   "titulo": "Cómo Ganar Dinero con YouTube Shorts: Los 4 CLICS para Multiplicar tus Ingresos 🔥💸",
-   "publicado": "2026-09-25",
-   "duracao": "PT17M18S",
-   "views": 227117,
-   "likes": 4857,
-   "coments": 835
-  },
-  {
-   "canal": "Alejavi Rivera",
-   "canalId": "UCxcDzs-4quJV4QsairlFYNg",
-   "titulo": "Google acaba de Regalar los Vídeos Largos con Audio por IA GRATIS",
-   "publicado": "2026-09-27",
-   "duracao": "PT26M33S",
-   "views": 226268,
-   "likes": 4803,
-   "coments": 289
-  },
-  {
-   "canal": "Lu Ferreira",
-   "canalId": "UC0VJYO6w_6rR9qTissTbCgQ",
-   "titulo": "COMO CRESCER NA INTERNET: TUDO que EU faria se começasse do ZERO em 2026 | Lu Ferreira",
-   "publicado": "2026-08-16",
-   "duracao": "PT24M3S",
-   "views": 224975,
-   "likes": 1243,
-   "coments": 55
-  },
-  {
-   "canal": "Sanji Nai-Chien",
-   "canalId": "UCldnLLYMXEISsAtGEV7UPzQ",
-   "titulo": "How a Faceless Channel Makes $120/Day (Built in 2 Hours with AI)",
-   "publicado": "2026-11-30",
-   "duracao": "PT15M20S",
-   "views": 222785,
-   "likes": 4277,
-   "coments": 113
-  },
-  {
-   "canal": "Solution History",
-   "canalId": "UCoRkllAKmLs38Tt5hea4HQg",
-   "titulo": "Como conseguir itens GRÁTIS no Roblox em 2026! | Guia de itens grátis do Roblox #Shorts",
-   "publicado": "2026-10-07",
-   "duracao": "PT26S",
-   "views": 220749,
-   "likes": 1741,
-   "coments": 42
-  },
-  {
-   "canal": "bárbara ",
-   "canalId": "UCY6T4VpZzxVcbZmkGija12A",
-   "titulo": "o YouTube mudou minha vida e pode mudar a sua tbm! (+ dicas para começar).",
-   "publicado": "2026-09-24",
-   "duracao": "PT21M57S",
-   "views": 218555,
-   "likes": 8767,
-   "coments": 774
-  },
-  {
-   "canal": "Ale Ferr",
-   "canalId": "UCnyvqUpu8hyfCwMWDA3RjTQ",
-   "titulo": "Así Creo Shorts de 13M de Visitas con Claude en 10 Minutos",
-   "publicado": "2026-11-08",
-   "duracao": "PT10M14S",
-   "views": 215458,
-   "likes": 6606,
-   "coments": 280
-  },
-  {
-   "canal": "RunnyIA",
-   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
-   "titulo": "A Nova Era do YouTube Acaba de Começar (se prepare)",
-   "publicado": "2026-11-29",
-   "duracao": "PT7M11S",
-   "views": 211881,
-   "likes": 5279,
-   "coments": 314
-  },
-  {
-   "canal": "Erika De la Vega Oficial",
-   "canalId": "UCme-C1tkyfuW57ZrlFmkFig",
-   "titulo": "Lo Que Estás Perdiendo Por No Tener Un Canal De YouTube | Eloisa Wolf y Erika de la Vega",
-   "publicado": "2026-09-24",
-   "duracao": "PT1H38M9S",
-   "views": 206597,
-   "likes": 5449,
-   "coments": 497
-  },
-  {
-   "canal": "RunnyIA",
-   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
-   "titulo": "3 Formas Burras Porém FÁCEIS de Conseguir 1,000 Inscritos no YouTube",
-   "publicado": "2026-10-19",
-   "duracao": "PT6M56S",
-   "views": 198530,
-   "likes": 5998,
-   "coments": 460
-  },
-  {
-   "canal": "1 TECH IS FAKE",
-   "canalId": "UCrCGS9Wd_jqix7_r5IV-5ZA",
-   "titulo": "YouTube Monetization के नए Rules! YouTube Channel Monetize कैसे करें? पूरा तरीका #youtubecreator",
-   "publicado": "2026-09-16",
-   "duracao": "PT11S",
-   "views": 197858,
-   "likes": 1384,
-   "coments": 17
-  },
-  {
-   "canal": "YouTube Insider",
-   "canalId": "UCGg-UqjRgzhYDPJMr-9HXCg",
-   "titulo": "YouTube Algorithm 2026 - What Creators Need to Know",
-   "publicado": "2026-09-01",
-   "duracao": "PT39M32S",
-   "views": 196920,
-   "likes": 5863,
-   "coments": 1016
-  },
-  {
-   "canal": "Talkomek",
-   "canalId": "UC5HTtvm7h-Wsh-bk2XduSUA",
-   "titulo": "How to complete 8k watchtime in 2027?",
-   "publicado": "2026-08-21",
-   "duracao": "PT45S",
-   "views": 193690,
-   "likes": 6120,
-   "coments": 192
-  },
-  {
-   "canal": "Victtor",
-   "canalId": "UC9RQAzlnhxDkl6931RyRRDA",
-   "titulo": "así es cómo me hice millonario gracias a youtube shorts",
-   "publicado": "2026-09-15",
-   "duracao": "PT5M17S",
-   "views": 193106,
-   "likes": 5407,
-   "coments": 238
-  },
-  {
-   "canal": "Gêmeos Investem",
-   "canalId": "UC-hA65Fjv5X8h-J92zc_L8Q",
-   "titulo": "RENDA EXTRA FAZENDO CANAL DE IA SEM APARECER NO YOUTUBE!",
+   "canal": "Higgsfield AI",
+   "canalId": "UCh13OyDSm-Kb8ij3yZArtFg",
+   "titulo": "The Secret YouTube Strategy Dominating in 2027",
    "publicado": "2026-11-11",
-   "duracao": "PT11M6S",
-   "views": 192517,
-   "likes": 3548,
-   "coments": 248
+   "duracao": "PT15M50S",
+   "views": 394809,
+   "likes": 7567,
+   "coments": 146
   },
   {
-   "canal": "Alejavi Rivera",
-   "canalId": "UCxcDzs-4quJV4QsairlFYNg",
-   "titulo": "Por fin... Estas IAs de Vídeo generan TODO GRATIS y SIN Límites",
-   "publicado": "2026-10-04",
-   "duracao": "PT27M42S",
-   "views": 186433,
-   "likes": 4082,
-   "coments": 216
-  },
-  {
-   "canal": "Suzeba",
-   "canalId": "UCr0YMCYwdZwIbTsOhk_MPYg",
-   "titulo": "MELHORES DICAS PRA INICIANTES NO ROUBE UM OVO!!!  #suzeba #roblox #roubeumovo #stealaegg",
-   "publicado": "2026-08-27",
-   "duracao": "PT1M10S",
-   "views": 182707,
-   "likes": 4640,
-   "coments": 61
-  },
-  {
-   "canal": "Gêmeos Investem",
-   "canalId": "UC-hA65Fjv5X8h-J92zc_L8Q",
-   "titulo": "MELHOR IA DE VÍDEOS PARA FAZER CANAL SEM APARECER!",
-   "publicado": "2026-10-27",
-   "duracao": "PT10M22S",
-   "views": 182193,
-   "likes": 3401,
-   "coments": 115
-  },
-  {
-   "canal": "Guilherme Gomes",
-   "canalId": "UCj62-RLrcQVn1FvOyBWd_vw",
-   "titulo": "Passei 7 Dias tentando crescer um canal de Games do ZERO",
-   "publicado": "2026-11-01",
-   "duracao": "PT31M12S",
-   "views": 181012,
-   "likes": 4096,
-   "coments": 174
-  },
-  {
-   "canal": "TubeBuddy",
-   "canalId": "UCo33niDKpTpgwZ_dohqvylg",
-   "titulo": "What Happens After You Hit 1,000 YouTube Subscribers",
-   "publicado": "2026-08-23",
-   "duracao": "PT1M7S",
-   "views": 173297,
-   "likes": 7113,
-   "coments": 370
-  },
-  {
-   "canal": "Descobri depois de Adulta ",
-   "canalId": "UCJzheUMHI53Fhss-_Jxnlcw",
-   "titulo": "Ep 299: Se eu fosse começar a criar conteúdo HOJE, são essas coisas que eu faria.",
-   "publicado": "2026-08-24",
-   "duracao": "PT40M30S",
-   "views": 172329,
-   "likes": 6802,
-   "coments": 371
-  },
-  {
-   "canal": "Amigo Sam",
-   "canalId": "UCfpkf3ol3fOKmCXYeaMovdA",
-   "titulo": "NUEVO NICHO +Promt 🔥 Cómo hacer Videos STICKMAN con IA GRATIS (PASO A PASO)",
-   "publicado": "2026-11-17",
-   "duracao": "PT12M15S",
-   "views": 169550,
-   "likes": 3876,
-   "coments": 334
-  },
-  {
-   "canal": "Tutty",
-   "canalId": "UCYGZuNQtw3ic4pMs5zt8snA",
-   "titulo": "Criei uma FÁBRICA de VÍDEOS com o Claude pra fazer R$10 Mil no TikTok",
-   "publicado": "2026-11-02",
-   "duracao": "PT6M50S",
-   "views": 168730,
-   "likes": 5296,
-   "coments": 316
-  },
-  {
-   "canal": "Jorge Serratos",
-   "canalId": "UCcm-t4sVAZQes5Mqt5kymEw",
-   "titulo": "Ex DIRECTORA DE GOOGLE enseña: cómo hacer DINERO tu canal de YouTube |Eloísa Wolf| #547 SINERGÉTICOS",
-   "publicado": "2026-10-15",
-   "duracao": "PT1H45M50S",
-   "views": 164229,
-   "likes": 3873,
-   "coments": 470
-  },
-  {
-   "canal": "Hora de Negócios",
-   "canalId": "UCIe04HVUJNcZOEwXML6DDSA",
-   "titulo": "COMO CRIAR UM CANAL DARK DO ZERO USANDO IA EM 20 MINUTOS (PASSO A PASSO)",
-   "publicado": "2026-10-08",
-   "duracao": "PT17M50S",
-   "views": 162920,
-   "likes": 5357,
-   "coments": 168
-  },
-  {
-   "canal": "Edwin Arenas",
-   "canalId": "UCG3JyRQGhbJdNxd_h_X_5BQ",
-   "titulo": "La NUEVA IA para Crear VIDEOS LARGOS GRATIS 🤯",
-   "publicado": "2026-10-04",
-   "duracao": "PT17M59S",
-   "views": 159519,
-   "likes": 4625,
-   "coments": 624
-  },
-  {
-   "canal": "CNN Brasil",
-   "canalId": "UCvdwhh_fDyWccR42-rReZLw",
-   "titulo": "ENEM 2026 COMEÇA HOJE PARA 5 MILHÕES DE INSCRITOS - CNN AGORA MANHÃ",
-   "publicado": "2026-11-08",
-   "duracao": "PT2H25M54S",
-   "views": 157783,
-   "likes": 0,
-   "coments": 7
-  },
-  {
-   "canal": "Jessy C.",
-   "canalId": "UC5A5HOnR8e4HJnkFKQ1kAbg",
-   "titulo": "how to grow a youtube channel from 0 in 2026 | get monetized before the 8,000 hour watch hours",
-   "publicado": "2026-09-27",
-   "duracao": "PT20M48S",
-   "views": 151364,
-   "likes": 3391,
-   "coments": 1030
-  },
-  {
-   "canal": "Tutoriales Informáticos + IA",
-   "canalId": "UCWIh59roXmtyvwoMR93gWzA",
-   "titulo": "Cómo crear VIDEOS LARGOS de STICKMAN con IA 100% GRATIS",
-   "publicado": "2026-09-03",
-   "duracao": "PT14M51S",
-   "views": 147601,
-   "likes": 3168,
-   "coments": 129
-  },
-  {
-   "canal": "Ale Ferr",
-   "canalId": "UCnyvqUpu8hyfCwMWDA3RjTQ",
-   "titulo": "Así Creo Shorts de 61M de Visitas con Claude en 12 Minutos",
-   "publicado": "2026-10-25",
-   "duracao": "PT12M25S",
-   "views": 144808,
-   "likes": 3703,
-   "coments": 163
-  },
-  {
-   "canal": "Abraham Aragón",
-   "canalId": "UCVrloBB3Q8kckMC0kgZIU9Q",
-   "titulo": "NO PAGUES MÁS: Esta IA crea VÍDEOS LARGOS COMPLETOS GRATIS",
-   "publicado": "2026-10-12",
-   "duracao": "PT22M57S",
-   "views": 137331,
-   "likes": 3614,
-   "coments": 176
-  },
-  {
-   "canal": "Nerds de Negócios",
-   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
-   "titulo": "O MAIOR ERRO QUE UM CANAL INICIANTE PODE COMETER",
-   "publicado": "2026-11-11",
-   "duracao": "PT10M21S",
-   "views": 134655,
-   "likes": 3895,
-   "coments": 518
-  },
-  {
-   "canal": "Nerds de Negócios",
-   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
-   "titulo": "A IA DO YOUTUBE ASSISTE SEUS VÍDEOS [e escolhe quem vai viralizar]",
-   "publicado": "2026-09-06",
-   "duracao": "PT14M37S",
-   "views": 133634,
-   "likes": 4112,
-   "coments": 320
+   "canal": "Danny Why",
+   "canalId": "UC_ILSBQyvg-TlqVt9DJGWPQ",
+   "titulo": "Claude Code Monetized My YouTube Channel in 14 Days",
+   "publicado": "2026-10-26",
+   "duracao": "PT12M3S",
+   "views": 383819,
+   "likes": 8716,
+   "coments": 526
   },
   {
    "canal": "Lucas Duarte",
@@ -1485,19 +1062,369 @@
    "titulo": "A Nova Era Do Youtube Já Começou",
    "publicado": "2026-12-07",
    "duracao": "PT10M18S",
-   "views": 132244,
-   "likes": 2461,
-   "coments": 205
+   "views": 377087,
+   "likes": 5586,
+   "coments": 346
   },
   {
-   "canal": "GabrielKnine",
-   "canalId": "UC-UQcihDFRyZ849sPQlSB6g",
-   "titulo": "COMO SOBREVIVER NO PROJECT ZOMBOID EM 2026 + DICAS PARA INICIANTES #01",
-   "publicado": "2026-08-22",
-   "duracao": "PT46M46S",
-   "views": 130005,
-   "likes": 2503,
-   "coments": 120
+   "canal": "Edu Dark",
+   "canalId": "UCKSxZ8TGnC6nNiScflcCS_Q",
+   "titulo": "A Maneira Mais Fácil de Monetizar no YouTube (sem papo de guru)",
+   "publicado": "2026-10-07",
+   "duracao": "PT9M47S",
+   "views": 374205,
+   "likes": 11902,
+   "coments": 1064
+  },
+  {
+   "canal": "Higgsfield AI",
+   "canalId": "UCh13OyDSm-Kb8ij3yZArtFg",
+   "titulo": "I Made a Faceless YouTube Channel With Only AI in 3 Steps",
+   "publicado": "2026-09-04",
+   "duracao": "PT7M28S",
+   "views": 365749,
+   "likes": 6103,
+   "coments": 134
+  },
+  {
+   "canal": "ProvenTube",
+   "canalId": "UCixAUgKmK_E_QmhOOaPeG-g",
+   "titulo": "I Made Viral Documentary Videos Using Only Claude Code (FREE PLUGIN)",
+   "publicado": "2026-11-24",
+   "duracao": "PT12M38S",
+   "views": 346603,
+   "likes": 5934,
+   "coments": 239
+  },
+  {
+   "canal": "Amigo Sam",
+   "canalId": "UCfpkf3ol3fOKmCXYeaMovdA",
+   "titulo": "NUEVO NICHO +Promt 🔥 Cómo hacer Videos STICKMAN con IA GRATIS (PASO A PASO)",
+   "publicado": "2026-11-17",
+   "duracao": "PT12M15S",
+   "views": 332548,
+   "likes": 6930,
+   "coments": 538
+  },
+  {
+   "canal": "Jon Fortuna IA",
+   "canalId": "UCMWTFvZ6Wo-vnEYH2LRQI5Q",
+   "titulo": "Crie VÍDEOS LONGOS com essa Nova IA CHINESA 100% GRÁTIS E ILIMITADA",
+   "publicado": "2026-09-26",
+   "duracao": "PT25M8S",
+   "views": 326058,
+   "likes": 13463,
+   "coments": 4343
+  },
+  {
+   "canal": "DHTV",
+   "canalId": "UCUZursSUsd-NxcE6BquDnwQ",
+   "titulo": "Apple Watch Series 12 Complete Beginners Guide & Tutorial",
+   "publicado": "2026-09-19",
+   "duracao": "PT38M40S",
+   "views": 302193,
+   "likes": 2882,
+   "coments": 216
+  },
+  {
+   "canal": "Solution History",
+   "canalId": "UCoRkllAKmLs38Tt5hea4HQg",
+   "titulo": "Como conseguir itens GRÁTIS no Roblox em 2026! | Guia de itens grátis do Roblox #Shorts",
+   "publicado": "2026-10-07",
+   "duracao": "PT26S",
+   "views": 296155,
+   "likes": 2257,
+   "coments": 51
+  },
+  {
+   "canal": "Escola do Exilado",
+   "canalId": "UCjXxrOqQAY4Foa9UkqMeDuQ",
+   "titulo": "O Guia BÁSICO de Iniciantes de Path of Exile 2",
+   "publicado": "2026-11-15",
+   "duracao": "PT12M50S",
+   "views": 292672,
+   "likes": 6565,
+   "coments": 258
+  },
+  {
+   "canal": "Hora de Negócios",
+   "canalId": "UCIe04HVUJNcZOEwXML6DDSA",
+   "titulo": "BILIBILI: O NOVO RIVAL DO YOUTUBE CHEGOU NO BRASIL E QUEM ENTRAR AGORA VAI MONETIZAR PRIMEIRO",
+   "publicado": "2026-09-01",
+   "duracao": "PT9M31S",
+   "views": 291228,
+   "likes": 8291,
+   "coments": 425
+  },
+  {
+   "canal": "Camino Digital",
+   "canalId": "UCXDxA5NEq5Kf3BayUrOM0Ww",
+   "titulo": "Creamos una IA para generar videos GRATIS e ILIMITADOS",
+   "publicado": "2026-10-11",
+   "duracao": "PT12M44S",
+   "views": 290337,
+   "likes": 12152,
+   "coments": 702
+  },
+  {
+   "canal": "Nerds de Negócios",
+   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
+   "titulo": "O YOUTUBE MUDOU PRA SEMPRE - FAÇA ISSO OU PERCA VIEWS",
+   "publicado": "2026-10-11",
+   "duracao": "PT30M6S",
+   "views": 290096,
+   "likes": 8667,
+   "coments": 594
+  },
+  {
+   "canal": "kaye.creatives",
+   "canalId": "UCDHy_qf3CJ8azlfbJKEGIHw",
+   "titulo": "100K Subscribers in 90 Days : 3 Steps to Grow Your YouTube Channel in 2027",
+   "publicado": "2026-12-02",
+   "duracao": "PT11M39S",
+   "views": 289956,
+   "likes": 7614,
+   "coments": 83
+  },
+  {
+   "canal": "Rory Alexander",
+   "canalId": "UCqPNuJUqqn9QBZiq1QEW_UA",
+   "titulo": "50 Gran Turismo Tips from Beginner to Advanced",
+   "publicado": "2026-09-06",
+   "duracao": "PT27M49S",
+   "views": 287903,
+   "likes": 5735,
+   "coments": 112
+  },
+  {
+   "canal": "It's ASM",
+   "canalId": "UCgNWBo7TLqiyJSFseIIDBLg",
+   "titulo": "Why You Shouldn't Start a Faceless YouTube Channel in 2027",
+   "publicado": "2026-12-22",
+   "duracao": "PT8M58S",
+   "views": 281056,
+   "likes": 3114,
+   "coments": 427
+  },
+  {
+   "canal": "Mago do Algoritmo",
+   "canalId": "UC-xAY8Ix7leBmV48IvMyTlA",
+   "titulo": "como uso CLAUDE pra monetizar canais toda semana (MOSTREI TUDO)",
+   "publicado": "2026-11-03",
+   "duracao": "PT29M30S",
+   "views": 280753,
+   "likes": 7522,
+   "coments": 380
+  },
+  {
+   "canal": "Technical Yogi",
+   "canalId": "UCA7RxVq2pMGYp_-Qo4S2dEw",
+   "titulo": "YouTube Monetization Rules 2026 | हर Creator को ये Rules पता होने चाहिए",
+   "publicado": "2026-09-04",
+   "duracao": "PT1M49S",
+   "views": 280292,
+   "likes": 4986,
+   "coments": 130
+  },
+  {
+   "canal": "E'Calm",
+   "canalId": "UCHgNhvr0Z46KN12mSFmgTRA",
+   "titulo": "How I Make $120,642.83/month Posting AI Videos On YouTube (Full System)",
+   "publicado": "2026-10-16",
+   "duracao": "PT25M20S",
+   "views": 271889,
+   "likes": 6163,
+   "coments": 105
+  },
+  {
+   "canal": "Alex Ferr",
+   "canalId": "UCnyvqUpu8hyfCwMWDA3RjTQ",
+   "titulo": "Así Creo Shorts de 13M de Visitas con Claude en 10 Minutos",
+   "publicado": "2026-11-08",
+   "duracao": "PT10M14S",
+   "views": 270350,
+   "likes": 7791,
+   "coments": 313
+  },
+  {
+   "canal": "1 TECH IS FAKE",
+   "canalId": "UCrCGS9Wd_jqix7_r5IV-5ZA",
+   "titulo": "YouTube Monetization के नए Rules! YouTube Channel Monetize कैसे करें? पूरा तरीका #youtubecreator",
+   "publicado": "2026-09-16",
+   "duracao": "PT11S",
+   "views": 249000,
+   "likes": 1675,
+   "coments": 20
+  },
+  {
+   "canal": "RunnyIA",
+   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
+   "titulo": "3 Formas Burras Porém FÁCEIS de Conseguir 1,000 Inscritos no YouTube",
+   "publicado": "2026-10-19",
+   "duracao": "PT6M56S",
+   "views": 246905,
+   "likes": 7553,
+   "coments": 566
+  },
+  {
+   "canal": "Ronald De la hoz - Mensajero de Dios",
+   "canalId": "UCT_H6mZ15SWOo0akXpit2kA",
+   "titulo": "Cómo Ganar Dinero con YouTube Shorts: Los 4 CLICS para Multiplicar tus Ingresos 🔥💸",
+   "publicado": "2026-09-25",
+   "duracao": "PT17M18S",
+   "views": 236454,
+   "likes": 5027,
+   "coments": 868
+  },
+  {
+   "canal": "Alejavi Rivera",
+   "canalId": "UCxcDzs-4quJV4QsairlFYNg",
+   "titulo": "Google acaba de Regalar los Vídeos Largos con Audio por IA GRATIS",
+   "publicado": "2026-09-27",
+   "duracao": "PT26M33S",
+   "views": 231254,
+   "likes": 4878,
+   "coments": 291
+  },
+  {
+   "canal": "Nerds de Negócios",
+   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
+   "titulo": "FALTAM 20 DIAS! CRIE SEU CANAL DE GTA 6",
+   "publicado": "2026-11-02",
+   "duracao": "PT16M36S",
+   "views": 229907,
+   "likes": 6928,
+   "coments": 405
+  },
+  {
+   "canal": "bárbara ",
+   "canalId": "UCY6T4VpZzxVcbZmkGija12A",
+   "titulo": "o YouTube mudou minha vida e pode mudar a sua tbm! (+ dicas para começar).",
+   "publicado": "2026-09-24",
+   "duracao": "PT21M57S",
+   "views": 225822,
+   "likes": 9096,
+   "coments": 773
+  },
+  {
+   "canal": "Erika De la Vega Oficial",
+   "canalId": "UCme-C1tkyfuW57ZrlFmkFig",
+   "titulo": "Lo Que Estás Perdiendo Por No Tener Un Canal De YouTube | Eloisa Wolf y Erika de la Vega",
+   "publicado": "2026-09-24",
+   "duracao": "PT1H38M9S",
+   "views": 219659,
+   "likes": 5822,
+   "coments": 515
+  },
+  {
+   "canal": "Sem Juridiquês",
+   "canalId": "UCp_ZM721XRIxVVjOCmkNyrA",
+   "titulo": "A VERDADE sobre o caso do canal Ossos Perdidos é pior do que você imagina ",
+   "publicado": "2026-12-26",
+   "duracao": "PT15M52S",
+   "views": 215528,
+   "likes": 5045,
+   "coments": 370
+  },
+  {
+   "canal": "Guilherme Gomes",
+   "canalId": "UCj62-RLrcQVn1FvOyBWd_vw",
+   "titulo": "Passei 7 Dias tentando crescer um canal de Games do ZERO",
+   "publicado": "2026-11-01",
+   "duracao": "PT31M12S",
+   "views": 207546,
+   "likes": 4675,
+   "coments": 174
+  },
+  {
+   "canal": "Gêmeos Investem",
+   "canalId": "UC-hA65Fjv5X8h-J92zc_L8Q",
+   "titulo": "RENDA EXTRA FAZENDO CANAL DE IA SEM APARECER NO YOUTUBE!",
+   "publicado": "2026-11-11",
+   "duracao": "PT11M6S",
+   "views": 206277,
+   "likes": 3758,
+   "coments": 255
+  },
+  {
+   "canal": "BMA",
+   "canalId": "UChusAok6psdzSxZFL_nEHAg",
+   "titulo": "R$ 70 MIL em 30 dias com 1 CANAL DARK usando CLAUDE CODE",
+   "publicado": "2026-12-21",
+   "duracao": "PT12M51S",
+   "views": 201711,
+   "likes": 5081,
+   "coments": 161
+  },
+  {
+   "canal": "Joaquín Barberá - Inteligencia Artificial",
+   "canalId": "UCYdEAbC7JrC8fBt8OoDwoJQ",
+   "titulo": "Crea Vídeos de Animaciones Virales con IA (Gratis) - Tutorial completo",
+   "publicado": "2026-11-03",
+   "duracao": "PT18M13S",
+   "views": 199035,
+   "likes": 4278,
+   "coments": 315
+  },
+  {
+   "canal": "Tutty",
+   "canalId": "UCYGZuNQtw3ic4pMs5zt8snA",
+   "titulo": "Criei uma FÁBRICA de VÍDEOS com o Claude pra fazer R$10 Mil no TikTok",
+   "publicado": "2026-11-02",
+   "duracao": "PT6M50S",
+   "views": 198943,
+   "likes": 5980,
+   "coments": 348
+  },
+  {
+   "canal": "Alejavi Rivera",
+   "canalId": "UCxcDzs-4quJV4QsairlFYNg",
+   "titulo": "Por fin... Estas IAs de Vídeo generan TODO GRATIS y SIN Límites",
+   "publicado": "2026-10-04",
+   "duracao": "PT27M42S",
+   "views": 198856,
+   "likes": 4264,
+   "coments": 223
+  },
+  {
+   "canal": "Fala aí Bigode",
+   "canalId": "UCJ3urN688ZhmX0niOgTLxJg",
+   "titulo": "Fiz um vídeo animado SÓ com IA (passo a passo) 🧔 #monetização",
+   "publicado": "2026-11-23",
+   "duracao": "PT55S",
+   "views": 198076,
+   "likes": 6832,
+   "coments": 617
+  },
+  {
+   "canal": "Gêmeos Investem",
+   "canalId": "UC-hA65Fjv5X8h-J92zc_L8Q",
+   "titulo": "MELHOR IA DE VÍDEOS PARA FAZER CANAL SEM APARECER!",
+   "publicado": "2026-10-27",
+   "duracao": "PT10M22S",
+   "views": 197579,
+   "likes": 3574,
+   "coments": 119
+  },
+  {
+   "canal": "Edwin Arenas",
+   "canalId": "UCG3JyRQGhbJdNxd_h_X_5BQ",
+   "titulo": "La NUEVA IA para Crear VIDEOS LARGOS GRATIS 🤯",
+   "publicado": "2026-10-04",
+   "duracao": "PT17M59S",
+   "views": 197160,
+   "likes": 5220,
+   "coments": 671
+  },
+  {
+   "canal": "Victtor",
+   "canalId": "UC9RQAzlnhxDkl6931RyRRDA",
+   "titulo": "así es cómo me hice millonario gracias a youtube shorts",
+   "publicado": "2026-09-15",
+   "duracao": "PT5M17S",
+   "views": 196905,
+   "likes": 5485,
+   "coments": 239
   },
   {
    "canal": "Creative Blessing",
@@ -1505,39 +1432,9 @@
    "titulo": "You Can Now Get 1,000 YouTube Subscribers Without Uploading Videos!",
    "publicado": "2026-11-29",
    "duracao": "PT10M16S",
-   "views": 126668,
-   "likes": 2983,
-   "coments": 6958
-  },
-  {
-   "canal": "Gustavo de Castro",
-   "canalId": "UCUIMnQ3g4SvoqIw7MMQ9gOg",
-   "titulo": "CRIANDO TIKTOK DARK PARA MONETIZAR RÁPIDO E GANHAR DINHEIRO (pode copiar.)",
-   "publicado": "2026-08-27",
-   "duracao": "PT18M48S",
-   "views": 126029,
-   "likes": 4309,
-   "coments": 172
-  },
-  {
-   "canal": "RunnyIA",
-   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
-   "titulo": "é RIDÍCULO, mas faz Qualquer canal Monetizar no Youtube",
-   "publicado": "2026-11-15",
-   "duracao": "PT7M4S",
-   "views": 123491,
-   "likes": 4592,
-   "coments": 351
-  },
-  {
-   "canal": "Frank Medrano",
-   "canalId": "UCP8wqLAt5qYMmOwMB7-mvTQ",
-   "titulo": "3 Tips for Beginners. @macrofitfitness",
-   "publicado": "2026-10-04",
-   "duracao": "PT35S",
-   "views": 123156,
-   "likes": 1904,
-   "coments": 21
+   "views": 193708,
+   "likes": 4515,
+   "coments": 9241
   },
   {
    "canal": "Coleooy | Chess Teacher",
@@ -1545,39 +1442,179 @@
    "titulo": "5 Beginner Chess Tips you MUST KNOW",
    "publicado": "2026-11-26",
    "duracao": "PT2M15S",
-   "views": 123096,
-   "likes": 3493,
-   "coments": 36
+   "views": 192324,
+   "likes": 5287,
+   "coments": 46
   },
   {
-   "canal": "Diego Alex",
-   "canalId": "UCwdVwYRkHskA8slkedNZeJw",
-   "titulo": "Claude + ChatGPT = R$ 202.712,82 em 90 dias com 1 canal no youtube",
-   "publicado": "2026-09-20",
-   "duracao": "PT19M31S",
-   "views": 121769,
-   "likes": 3772,
-   "coments": 294
+   "canal": "RunnyIA",
+   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
+   "titulo": "é RIDÍCULO, mas faz Qualquer canal Monetizar no Youtube",
+   "publicado": "2026-11-15",
+   "duracao": "PT7M4S",
+   "views": 184420,
+   "likes": 6339,
+   "coments": 431
   },
   {
-   "canal": "Ale Ferr",
-   "canalId": "UCnyvqUpu8hyfCwMWDA3RjTQ",
-   "titulo": "El Nuevo Claude Crea Canales de YouTube en AUTOMÁTICO con 1 Prompt",
-   "publicado": "2026-10-05",
-   "duracao": "PT12M42S",
-   "views": 119021,
-   "likes": 3096,
-   "coments": 170
+   "canal": "Abraham Aragón",
+   "canalId": "UCVrloBB3Q8kckMC0kgZIU9Q",
+   "titulo": "NO PAGUES MÁS: Esta IA crea VÍDEOS LARGOS COMPLETOS GRATIS",
+   "publicado": "2026-10-12",
+   "duracao": "PT22M57S",
+   "views": 177370,
+   "likes": 4315,
+   "coments": 207
+  },
+  {
+   "canal": "AFK Fennix",
+   "canalId": "UCSyIBqz_VkBdMEO7NDls9Rg",
+   "titulo": "Dando dicas pra iniciantes",
+   "publicado": "2026-12-09",
+   "duracao": "PT26S",
+   "views": 172691,
+   "likes": 1395,
+   "coments": 21
+  },
+  {
+   "canal": "Andrew Shpanchuk | Web3 & AI ",
+   "canalId": "UCbIvh96M6zps5ZKO-8AvVsA",
+   "titulo": "Claude learns skills from YouTube tutorials #AI #ClaudeAI #AITools",
+   "publicado": "2026-12-19",
+   "duracao": "PT1M15S",
+   "views": 171420,
+   "likes": 6095,
+   "coments": 2260
+  },
+  {
+   "canal": "Jorge Serratos",
+   "canalId": "UCcm-t4sVAZQes5Mqt5kymEw",
+   "titulo": "Ex DIRECTORA DE GOOGLE enseña: cómo hacer DINERO tu canal de YouTube |Eloísa Wolf| #547 SINERGÉTICOS",
+   "publicado": "2026-10-15",
+   "duracao": "PT1H45M50S",
+   "views": 171057,
+   "likes": 4027,
+   "coments": 469
+  },
+  {
+   "canal": "Jessy C.",
+   "canalId": "UC5A5HOnR8e4HJnkFKQ1kAbg",
+   "titulo": "how to grow a youtube channel from 0 in 2026 | get monetized before the 8,000 hour watch hours",
+   "publicado": "2026-09-27",
+   "duracao": "PT20M48S",
+   "views": 170644,
+   "likes": 3669,
+   "coments": 1120
+  },
+  {
+   "canal": "Hora de Negócios",
+   "canalId": "UCIe04HVUJNcZOEwXML6DDSA",
+   "titulo": "COMO CRIAR UM CANAL DARK DO ZERO USANDO IA EM 20 MINUTOS (PASSO A PASSO)",
+   "publicado": "2026-10-08",
+   "duracao": "PT17M50S",
+   "views": 169883,
+   "likes": 5536,
+   "coments": 171
   },
   {
    "canal": "Nerds de Negócios",
    "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
-   "titulo": "SEUS TÍTULOS ESTÃO MATANDO O SEU CANAL! [Aprenda a consertar isso hoje]",
-   "publicado": "2026-09-28",
-   "duracao": "PT15M11S",
-   "views": 115961,
-   "likes": 2922,
-   "coments": 251
+   "titulo": "O MAIOR ERRO QUE UM CANAL INICIANTE PODE COMETER",
+   "publicado": "2026-11-11",
+   "duracao": "PT10M21S",
+   "views": 165049,
+   "likes": 4532,
+   "coments": 652
+  },
+  {
+   "canal": "CNN Brasil",
+   "canalId": "UCvdwhh_fDyWccR42-rReZLw",
+   "titulo": "ENEM 2026 COMEÇA HOJE PARA 5 MILHÕES DE INSCRITOS - CNN AGORA MANHÃ",
+   "publicado": "2026-11-08",
+   "duracao": "PT2H25M54S",
+   "views": 157804,
+   "likes": 0,
+   "coments": 7
+  },
+  {
+   "canal": "Hotmart",
+   "canalId": "UCtHpJ-e56w6ATVUeoEBJWDg",
+   "titulo": "REVELADAS as 6 MUDANÇAS no YOUTUBE (Shorts, IA, Shopping e Algoritmo)",
+   "publicado": "2026-09-14",
+   "duracao": "PT54M59S",
+   "views": 155444,
+   "likes": 4042,
+   "coments": 393
+  },
+  {
+   "canal": "Tutoriales Informáticos + IA",
+   "canalId": "UCWIh59roXmtyvwoMR93gWzA",
+   "titulo": "Cómo crear VIDEOS LARGOS de STICKMAN con IA 100% GRATIS",
+   "publicado": "2026-09-03",
+   "duracao": "PT14M51S",
+   "views": 154528,
+   "likes": 3252,
+   "coments": 133
+  },
+  {
+   "canal": "Alex Ferr",
+   "canalId": "UCnyvqUpu8hyfCwMWDA3RjTQ",
+   "titulo": "Claude me Monetizó Mi Canal con 1 Video",
+   "publicado": "2026-11-13",
+   "duracao": "PT20M4S",
+   "views": 138048,
+   "likes": 3469,
+   "coments": 177
+  },
+  {
+   "canal": "Ronald De la hoz - Mensajero de Dios",
+   "canalId": "UCT_H6mZ15SWOo0akXpit2kA",
+   "titulo": "Cómo Crear Videos Animados con IA para YouTube y Monetizarlos | Paso a Paso",
+   "publicado": "2026-09-18",
+   "duracao": "PT29M43S",
+   "views": 137872,
+   "likes": 4597,
+   "coments": 1035
+  },
+  {
+   "canal": "Nerds de Negócios",
+   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
+   "titulo": "A IA DO YOUTUBE ASSISTE SEUS VÍDEOS [e escolhe quem vai viralizar]",
+   "publicado": "2026-09-06",
+   "duracao": "PT14M37S",
+   "views": 134376,
+   "likes": 4129,
+   "coments": 318
+  },
+  {
+   "canal": "Alex Ferr",
+   "canalId": "UCnyvqUpu8hyfCwMWDA3RjTQ",
+   "titulo": "El Nuevo Claude Crea Canales de YouTube en AUTOMÁTICO con 1 Prompt",
+   "publicado": "2026-10-05",
+   "duracao": "PT12M42S",
+   "views": 128223,
+   "likes": 3222,
+   "coments": 175
+  },
+  {
+   "canal": "Hora de Negócios",
+   "canalId": "UCIe04HVUJNcZOEwXML6DDSA",
+   "titulo": "COMO GANHAR SEGUIDORES NO INSTAGRAM COM O MUSE AI DE GRAÇA (PASSO A PASSO)",
+   "publicado": "2026-12-22",
+   "duracao": "PT14M52S",
+   "views": 124600,
+   "likes": 3641,
+   "coments": 85
+  },
+  {
+   "canal": "GT TUTORIAIS",
+   "canalId": "UCBJ8M_OpTPgGG8-l2UCjz2w",
+   "titulo": "COMO CRIAR UM CANAL NO YOUTUBE PELO CELULAR EM 2026! 🔥",
+   "publicado": "2026-10-31",
+   "duracao": "PT16S",
+   "views": 121382,
+   "likes": 640,
+   "coments": 17
   },
   {
    "canal": "Pat Machadu",
@@ -1585,29 +1622,29 @@
    "titulo": "Como conseguir 4000 horas no YouTube antes que tudo mude",
    "publicado": "2026-10-15",
    "duracao": "PT18M58S",
-   "views": 112948,
-   "likes": 4100,
-   "coments": 766
+   "views": 120839,
+   "likes": 4333,
+   "coments": 794
   },
   {
-   "canal": "Nicolas Rojas - Youtube Faceless",
-   "canalId": "UCgjPAWhG8I6pSW_qLD9TU0w",
-   "titulo": "Asi MONETIZO Canales en 9 dias (SOLO COPIAME) l Youtube Faceless",
-   "publicado": "2026-08-17",
-   "duracao": "PT24M58S",
-   "views": 110841,
-   "likes": 3813,
-   "coments": 435
+   "canal": "Dayy_rramos",
+   "canalId": "UC_uDZx8I1XVwsRAJ3BYOi6g",
+   "titulo": "é só colocar café no shampoo e o seu CABELO vai crescer demais #dicascapilares #cabelo",
+   "publicado": "2026-11-20",
+   "duracao": "PT1M1S",
+   "views": 119643,
+   "likes": 2689,
+   "coments": 134
   },
   {
-   "canal": "Além da Ciência - Sérgio Sacani",
-   "canalId": "UCMbGt0MuxDW6rQAX_Ih8gvQ",
-   "titulo": "COMO CRIAR SEU 1º AGENTE DE IA (O GUIA COMPLETO COM SÉRGIO SACANI) | AULA 1/2",
-   "publicado": "2026-08-18",
-   "duracao": "PT1H24M25S",
-   "views": 109150,
-   "likes": 3868,
-   "coments": 0
+   "canal": "Nerds de Negócios",
+   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
+   "titulo": "SEUS TÍTULOS ESTÃO MATANDO O SEU CANAL! [Aprenda a consertar isso hoje]",
+   "publicado": "2026-09-28",
+   "duracao": "PT15M11S",
+   "views": 117189,
+   "likes": 2956,
+   "coments": 256
   },
   {
    "canal": "Nerds de Negócios",
@@ -1615,29 +1652,19 @@
    "titulo": "O METODO QUE EU USO PARA CRESCER 40 CANAIS AO MESMO TEMPO",
    "publicado": "2026-11-08",
    "duracao": "PT37M14S",
-   "views": 107596,
-   "likes": 3810,
-   "coments": 230
+   "views": 115975,
+   "likes": 4031,
+   "coments": 236
   },
   {
-   "canal": "Creative Blessing",
-   "canalId": "UCau9TpAAAAqTsed8c1qiIKw",
-   "titulo": "Goodnews!!! YouTube Monetization Just Got EASIERI These Livestream Will Get Small channels Monetized",
-   "publicado": "2026-10-29",
-   "duracao": "PT11M9S",
-   "views": 102402,
-   "likes": 1651,
-   "coments": 4341
-  },
-  {
-   "canal": "Hora do Gayme",
-   "canalId": "UCuKb1WbQai5gm9jBSUqX00A",
-   "titulo": "NEM TUDO ESTÁ PERDIDO!!! - Guia DEFINITIVO para INICIANTES | Aniimo",
-   "publicado": "2026-09-19",
-   "duracao": "PT19M43S",
-   "views": 97774,
-   "likes": 1748,
-   "coments": 69
+   "canal": "LaiGamePlay",
+   "canalId": "UCtCic95UIGH-ZrzIe-I5zHQ",
+   "titulo": "🎮 COMO JOGAR ROBURBIA? GUIA COMPLETO PARA INICIANTES!",
+   "publicado": "2026-12-08",
+   "duracao": "PT22M23S",
+   "views": 108486,
+   "likes": 1615,
+   "coments": 140
   },
   {
    "canal": "Emerson Machado",
@@ -1645,49 +1672,9 @@
    "titulo": "Crescer no YouTube é Ridiculamente Fácil (Se souber disso)",
    "publicado": "2026-11-18",
    "duracao": "PT16M33S",
-   "views": 93091,
-   "likes": 2277,
-   "coments": 99
-  },
-  {
-   "canal": "CKX",
-   "canalId": "UCYdNzGpnk6hAtU0eV9QOVSA",
-   "titulo": "DICAS PARA INICIANTES NO GTA 6  | Dicas, truques e mais",
-   "publicado": "2026-11-18",
-   "duracao": "PT18M16S",
-   "views": 87614,
-   "likes": 1454,
-   "coments": 35
-  },
-  {
-   "canal": "Filippei",
-   "canalId": "UCfQp7AfXsDo-rqX-jx_4oQQ",
-   "titulo": "DICAS PARA INICIANTES NO MINECRAFT!!",
-   "publicado": "2026-09-13",
-   "duracao": "PT21S",
-   "views": 78928,
-   "likes": 1194,
-   "coments": 15
-  },
-  {
-   "canal": "Lásaro Do Carmo Júnior",
-   "canalId": "UCMtI__IJ6PC-zFpaYxrJ4Cg",
-   "titulo": "Como crescer e lucrar mais: as estratégias do G4 (Bruno Nardon) | O Padrinho Podcast",
-   "publicado": "2026-11-03",
-   "duracao": "PT2H18M12S",
-   "views": 77397,
-   "likes": 1671,
-   "coments": 52
-  },
-  {
-   "canal": "RunnyIA",
-   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
-   "titulo": "Esse Método está Bombando Canais Pequenos (sério)",
-   "publicado": "2026-09-23",
-   "duracao": "PT5M39S",
-   "views": 77372,
-   "likes": 2853,
-   "coments": 353
+   "views": 96257,
+   "likes": 2359,
+   "coments": 109
   },
   {
    "canal": "Lais Fernanda",
@@ -1695,179 +1682,49 @@
    "titulo": "NOVA IA 100% GRATUITA CRIE 100 VÍDEOS POR DIA SEM ASSINAR NADA (Tiktok Shop, YouTube Dark)",
    "publicado": "2026-10-14",
    "duracao": "PT12M14S",
-   "views": 76520,
-   "likes": 2070,
-   "coments": 52
+   "views": 94222,
+   "likes": 2406,
+   "coments": 57
   },
   {
-   "canal": "Dark Vins",
-   "canalId": "UCO6a3hQInBVwx0g6EspDVHw",
-   "titulo": "é BESTA, mas OBRIGA o Youtube a Recomendar Seus Videos",
-   "publicado": "2026-10-15",
-   "duracao": "PT6M",
-   "views": 70114,
-   "likes": 2137,
-   "coments": 125
+   "canal": "CKX",
+   "canalId": "UCYdNzGpnk6hAtU0eV9QOVSA",
+   "titulo": "DICAS PARA INICIANTES NO GTA 6  | Dicas, truques e mais",
+   "publicado": "2026-11-18",
+   "duracao": "PT18M16S",
+   "views": 90122,
+   "likes": 1474,
+   "coments": 36
   },
   {
-   "canal": "Edu Dark",
-   "canalId": "UCKSxZ8TGnC6nNiScflcCS_Q",
-   "titulo": "Como Criar Curtas de Animação Virais Usando o Claude (Fluxo Completo)",
-   "publicado": "2026-11-02",
-   "duracao": "PT8M43S",
-   "views": 68786,
-   "likes": 1730,
-   "coments": 95
-  },
-  {
-   "canal": "Rafa Silva",
-   "canalId": "UCdK1BWb4fKBRyLJcHJrRQ3w",
-   "titulo": "COMO CRIAR UM CANAL DARK DE MÚSICA COM IA GRÁTIS NO YOUTUBE PASSO A PASSO (CANAL DARK NA PRÁTICA)",
-   "publicado": "2026-10-31",
-   "duracao": "PT28M24S",
-   "views": 67196,
-   "likes": 2664,
-   "coments": 1129
-  },
-  {
-   "canal": "Nerds de Negócios",
-   "canalId": "UCbTAwyq6nWOLnFag-PR0XVw",
-   "titulo": "YOUTUBE VAI AUMENTAR AS VIEWS DE TODO MUNDO!",
-   "publicado": "2026-08-19",
-   "duracao": "PT10M53S",
-   "views": 67170,
-   "likes": 5084,
-   "coments": 350
-  },
-  {
-   "canal": "Escola para Youtubers - Caique Pereira",
-   "canalId": "UCZSgdos4txBF1LtaAktpWGA",
-   "titulo": "Seu YouTube Recap Não Aparece? Faça Isso",
+   "canal": "Hendrick brayan",
+   "canalId": "UCwIyCreCX7vO-DsFyUZHs0A",
+   "titulo": "Como Criar Vídeos Animados Virais com o Claude (Passo a Passo)",
    "publicado": "2026-12-01",
-   "duracao": "PT50S",
-   "views": 62037,
-   "likes": 557,
-   "coments": 68
+   "duracao": "PT2M51S",
+   "views": 87991,
+   "likes": 2955,
+   "coments": 87
   },
   {
-   "canal": "Silas Dark",
-   "canalId": "UCY65IXutwmVzrd8sZrRJwLA",
-   "titulo": "CLAUDE CODE + YOUTUBE: É Assim Que Estou Criando Vídeos Milionários SEM EDITAR NADA!",
-   "publicado": "2026-11-02",
-   "duracao": "PT30M14S",
-   "views": 57696,
-   "likes": 1914,
-   "coments": 721
+   "canal": "Lásaro Do Carmo Júnior",
+   "canalId": "UCMtI__IJ6PC-zFpaYxrJ4Cg",
+   "titulo": "Como crescer e lucrar mais: as estratégias do G4 (Bruno Nardon) | O Padrinho Podcast",
+   "publicado": "2026-11-03",
+   "duracao": "PT2H18M12S",
+   "views": 82196,
+   "likes": 1763,
+   "coments": 54
   },
   {
-   "canal": "COMPLEXO E-SPORTS",
-   "canalId": "UCZVTm2NyMbOOeO91zEXiGoQ",
-   "titulo": "COMO PEGAR O VERIFICADO NO FREE FIRE EM 2026! 😱 #freefire #vefificadofreefire",
-   "publicado": "2026-08-16",
-   "duracao": "PT1M5S",
-   "views": 57343,
-   "likes": 3620,
-   "coments": 48
-  },
-  {
-   "canal": "Thifel",
-   "canalId": "UCnTbfB2e6lecraUb8HIsiOQ",
-   "titulo": "VOX SEAS! GUIA COMPLETO PARA INICIANTES! COMECE SUA JORNADA!",
-   "publicado": "2026-11-15",
-   "duracao": "PT9M18S",
-   "views": 50586,
-   "likes": 715,
-   "coments": 23
-  },
-  {
-   "canal": "Ghostz MMOs",
-   "canalId": "UCbYh71xppTVL387obQ2HJqQ",
-   "titulo": "AION 2 - DICAS PRA INICIANTES!",
-   "publicado": "2026-10-06",
-   "duracao": "PT10M15S",
-   "views": 50454,
-   "likes": 1337,
-   "coments": 135
-  },
-  {
-   "canal": "Rafa Silva",
-   "canalId": "UCdK1BWb4fKBRyLJcHJrRQ3w",
-   "titulo": "COMO CRIAR UM CANAL DARK COM IA NO CLAUDE GRÁTIS (CANAL DARK NO YOUTUBE NA PRÁTICA)",
-   "publicado": "2026-11-14",
-   "duracao": "PT22M41S",
-   "views": 48401,
-   "likes": 1960,
-   "coments": 441
-  },
-  {
-   "canal": "Professor Paulinho Kuririn",
-   "canalId": "UC5Gc6Jzqnylz4nsw-6MhS-g",
-   "titulo": "Redação para iniciantes",
-   "publicado": "2026-09-01",
-   "duracao": "PT15M18S",
-   "views": 48384,
-   "likes": 4249,
-   "coments": 96
-  },
-  {
-   "canal": "John Heine",
-   "canalId": "UCyTvGCk85FDuXpL-5LUfU6g",
-   "titulo": "O Fim dos Canais Dark?Ele Descobriu a Lógica da Desmonetização!",
-   "publicado": "2026-11-30",
-   "duracao": "PT25M41S",
-   "views": 47240,
-   "likes": 1201,
-   "coments": 115
-  },
-  {
-   "canal": "Pássaro de Hermes",
-   "canalId": "UCfIwli4MmoUXdw94qEUwTUw",
-   "titulo": "Dicas ESSENCIAIS para iniciantes! Tudo que você precisa saber | Once Human",
-   "publicado": "2026-08-25",
-   "duracao": "PT20M34S",
-   "views": 47229,
-   "likes": 991,
-   "coments": 99
-  },
-  {
-   "canal": "Jon Fortuna IA",
-   "canalId": "UCMWTFvZ6Wo-vnEYH2LRQI5Q",
-   "titulo": "Crie VÍDEOS LONGOS com IA 100% GRÁTIS E ILIMITADA – melhor ia para criar videos (Grok)",
-   "publicado": "2026-11-16",
-   "duracao": "PT25M5S",
-   "views": 46186,
-   "likes": 1378,
-   "coments": 275
-  },
-  {
-   "canal": "LABS",
-   "canalId": "UC71-YIjjuj6TeVj_cRqQMGQ",
-   "titulo": "Eu Automatizei Todo o Meu Canal Dark com ChatGPT Astra 6",
-   "publicado": "2026-09-20",
-   "duracao": "PT11M2S",
-   "views": 42381,
-   "likes": 896,
-   "coments": 40
-  },
-  {
-   "canal": "O Milionário ",
-   "canalId": "UCXMYnSPdvSFKuDU-M-70QGQ",
-   "titulo": "R$1.000 Por Dia com Canal Dark em 2026 (Criando do Zero com IA)",
-   "publicado": "2026-10-10",
-   "duracao": "PT13M40S",
-   "views": 42236,
-   "likes": 1572,
-   "coments": 563
-  },
-  {
-   "canal": "The Tyrons ",
-   "canalId": "UCqWxujdJYvzQTUH56yNfAjQ",
-   "titulo": "Clonei um Canal Dark que FATURA $3.200/Mês usando IA",
-   "publicado": "2026-09-15",
-   "duracao": "PT8M40S",
-   "views": 41464,
-   "likes": 930,
-   "coments": 61
+   "canal": "RunnyIA",
+   "canalId": "UChvrqKmSV97PJuy53UmJhRQ",
+   "titulo": "Esse Método está Bombando Canais Pequenos (sério)",
+   "publicado": "2026-09-23",
+   "duracao": "PT5M39S",
+   "views": 80041,
+   "likes": 2940,
+   "coments": 358
   },
   {
    "canal": "Jacqueline Coelho",
@@ -1875,29 +1732,229 @@
    "titulo": "Criei um Canal Infantil com IA para Ganhar Dinheiro no YouTube (Passo a Passo)",
    "publicado": "2026-11-19",
    "duracao": "PT27M30S",
-   "views": 41034,
-   "likes": 991,
-   "coments": 80
+   "views": 77254,
+   "likes": 1598,
+   "coments": 111
   },
   {
-   "canal": "Hrtec",
-   "canalId": "UC1GKRSr0tuSpEhr_MQT3c2Q",
-   "titulo": "PRESENTE SECRETO DO YOUTUBE",
-   "publicado": "2026-11-23",
-   "duracao": "PT22S",
-   "views": 40096,
-   "likes": 1501,
-   "coments": 133
+   "canal": "Dark Vins",
+   "canalId": "UCO6a3hQInBVwx0g6EspDVHw",
+   "titulo": "é BESTA, mas OBRIGA o Youtube a Recomendar Seus Videos",
+   "publicado": "2026-10-15",
+   "duracao": "PT6M",
+   "views": 70682,
+   "likes": 2149,
+   "coments": 125
   },
   {
-   "canal": "Jhonatas Silva",
-   "canalId": "UCtWjL95b4wsQZ4IWYlvvdlQ",
-   "titulo": "DO ZERO A 2MIL SEGUIDORES EM 24H (MONETIZAR TIKTOK SHOP RÁPIDO)",
-   "publicado": "2026-09-30",
-   "duracao": "PT16M38S",
-   "views": 37510,
-   "likes": 1027,
-   "coments": 87
+   "canal": "Rafa Silva",
+   "canalId": "UCdK1BWb4fKBRyLJcHJrRQ3w",
+   "titulo": "COMO CRIAR UM CANAL DARK DE MÚSICA COM IA GRÁTIS NO YOUTUBE PASSO A PASSO (CANAL DARK NA PRÁTICA)",
+   "publicado": "2026-10-31",
+   "duracao": "PT28M24S",
+   "views": 68121,
+   "likes": 2684,
+   "coments": 1131
+  },
+  {
+   "canal": "Escola para Youtubers - Caique Pereira",
+   "canalId": "UCZSgdos4txBF1LtaAktpWGA",
+   "titulo": "Seu YouTube Recap Não Aparece? Faça Isso",
+   "publicado": "2026-12-01",
+   "duracao": "PT50S",
+   "views": 67074,
+   "likes": 598,
+   "coments": 72
+  },
+  {
+   "canal": "Silas Dark",
+   "canalId": "UCY65IXutwmVzrd8sZrRJwLA",
+   "titulo": "CLAUDE CODE + YOUTUBE: É Assim Que Estou Criando Vídeos Milionários SEM EDITAR NADA!",
+   "publicado": "2026-11-02",
+   "duracao": "PT30M14S",
+   "views": 59333,
+   "likes": 1945,
+   "coments": 730
+  },
+  {
+   "canal": "Thifel",
+   "canalId": "UCnTbfB2e6lecraUb8HIsiOQ",
+   "titulo": "VOX SEAS! GUIA COMPLETO PARA INICIANTES! COMECE SUA JORNADA!",
+   "publicado": "2026-11-15",
+   "duracao": "PT9M18S",
+   "views": 54505,
+   "likes": 767,
+   "coments": 24
+  },
+  {
+   "canal": "Rafa Silva",
+   "canalId": "UCdK1BWb4fKBRyLJcHJrRQ3w",
+   "titulo": "COMO CRIAR UM CANAL DARK COM IA NO CLAUDE GRÁTIS (CANAL DARK NO YOUTUBE NA PRÁTICA)",
+   "publicado": "2026-11-14",
+   "duracao": "PT22M41S",
+   "views": 53882,
+   "likes": 2071,
+   "coments": 466
+  },
+  {
+   "canal": "Biscoitão",
+   "canalId": "UCRuW0VuSaVfsSfniiKcWoFQ",
+   "titulo": "VIDEO INICIANTES COMPLETO | POKEIDLE.IO",
+   "publicado": "2026-11-14",
+   "duracao": "PT42M38S",
+   "views": 51348,
+   "likes": 948,
+   "coments": 68
+  },
+  {
+   "canal": "John Heine",
+   "canalId": "UCyTvGCk85FDuXpL-5LUfU6g",
+   "titulo": "O Fim dos Canais Dark?Ele Descobriu a Lógica da Desmonetização!",
+   "publicado": "2026-11-30",
+   "duracao": "PT25M41S",
+   "views": 50994,
+   "likes": 1269,
+   "coments": 128
+  },
+  {
+   "canal": "Ghostz MMOs",
+   "canalId": "UCbYh71xppTVL387obQ2HJqQ",
+   "titulo": "AION 2 - DICAS PRA INICIANTES!",
+   "publicado": "2026-10-06",
+   "duracao": "PT10M15S",
+   "views": 50933,
+   "likes": 1347,
+   "coments": 135
+  },
+  {
+   "canal": "Jon Fortuna IA",
+   "canalId": "UCMWTFvZ6Wo-vnEYH2LRQI5Q",
+   "titulo": "Crie VÍDEOS LONGOS com IA 100% GRÁTIS E ILIMITADA – melhor ia para criar videos (Grok)",
+   "publicado": "2026-11-16",
+   "duracao": "PT25M5S",
+   "views": 46996,
+   "likes": 1391,
+   "coments": 278
+  },
+  {
+   "canal": "The Tyrons ",
+   "canalId": "UCqWxujdJYvzQTUH56yNfAjQ",
+   "titulo": "Clonei um Canal Dark que FATURA $3.200/Mês usando IA",
+   "publicado": "2026-09-15",
+   "duracao": "PT8M40S",
+   "views": 45594,
+   "likes": 971,
+   "coments": 62
+  },
+  {
+   "canal": "O Milionário ",
+   "canalId": "UCXMYnSPdvSFKuDU-M-70QGQ",
+   "titulo": "R$1.000 Por Dia com Canal Dark em 2026 (Criando do Zero com IA)",
+   "publicado": "2026-10-10",
+   "duracao": "PT13M40S",
+   "views": 43965,
+   "likes": 1608,
+   "coments": 567
+  },
+  {
+   "canal": "LABS",
+   "canalId": "UC71-YIjjuj6TeVj_cRqQMGQ",
+   "titulo": "Eu Automatizei Todo o Meu Canal Dark com ChatGPT Astra 6",
+   "publicado": "2026-09-20",
+   "duracao": "PT11M2S",
+   "views": 43023,
+   "likes": 905,
+   "coments": 40
+  },
+  {
+   "canal": "Emerson Machado",
+   "canalId": "UCw76vopgf7lgUIdOWwCKICQ",
+   "titulo": "Como FORÇAR o YouTube a Crescer Seu Canal (EM 7 MINUTOS)",
+   "publicado": "2026-11-04",
+   "duracao": "PT7M15S",
+   "views": 41444,
+   "likes": 1101,
+   "coments": 146
+  },
+  {
+   "canal": "Alan Schencke",
+   "canalId": "UCLv1EAFOAWVetWyrzSz1JtA",
+   "titulo": "Como OBRIGAR o Youtube a Crescer seu Canal em 28 dias",
+   "publicado": "2026-12-02",
+   "duracao": "PT13M40S",
+   "views": 40550,
+   "likes": 941,
+   "coments": 61
+  },
+  {
+   "canal": "IA Online",
+   "canalId": "UCNfUk-FvKoRTSgWZm4TAbJQ",
+   "titulo": "Como Criar um Canal de Animação Infantil com IA (Tutorial Completo)",
+   "publicado": "2026-09-21",
+   "duracao": "PT24M45S",
+   "views": 39213,
+   "likes": 1309,
+   "coments": 71
+  },
+  {
+   "canal": "Lucas Almeida",
+   "canalId": "UCeKnB2daDFWGZPeDeHT5yWA",
+   "titulo": "COMO COMEÇAR NA UBER/99 POP DO JEITO CERTO! (DICAS PARA INICIANTES)",
+   "publicado": "2026-10-27",
+   "duracao": "PT50M42S",
+   "views": 38145,
+   "likes": 1368,
+   "coments": 102
+  },
+  {
+   "canal": "The Tyrons ",
+   "canalId": "UCqWxujdJYvzQTUH56yNfAjQ",
+   "titulo": "Clonei um Canal Dark de Roblox que Fatura US$ 17 MIL por Mês com IA!",
+   "publicado": "2026-11-10",
+   "duracao": "PT7M14S",
+   "views": 37953,
+   "likes": 754,
+   "coments": 56
+  },
+  {
+   "canal": "Vitoria Arduin",
+   "canalId": "UCYHWS9Fnmap2lgCOcw6DG0g",
+   "titulo": "Como ganhar 10 mil seguidores no Instagram em 2026  #instagram #ganharvisualizacoes",
+   "publicado": "2026-09-09",
+   "duracao": "PT42S",
+   "views": 37172,
+   "likes": 589,
+   "coments": 4
+  },
+  {
+   "canal": "Zac Dark",
+   "canalId": "UCGA6DRiDj9lJ18g8rn7ms3A",
+   "titulo": "Como CRIAR VÍDEOS VIRAIS e MONETIZAR usando o CLAUDE",
+   "publicado": "2026-11-10",
+   "duracao": "PT9M8S",
+   "views": 36896,
+   "likes": 1435,
+   "coments": 162
+  },
+  {
+   "canal": "Rafa Silva",
+   "canalId": "UCdK1BWb4fKBRyLJcHJrRQ3w",
+   "titulo": "FINALMENTE! Como Criar VÍDEOS com IA GRÁTIS e ILIMITADA! (Gerador de Vídeo com IA Grátis)",
+   "publicado": "2026-10-27",
+   "duracao": "PT20M14S",
+   "views": 35492,
+   "likes": 925,
+   "coments": 175
+  },
+  {
+   "canal": "Rafa Silva",
+   "canalId": "UCdK1BWb4fKBRyLJcHJrRQ3w",
+   "titulo": "COMO CRIAR UM CANAL DARK DE MÚSICA COM IA GRÁTIS QUE MONETIZA RÁPIDO NO YOUTUBE (AULÃO CANAL DARK)",
+   "publicado": "2026-11-08",
+   "duracao": "PT28M46S",
+   "views": 34089,
+   "likes": 1426,
+   "coments": 557
   }
  ],
  "nicho_canais": [
@@ -1906,9 +1963,18 @@
    "nome": "Joe HaTTab",
    "pais": "US",
    "criado": "2012-09-19",
-   "inscritos": 21500000,
-   "videos": 572,
-   "views": 3162310472
+   "inscritos": 21600000,
+   "videos": 573,
+   "views": 3208626099
+  },
+  {
+   "id": "UCriRvZSnEFPSMqSya2s2U6g",
+   "nome": "Banheiristas",
+   "pais": "BR",
+   "criado": "2016-01-03",
+   "inscritos": 10100000,
+   "videos": 1349,
+   "views": 4910796932
   },
   {
    "id": "UC4t2mdI8uAiJDJSRjiWJT1Q",
@@ -1920,40 +1986,31 @@
    "views": 4586984027
   },
   {
-   "id": "UCdlJx-w37viXFNq__qZ7ARQ",
-   "nome": "PAULINHO O LOKO",
-   "pais": "BR",
-   "criado": "2017-11-24",
-   "inscritos": 7980000,
-   "videos": 1476,
-   "views": 2983024352
-  },
-  {
    "id": "UCvdwhh_fDyWccR42-rReZLw",
    "nome": "CNN Brasil",
    "pais": "BR",
    "criado": "2020-02-17",
-   "inscritos": 7290000,
-   "videos": 195919,
-   "views": 6286852782
+   "inscritos": 7310000,
+   "videos": 197227,
+   "views": 6358825556
   },
   {
    "id": "UCDbAOOAnrtqyf2I2qJe2XLw",
    "nome": "Josvi",
    "pais": "BR",
    "criado": "2022-08-20",
-   "inscritos": 6010000,
-   "videos": 966,
-   "views": 2786050645
+   "inscritos": 6060000,
+   "videos": 1000,
+   "views": 2847315438
   },
   {
    "id": "UCXMYnSPdvSFKuDU-M-70QGQ",
    "nome": "O Milionário ",
    "pais": "BR",
    "criado": "2020-01-08",
-   "inscritos": 4540000,
-   "videos": 1103,
-   "views": 998698655
+   "inscritos": 4560000,
+   "videos": 1113,
+   "views": 1005558537
   },
   {
    "id": "UCbTAwyq6nWOLnFag-PR0XVw",
@@ -1961,26 +2018,35 @@
    "pais": "BR",
    "criado": "2020-05-23",
    "inscritos": 4380000,
-   "videos": 1224,
-   "views": 243357309
+   "videos": 1238,
+   "views": 246233561
   },
   {
    "id": "UCVt4ugq2txl_szlXAO7B3-g",
    "nome": "Adrián Sáenz",
    "pais": "ES",
    "criado": "2013-09-08",
-   "inscritos": 4150000,
-   "videos": 1087,
-   "views": 415194587
+   "inscritos": 4160000,
+   "videos": 1093,
+   "views": 419376123
+  },
+  {
+   "id": "UCRC6b2-aPg5qIgwf2Qz2I0w",
+   "nome": "oCastrin",
+   "pais": "BR",
+   "criado": "2019-06-09",
+   "inscritos": 3950000,
+   "videos": 1418,
+   "views": 2949996783
   },
   {
    "id": "UC-hA65Fjv5X8h-J92zc_L8Q",
    "nome": "Gêmeos Investem",
    "pais": "BR",
    "criado": "2022-01-31",
-   "inscritos": 3100000,
-   "videos": 2229,
-   "views": 597364580
+   "inscritos": 3120000,
+   "videos": 2259,
+   "views": 606846520
   },
   {
    "id": "UCIe04HVUJNcZOEwXML6DDSA",
@@ -1988,8 +2054,8 @@
    "pais": "BR",
    "criado": "2014-02-25",
    "inscritos": 2250000,
-   "videos": 840,
-   "views": 82509439
+   "videos": 846,
+   "views": 84040892
   },
   {
    "id": "UCA7RxVq2pMGYp_-Qo4S2dEw",
@@ -1997,26 +2063,35 @@
    "pais": "IN",
    "criado": "2016-12-22",
    "inscritos": 2090000,
-   "videos": 3168,
-   "views": 320064438
+   "videos": 3183,
+   "views": 322439743
   },
   {
    "id": "UCcm-t4sVAZQes5Mqt5kymEw",
    "nome": "Jorge Serratos",
    "pais": "MX",
    "criado": "2020-08-03",
-   "inscritos": 2010000,
-   "videos": 15956,
-   "views": 357373978
+   "inscritos": 2030000,
+   "videos": 16029,
+   "views": 358947467
   },
   {
-   "id": "UCP8wqLAt5qYMmOwMB7-mvTQ",
-   "nome": "Frank Medrano",
-   "pais": "US",
-   "criado": "2009-11-29",
-   "inscritos": 1820000,
-   "videos": 1431,
-   "views": 376570077
+   "id": "UC-2YKDXxUx1ax6Q2JLUt3Dw",
+   "nome": "Doover",
+   "pais": "BR",
+   "criado": "2020-08-19",
+   "inscritos": 1840000,
+   "videos": 1072,
+   "views": 1892250249
+  },
+  {
+   "id": "UCtHpJ-e56w6ATVUeoEBJWDg",
+   "nome": "Hotmart",
+   "pais": "BR",
+   "criado": "2010-12-17",
+   "inscritos": 1460000,
+   "videos": 2843,
+   "views": 52467220
   },
   {
    "id": "UCZSgdos4txBF1LtaAktpWGA",
@@ -2024,89 +2099,62 @@
    "pais": "BR",
    "criado": "2014-11-19",
    "inscritos": 1400000,
-   "videos": 632,
-   "views": 69726093
+   "videos": 634,
+   "views": 69916876
   },
   {
-   "id": "UCf-J7J8-mCYONfT8OLFrEVw",
-   "nome": "Renanzin Curiosidades",
-   "pais": "BR",
-   "criado": "2020-03-24",
-   "inscritos": 1370000,
-   "videos": 379,
-   "views": 140823888
-  },
-  {
-   "id": "UC2ojq-nuP8ceeHqiroeKhBA",
-   "nome": "Nate Herk | AI Automation",
-   "pais": null,
-   "criado": "2013-11-17",
-   "inscritos": 1170000,
-   "videos": 656,
-   "views": 75766973
-  },
-  {
-   "id": "UCJotleFiLpqW8-5TqP3u2IA",
-   "nome": "Canal NaytanXD",
-   "pais": "BR",
-   "criado": "2025-09-30",
-   "inscritos": 1080000,
-   "videos": 538,
-   "views": 103698000
-  },
-  {
-   "id": "UC0VJYO6w_6rR9qTissTbCgQ",
-   "nome": "Lu Ferreira",
-   "pais": "BR",
-   "criado": "2011-09-30",
-   "inscritos": 1070000,
-   "videos": 2077,
-   "views": 217992269
-  },
-  {
-   "id": "UCkIj6nFNqqM3QHB9Es5V-ow",
-   "nome": "Daniel Player 1",
-   "pais": "BR",
-   "criado": "2020-10-27",
-   "inscritos": 974000,
-   "videos": 661,
-   "views": 519987025
-  },
-  {
-   "id": "UCo33niDKpTpgwZ_dohqvylg",
-   "nome": "TubeBuddy",
+   "id": "UCj8DGOv5P7Ngsh-telMG-pw",
+   "nome": "Jon Youshaei",
    "pais": "US",
-   "criado": "2014-11-30",
-   "inscritos": 946000,
-   "videos": 1096,
-   "views": 44758365
+   "criado": "2019-07-09",
+   "inscritos": 839000,
+   "videos": 326,
+   "views": 410673792
   },
   {
-   "id": "UCGg-UqjRgzhYDPJMr-9HXCg",
-   "nome": "YouTube Insider",
-   "pais": "US",
-   "criado": "2016-12-06",
-   "inscritos": 943000,
-   "videos": 1093,
-   "views": 32804083
-  },
-  {
-   "id": "UCLKvIYLsQISgd0FTl6OdF0A",
-   "nome": "Science and Fun Motivation",
-   "pais": "IN",
-   "criado": "2022-11-14",
-   "inscritos": 725000,
-   "videos": 184,
-   "views": 69474215
+   "id": "UCuwpzP90g1LuGk6JUNms_AQ",
+   "nome": "Metics Media",
+   "pais": "CH",
+   "criado": "2018-01-03",
+   "inscritos": 822000,
+   "videos": 315,
+   "views": 62044025
   },
   {
    "id": "UCme-C1tkyfuW57ZrlFmkFig",
    "nome": "Erika De la Vega Oficial",
    "pais": "US",
    "criado": "2012-03-21",
-   "inscritos": 722000,
-   "videos": 1811,
-   "views": 88479957
+   "inscritos": 726000,
+   "videos": 1841,
+   "views": 89583882
+  },
+  {
+   "id": "UC1vWezzQLDFewj4UCrovrGQ",
+   "nome": "Lambadao Vlogs Oficial",
+   "pais": "BR",
+   "criado": "2018-06-21",
+   "inscritos": 669000,
+   "videos": 1620,
+   "views": 34915426
+  },
+  {
+   "id": "UCh13OyDSm-Kb8ij3yZArtFg",
+   "nome": "Higgsfield AI",
+   "pais": "US",
+   "criado": "2024-01-16",
+   "inscritos": 643000,
+   "videos": 508,
+   "views": 48609843
+  },
+  {
+   "id": "UCxcDzs-4quJV4QsairlFYNg",
+   "nome": "Alejavi Rivera",
+   "pais": "ES",
+   "criado": "2023-01-28",
+   "inscritos": 604000,
+   "videos": 349,
+   "views": 50614737
   },
   {
    "id": "UC-WR62tRgEmcUAD1SY9ZJdg",
@@ -2114,287 +2162,215 @@
    "pais": "BR",
    "criado": "2018-07-19",
    "inscritos": 599000,
-   "videos": 685,
-   "views": 34688044
-  },
-  {
-   "id": "UCxcDzs-4quJV4QsairlFYNg",
-   "nome": "Alejavi Rivera",
-   "pais": "ES",
-   "criado": "2023-01-28",
-   "inscritos": 599000,
-   "videos": 345,
-   "views": 49263041
-  },
-  {
-   "id": "UCh13OyDSm-Kb8ij3yZArtFg",
-   "nome": "Higgsfield AI",
-   "pais": "US",
-   "criado": "2024-01-16",
-   "inscritos": 584000,
-   "videos": 468,
-   "views": 40208820
-  },
-  {
-   "id": "UCO5SwVNEMRERoOhhI0L-upw",
-   "nome": "Candel+",
-   "pais": "CO",
-   "criado": "2023-12-10",
-   "inscritos": 579000,
-   "videos": 1085,
-   "views": 643755268
+   "videos": 692,
+   "views": 34910839
   },
   {
    "id": "UCEzPt33mdyhRs3aQPhiN_pA",
    "nome": "Allison Baek",
    "pais": "US",
    "criado": "2018-10-13",
-   "inscritos": 506000,
-   "videos": 472,
-   "views": 60623838
+   "inscritos": 510000,
+   "videos": 477,
+   "views": 61739244
+  },
+  {
+   "id": "UCqPNuJUqqn9QBZiq1QEW_UA",
+   "nome": "Rory Alexander",
+   "pais": "GB",
+   "criado": "2018-01-08",
+   "inscritos": 492000,
+   "videos": 2738,
+   "views": 179736596
   },
   {
    "id": "UCp2Zmdh40GJJJ2T5vWsMZDA",
    "nome": "Xavier Mitjana",
    "pais": "ES",
    "criado": "2020-09-15",
-   "inscritos": 405000,
-   "videos": 502,
-   "views": 37193909
-  },
-  {
-   "id": "UCtWjL95b4wsQZ4IWYlvvdlQ",
-   "nome": "Jhonatas Silva",
-   "pais": "BR",
-   "criado": "2021-10-29",
-   "inscritos": 389000,
-   "videos": 228,
-   "views": 15487891
-  },
-  {
-   "id": "UCUIMnQ3g4SvoqIw7MMQ9gOg",
-   "nome": "Gustavo de Castro",
-   "pais": "BR",
-   "criado": "2023-07-31",
-   "inscritos": 373000,
-   "videos": 102,
-   "views": 4537048
+   "inscritos": 410000,
+   "videos": 508,
+   "views": 38518332
   },
   {
    "id": "UCT_H6mZ15SWOo0akXpit2kA",
    "nome": "Ronald De la hoz - Mensajero de Dios",
    "pais": "CO",
    "criado": "2015-06-04",
-   "inscritos": 360000,
-   "videos": 895,
-   "views": 178963526
+   "inscritos": 361000,
+   "videos": 902,
+   "views": 167470903
   },
   {
-   "id": "UCr0YMCYwdZwIbTsOhk_MPYg",
-   "nome": "Suzeba",
+   "id": "UCUZursSUsd-NxcE6BquDnwQ",
+   "nome": "DHTV",
    "pais": null,
-   "criado": "2022-06-21",
-   "inscritos": 350000,
-   "videos": 1818,
-   "views": 104890690
+   "criado": "2011-10-07",
+   "inscritos": 344000,
+   "videos": 948,
+   "views": 137690453
   },
   {
    "id": "UCn9_a-TE-rPiqvOFS3oqwOQ",
    "nome": "Dan the creator",
    "pais": "GB",
    "criado": "2022-10-18",
-   "inscritos": 342000,
-   "videos": 108,
-   "views": 20175530
+   "inscritos": 343000,
+   "videos": 110,
+   "views": 20544921
   },
   {
-   "id": "UCMbGt0MuxDW6rQAX_Ih8gvQ",
-   "nome": "Além da Ciência - Sérgio Sacani",
+   "id": "UCSyIBqz_VkBdMEO7NDls9Rg",
+   "nome": "AFK Fennix",
    "pais": "BR",
-   "criado": "2021-12-13",
-   "inscritos": 337000,
-   "videos": 646,
-   "views": 54733949
+   "criado": "2024-11-21",
+   "inscritos": 329000,
+   "videos": 616,
+   "views": 219479678
   },
   {
    "id": "UC_ILSBQyvg-TlqVt9DJGWPQ",
    "nome": "Danny Why",
    "pais": "US",
    "criado": "2023-01-21",
-   "inscritos": 233000,
-   "videos": 57,
-   "views": 8833377
-  },
-  {
-   "id": "UC_GqAJpzUzTkXzTIXBYXk1w",
-   "nome": "Combo Infinito",
-   "pais": "BR",
-   "criado": "2015-09-02",
-   "inscritos": 231000,
-   "videos": 7244,
-   "views": 79905297
+   "inscritos": 236000,
+   "videos": 66,
+   "views": 9488197
   },
   {
    "id": "UCdK1BWb4fKBRyLJcHJrRQ3w",
    "nome": "Rafa Silva",
    "pais": "BR",
    "criado": "2018-09-13",
-   "inscritos": 223000,
-   "videos": 639,
-   "views": 10728455
+   "inscritos": 224000,
+   "videos": 645,
+   "views": 10845817
   },
   {
    "id": "UCMtI__IJ6PC-zFpaYxrJ4Cg",
    "nome": "Lásaro Do Carmo Júnior",
    "pais": null,
    "criado": "2015-11-16",
-   "inscritos": 219000,
-   "videos": 1631,
-   "views": 77214728
+   "inscritos": 220000,
+   "videos": 1684,
+   "views": 78348680
   },
   {
    "id": "UCoRkllAKmLs38Tt5hea4HQg",
    "nome": "Solution History",
    "pais": "US",
    "criado": "2020-08-29",
-   "inscritos": 205000,
-   "videos": 3257,
-   "views": 114004152
-  },
-  {
-   "id": "UCZVTm2NyMbOOeO91zEXiGoQ",
-   "nome": "COMPLEXO E-SPORTS",
-   "pais": "BR",
-   "criado": "2025-11-06",
-   "inscritos": 202000,
-   "videos": 455,
-   "views": 49351785
+   "inscritos": 207000,
+   "videos": 3306,
+   "views": 116854582
   },
   {
    "id": "UCDK5hpZ_LPf5kmu2v5bvskQ",
    "nome": "Aptyn",
    "pais": "US",
    "criado": "2014-12-06",
-   "inscritos": 201000,
-   "videos": 460,
-   "views": 127855258
+   "inscritos": 203000,
+   "videos": 470,
+   "views": 131973084
   },
   {
    "id": "UCYGZuNQtw3ic4pMs5zt8snA",
    "nome": "Tutty",
    "pais": "BR",
    "criado": "2017-02-03",
-   "inscritos": 198000,
-   "videos": 226,
-   "views": 9831210
-  },
-  {
-   "id": "UCuI2wVyjpbFvwUzjGnZYEpA",
-   "nome": "Joseph Gooding",
-   "pais": "CO",
-   "criado": "2011-10-29",
-   "inscritos": 195000,
-   "videos": 494,
-   "views": 18012167
+   "inscritos": 201000,
+   "videos": 232,
+   "views": 10320346
   },
   {
    "id": "UCY6T4VpZzxVcbZmkGija12A",
    "nome": "bárbara ",
    "pais": "BR",
    "criado": "2024-08-20",
-   "inscritos": 191000,
-   "videos": 510,
-   "views": 18731395
-  },
-  {
-   "id": "UC5Gc6Jzqnylz4nsw-6MhS-g",
-   "nome": "Professor Paulinho Kuririn",
-   "pais": "BR",
-   "criado": "2013-03-05",
-   "inscritos": 190000,
-   "videos": 1365,
-   "views": 8745804
+   "inscritos": 194000,
+   "videos": 528,
+   "views": 19639649
   },
   {
    "id": "UChvrqKmSV97PJuy53UmJhRQ",
    "nome": "RunnyIA",
    "pais": "BR",
    "criado": "2017-11-03",
-   "inscritos": 167000,
-   "videos": 48,
-   "views": 9280968
+   "inscritos": 171000,
+   "videos": 49,
+   "views": 9859364
   },
   {
-   "id": "UCs-wgS3MTkROUFE9_FhvVLQ",
-   "nome": "NorZZa",
-   "pais": "AU",
-   "criado": "2016-02-28",
-   "inscritos": 146000,
-   "videos": 1335,
-   "views": 117718555
+   "id": "UCYdEAbC7JrC8fBt8OoDwoJQ",
+   "nome": "Joaquín Barberá - Inteligencia Artificial",
+   "pais": "ES",
+   "criado": "2013-11-29",
+   "inscritos": 154000,
+   "videos": 753,
+   "views": 14529651
+  },
+  {
+   "id": "UCDHy_qf3CJ8azlfbJKEGIHw",
+   "nome": "kaye.creatives",
+   "pais": null,
+   "criado": "2026-04-25",
+   "inscritos": 153000,
+   "videos": 153,
+   "views": 8444100
   },
   {
    "id": "UCprBVSlosVgs2qb8f6Nzqlw",
    "nome": "Jacqueline Coelho",
    "pais": "BR",
    "criado": "2020-01-14",
-   "inscritos": 141000,
-   "videos": 631,
-   "views": 7800484
+   "inscritos": 142000,
+   "videos": 635,
+   "views": 7922818
   },
   {
-   "id": "UCldnLLYMXEISsAtGEV7UPzQ",
-   "nome": "Sanji Nai-Chien",
-   "pais": "US",
-   "criado": "2026-04-10",
-   "inscritos": 132000,
-   "videos": 311,
-   "views": 11488530
+   "id": "UC_uDZx8I1XVwsRAJ3BYOi6g",
+   "nome": "Dayy_rramos",
+   "pais": "BR",
+   "criado": "2020-07-02",
+   "inscritos": 136000,
+   "videos": 1572,
+   "views": 69786158
   },
   {
    "id": "UCeh-h2oateK3IBBT7hSK6Zw",
    "nome": "Willian IA",
    "pais": "BR",
    "criado": "2011-10-09",
-   "inscritos": 125000,
-   "videos": 326,
-   "views": 7157856
+   "inscritos": 128000,
+   "videos": 328,
+   "views": 7621036
   },
   {
    "id": "UCsyaG9wjLAk957EFS0WKMWA",
    "nome": "Chiamaka Okoli",
    "pais": "NG",
    "criado": "2021-01-13",
-   "inscritos": 122000,
-   "videos": 517,
-   "views": 5920893
+   "inscritos": 125000,
+   "videos": 522,
+   "views": 6199781
   },
   {
    "id": "UCyTvGCk85FDuXpL-5LUfU6g",
    "nome": "John Heine",
    "pais": "BR",
    "criado": "2012-09-30",
-   "inscritos": 117000,
-   "videos": 1581,
-   "views": 8579736
+   "inscritos": 118000,
+   "videos": 1592,
+   "views": 8679499
   },
   {
-   "id": "UCfQp7AfXsDo-rqX-jx_4oQQ",
-   "nome": "Filippei",
+   "id": "UC71-YIjjuj6TeVj_cRqQMGQ",
+   "nome": "LABS",
    "pais": "BR",
-   "criado": "2026-04-10",
-   "inscritos": 117000,
-   "videos": 503,
-   "views": 70246695
-  },
-  {
-   "id": "UC1GKRSr0tuSpEhr_MQT3c2Q",
-   "nome": "Hrtec",
-   "pais": "BR",
-   "criado": "2019-04-15",
-   "inscritos": 110000,
-   "videos": 363,
-   "views": 16693785
+   "criado": "2019-12-13",
+   "inscritos": 111000,
+   "videos": 107,
+   "views": 9671558
   },
   {
    "id": "UCYdNzGpnk6hAtU0eV9QOVSA",
@@ -2402,71 +2378,62 @@
    "pais": "BR",
    "criado": "2020-06-13",
    "inscritos": 106000,
-   "videos": 2814,
-   "views": 29681114
+   "videos": 2830,
+   "views": 30151700
   },
   {
    "id": "UCbYh71xppTVL387obQ2HJqQ",
    "nome": "Ghostz MMOs",
    "pais": "BR",
    "criado": "2013-11-21",
-   "inscritos": 102000,
-   "videos": 4931,
-   "views": 36529864
+   "inscritos": 103000,
+   "videos": 4985,
+   "views": 37065368
   },
   {
-   "id": "UCJzheUMHI53Fhss-_Jxnlcw",
-   "nome": "Descobri depois de Adulta ",
-   "pais": "BR",
-   "criado": "2010-09-30",
-   "inscritos": 98700,
-   "videos": 316,
-   "views": 6052722
+   "id": "UC50i0desIu8UvQCtZSVgoEA",
+   "nome": "Aftab Khan",
+   "pais": "IN",
+   "criado": "2020-09-03",
+   "inscritos": 101000,
+   "videos": 40,
+   "views": 5485429
   },
   {
    "id": "UCG3JyRQGhbJdNxd_h_X_5BQ",
    "nome": "Edwin Arenas",
    "pais": "CO",
    "criado": "2008-06-09",
-   "inscritos": 97400,
-   "videos": 433,
-   "views": 11461836
-  },
-  {
-   "id": "UC5HTtvm7h-Wsh-bk2XduSUA",
-   "nome": "Talkomek",
-   "pais": "IN",
-   "criado": "2024-12-26",
-   "inscritos": 95700,
-   "videos": 196,
-   "views": 60562226
+   "inscritos": 101000,
+   "videos": 437,
+   "views": 11934232
   },
   {
    "id": "UCHgNhvr0Z46KN12mSFmgTRA",
    "nome": "E'Calm",
    "pais": "US",
    "criado": "2024-08-14",
-   "inscritos": 91300,
-   "videos": 37,
-   "views": 4739967
-  },
-  {
-   "id": "UC71-YIjjuj6TeVj_cRqQMGQ",
-   "nome": "LABS",
-   "pais": "BR",
-   "criado": "2019-12-13",
-   "inscritos": 90100,
-   "videos": 93,
-   "views": 6608858
+   "inscritos": 94300,
+   "videos": 40,
+   "views": 5167350
   },
   {
    "id": "UCWIh59roXmtyvwoMR93gWzA",
    "nome": "Tutoriales Informáticos + IA",
    "pais": "PE",
    "criado": "2023-06-01",
-   "inscritos": 87400,
-   "videos": 414,
-   "views": 9417391
+   "inscritos": 87700,
+   "videos": 415,
+   "views": 9506794
+  },
+  {
+   "id": "UCXDxA5NEq5Kf3BayUrOM0Ww",
+   "nome": "Camino Digital",
+   "pais": "AR",
+   "criado": "2020-11-21",
+   "inscritos": 83300,
+   "videos": 111,
+   "views": 4295919
   },
   {
    "id": "UCnTbfB2e6lecraUb8HIsiOQ",
@@ -2474,350 +2441,422 @@
    "pais": "BR",
    "criado": "2014-06-28",
    "inscritos": 82900,
-   "videos": 1824,
-   "views": 4537780
-  },
-  {
-   "id": "UCXDxA5NEq5Kf3BayUrOM0Ww",
-   "nome": "Camino Digital",
-   "pais": "AR",
-   "criado": "2020-11-21",
-   "inscritos": 82000,
-   "videos": 108,
-   "views": 4132890
+   "videos": 1839,
+   "views": 4645605
   },
   {
    "id": "UCj62-RLrcQVn1FvOyBWd_vw",
    "nome": "Guilherme Gomes",
    "pais": "BR",
    "criado": "2024-09-20",
-   "inscritos": 76600,
-   "videos": 1053,
-   "views": 27128086
-  },
-  {
-   "id": "UCOW4Vo9pkwXLsVtskxiE3CA",
-   "nome": "Sóbrio",
-   "pais": "BR",
-   "criado": "2020-04-05",
-   "inscritos": 67100,
-   "videos": 64,
-   "views": 3718327
-  },
-  {
-   "id": "UCeKnB2daDFWGZPeDeHT5yWA",
-   "nome": "Lucas Almeida",
-   "pais": "BR",
-   "criado": "2018-03-03",
-   "inscritos": 65200,
-   "videos": 809,
-   "views": 13788326
+   "inscritos": 78600,
+   "videos": 1074,
+   "views": 28312222
   },
   {
    "id": "UCau9TpAAAAqTsed8c1qiIKw",
    "nome": "Creative Blessing",
    "pais": "NG",
    "criado": "2024-06-24",
-   "inscritos": 62800,
-   "videos": 297,
-   "views": 3944966
+   "inscritos": 68900,
+   "videos": 303,
+   "views": 4625393
+  },
+  {
+   "id": "UCOW4Vo9pkwXLsVtskxiE3CA",
+   "nome": "Sóbrio",
+   "pais": "BR",
+   "criado": "2020-04-05",
+   "inscritos": 67700,
+   "videos": 65,
+   "views": 3936490
+  },
+  {
+   "id": "UCeKnB2daDFWGZPeDeHT5yWA",
+   "nome": "Lucas Almeida",
+   "pais": "BR",
+   "criado": "2018-03-03",
+   "inscritos": 66900,
+   "videos": 817,
+   "views": 14669345
   },
   {
    "id": "UCMWTFvZ6Wo-vnEYH2LRQI5Q",
    "nome": "Jon Fortuna IA",
    "pais": null,
    "criado": "2025-04-24",
-   "inscritos": 56800,
-   "videos": 239,
-   "views": 1965947
+   "inscritos": 58100,
+   "videos": 242,
+   "views": 2073965
+  },
+  {
+   "id": "UCjXxrOqQAY4Foa9UkqMeDuQ",
+   "nome": "Escola do Exilado",
+   "pais": "BR",
+   "criado": "2022-09-16",
+   "inscritos": 52500,
+   "videos": 609,
+   "views": 12237817
   },
   {
    "id": "UCnyvqUpu8hyfCwMWDA3RjTQ",
-   "nome": "Ale Ferr",
+   "nome": "Alex Ferr",
    "pais": "ES",
    "criado": "2024-07-22",
-   "inscritos": 48800,
-   "videos": 82,
-   "views": 2994123
-  },
-  {
-   "id": "UC6s6gKVnBb7F-nPy-9h7AMw",
-   "nome": "Lais Fernanda",
-   "pais": null,
-   "criado": "2024-09-01",
-   "inscritos": 45100,
-   "videos": 218,
-   "views": 2140297
+   "inscritos": 50300,
+   "videos": 89,
+   "views": 3239834
   },
   {
    "id": "UCkbWgFaxPhycFPEmbjjAzAQ",
    "nome": "Coleooy | Chess Teacher",
    "pais": null,
    "criado": "2024-12-19",
-   "inscritos": 43000,
+   "inscritos": 46600,
+   "videos": 231,
+   "views": 18256845
+  },
+  {
+   "id": "UC6s6gKVnBb7F-nPy-9h7AMw",
+   "nome": "Lais Fernanda",
+   "pais": null,
+   "criado": "2024-09-01",
+   "inscritos": 46100,
    "videos": 226,
-   "views": 15899663
+   "views": 2274268
+  },
+  {
+   "id": "UCEBJgKfJJCX7UXcrfQmTKNQ",
+   "nome": "Gm World",
+   "pais": "GB",
+   "criado": "2018-11-17",
+   "inscritos": 43900,
+   "videos": 860,
+   "views": 157263265
   },
   {
    "id": "UC9OFtnHbjjJ971VwIUWFy1A",
    "nome": "Dyemis Games",
    "pais": "BR",
    "criado": "2020-12-08",
-   "inscritos": 38200,
-   "videos": 234,
-   "views": 6744648
+   "inscritos": 38500,
+   "videos": 236,
+   "views": 6893284
   },
   {
-   "id": "UC-UQcihDFRyZ849sPQlSB6g",
-   "nome": "GabrielKnine",
-   "pais": "BR",
-   "criado": "2021-06-07",
-   "inscritos": 38100,
-   "videos": 117,
-   "views": 12029026
+   "id": "UCixAUgKmK_E_QmhOOaPeG-g",
+   "nome": "ProvenTube",
+   "pais": "PK",
+   "criado": "2023-08-18",
+   "inscritos": 36300,
+   "videos": 168,
+   "views": 2909248
   },
   {
    "id": "UC9RQAzlnhxDkl6931RyRRDA",
    "nome": "Victtor",
    "pais": null,
    "criado": "2026-07-28",
-   "inscritos": 33600,
-   "videos": 26,
-   "views": 2116384
+   "inscritos": 34600,
+   "videos": 30,
+   "views": 2250181
   },
   {
    "id": "UC-xAY8Ix7leBmV48IvMyTlA",
    "nome": "Mago do Algoritmo",
    "pais": "BR",
    "criado": "2025-11-07",
-   "inscritos": 33400,
-   "videos": 80,
-   "views": 1879559
+   "inscritos": 34200,
+   "videos": 83,
+   "views": 2019776
+  },
+  {
+   "id": "UC1Z2LtkH94dmhXugQRjtJXQ",
+   "nome": "Brulin 08",
+   "pais": "BR",
+   "criado": "2017-03-07",
+   "inscritos": 33500,
+   "videos": 594,
+   "views": 30946831
   },
   {
    "id": "UCVrloBB3Q8kckMC0kgZIU9Q",
    "nome": "Abraham Aragón",
    "pais": "ES",
    "criado": "2023-08-26",
-   "inscritos": 31200,
+   "inscritos": 31600,
    "videos": 139,
-   "views": 1461738
+   "views": 1511199
   },
   {
    "id": "UC5A5HOnR8e4HJnkFKQ1kAbg",
    "nome": "Jessy C.",
    "pais": "US",
    "criado": "2016-09-09",
-   "inscritos": 29500,
-   "videos": 573,
-   "views": 3616559
+   "inscritos": 30100,
+   "videos": 593,
+   "views": 3747328
+  },
+  {
+   "id": "UCYHWS9Fnmap2lgCOcw6DG0g",
+   "nome": "Vitoria Arduin",
+   "pais": "BR",
+   "criado": "2013-12-16",
+   "inscritos": 29400,
+   "videos": 595,
+   "views": 10313816
   },
   {
    "id": "UCY65IXutwmVzrd8sZrRJwLA",
    "nome": "Silas Dark",
    "pais": null,
    "criado": "2022-02-04",
-   "inscritos": 28800,
-   "videos": 131,
-   "views": 849620
+   "inscritos": 29000,
+   "videos": 134,
+   "views": 871907
   },
   {
    "id": "UCqWxujdJYvzQTUH56yNfAjQ",
    "nome": "The Tyrons ",
    "pais": "BR",
    "criado": "2023-09-10",
-   "inscritos": 28100,
-   "videos": 244,
-   "views": 1668281
+   "inscritos": 28500,
+   "videos": 251,
+   "views": 1761614
   },
   {
-   "id": "UC9tLh54YXtlv8swYRw4_RxA",
-   "nome": "David Hurtado Torán",
-   "pais": null,
-   "criado": "2026-09-10",
-   "inscritos": 23000,
-   "videos": 38,
-   "views": 3152107
-  },
-  {
-   "id": "UCNfUk-FvKoRTSgWZm4TAbJQ",
-   "nome": "IA Online",
+   "id": "UCB1JqUb57QoG-eHGUY4a6cg",
+   "nome": "Operador Rigoroso",
    "pais": "BR",
-   "criado": "2024-04-22",
-   "inscritos": 20000,
-   "videos": 209,
-   "views": 1181058
-  },
-  {
-   "id": "UC1X0WMiNK67jVIWL8u0QjnQ",
-   "nome": "iAang Raid",
-   "pais": "BR",
-   "criado": "2020-06-12",
-   "inscritos": 19600,
-   "videos": 1493,
-   "views": 6693090
+   "criado": "2022-04-24",
+   "inscritos": 27300,
+   "videos": 148,
+   "views": 4595760
   },
   {
    "id": "UCOGlIoVTya6oBHdcYyOXJJA",
    "nome": "George Clicks",
    "pais": "AU",
    "criado": "2023-02-15",
-   "inscritos": 17900,
-   "videos": 6,
-   "views": 1148186
+   "inscritos": 20300,
+   "videos": 8,
+   "views": 1488911
   },
   {
-   "id": "UCgjPAWhG8I6pSW_qLD9TU0w",
-   "nome": "Nicolas Rojas - Youtube Faceless",
-   "pais": "AR",
-   "criado": "2018-03-17",
-   "inscritos": 15800,
-   "videos": 576,
-   "views": 2135132
-  },
-  {
-   "id": "UCfIwli4MmoUXdw94qEUwTUw",
-   "nome": "Pássaro de Hermes",
+   "id": "UCNfUk-FvKoRTSgWZm4TAbJQ",
+   "nome": "IA Online",
    "pais": "BR",
-   "criado": "2014-12-10",
-   "inscritos": 10100,
-   "videos": 394,
-   "views": 1812572
+   "criado": "2024-04-22",
+   "inscritos": 20200,
+   "videos": 211,
+   "views": 1198666
   },
   {
-   "id": "UCwdVwYRkHskA8slkedNZeJw",
-   "nome": "Diego Alex",
-   "pais": null,
-   "criado": "2012-06-02",
-   "inscritos": 9770,
-   "videos": 5,
-   "views": 352540
+   "id": "UC1X0WMiNK67jVIWL8u0QjnQ",
+   "nome": "iAang Raid",
+   "pais": "BR",
+   "criado": "2020-06-12",
+   "inscritos": 19700,
+   "videos": 1505,
+   "views": 6757209
+  },
+  {
+   "id": "UCRuW0VuSaVfsSfniiKcWoFQ",
+   "nome": "Biscoitão",
+   "pais": "BR",
+   "criado": "2015-06-09",
+   "inscritos": 12200,
+   "videos": 553,
+   "views": 1232331
   },
   {
    "id": "UCVTvTCJ9YoOstfR46mBH4jA",
    "nome": "Thalera - Dicas GTA 6",
    "pais": "BR",
    "criado": "2026-08-25",
-   "inscritos": 9660,
-   "videos": 55,
-   "views": 3381126
+   "inscritos": 10500,
+   "videos": 56,
+   "views": 3765375
   },
   {
-   "id": "UCbcPq-EnZ1BsWhmxHnGGwIQ",
-   "nome": "Cristiano Alves OverTheTop",
+   "id": "UCtCic95UIGH-ZrzIe-I5zHQ",
+   "nome": "LaiGamePlay",
    "pais": "BR",
-   "criado": "2012-03-17",
-   "inscritos": 9450,
-   "videos": 2595,
-   "views": 1640903
+   "criado": "2014-06-28",
+   "inscritos": 10000,
+   "videos": 217,
+   "views": 1123043
   },
   {
    "id": "UCLv1EAFOAWVetWyrzSz1JtA",
    "nome": "Alan Schencke",
    "pais": "BR",
    "criado": "2013-08-25",
-   "inscritos": 8940,
-   "videos": 94,
-   "views": 1069997
-  },
-  {
-   "id": "UCKSxZ8TGnC6nNiScflcCS_Q",
-   "nome": "Edu Dark",
-   "pais": "BR",
-   "criado": "2026-08-30",
-   "inscritos": 8110,
-   "videos": 22,
-   "views": 767151
+   "inscritos": 9800,
+   "videos": 99,
+   "views": 1209361
   },
   {
    "id": "UChusAok6psdzSxZFL_nEHAg",
    "nome": "BMA",
    "pais": "BR",
    "criado": "2016-12-01",
-   "inscritos": 7440,
-   "videos": 75,
-   "views": 799707
+   "inscritos": 9360,
+   "videos": 77,
+   "views": 1125155
   },
   {
-   "id": "UCuKb1WbQai5gm9jBSUqX00A",
-   "nome": "Hora do Gayme",
+   "id": "UCKSxZ8TGnC6nNiScflcCS_Q",
+   "nome": "Edu Dark",
    "pais": "BR",
-   "criado": "2020-05-10",
-   "inscritos": 6070,
-   "videos": 585,
-   "views": 1208422
+   "criado": "2026-08-30",
+   "inscritos": 9300,
+   "videos": 25,
+   "views": 941512
+  },
+  {
+   "id": "UCbIvh96M6zps5ZKO-8AvVsA",
+   "nome": "Andrew Shpanchuk | Web3 & AI ",
+   "pais": null,
+   "criado": "2026-08-22",
+   "inscritos": 8480,
+   "videos": 171,
+   "views": 1486080
+  },
+  {
+   "id": "UCgNWBo7TLqiyJSFseIIDBLg",
+   "nome": "It's ASM",
+   "pais": "EG",
+   "criado": "2019-03-27",
+   "inscritos": 6180,
+   "videos": 8,
+   "views": 1801825
+  },
+  {
+   "id": "UCBJ8M_OpTPgGG8-l2UCjz2w",
+   "nome": "GT TUTORIAIS",
+   "pais": null,
+   "criado": "2018-04-21",
+   "inscritos": 5920,
+   "videos": 130,
+   "views": 1493929
   },
   {
    "id": "UCO6a3hQInBVwx0g6EspDVHw",
    "nome": "Dark Vins",
    "pais": "BR",
    "criado": "2025-09-09",
-   "inscritos": 5460,
-   "videos": 29,
-   "views": 608260
+   "inscritos": 5740,
+   "videos": 31,
+   "views": 684165
+  },
+  {
+   "id": "UCJ3urN688ZhmX0niOgTLxJg",
+   "nome": "Fala aí Bigode",
+   "pais": null,
+   "criado": "2024-06-15",
+   "inscritos": 4300,
+   "videos": 156,
+   "views": 2374811
   },
   {
    "id": "UCrCGS9Wd_jqix7_r5IV-5ZA",
    "nome": "1 TECH IS FAKE",
    "pais": "IN",
    "criado": "2026-08-24",
-   "inscritos": 3230,
-   "videos": 170,
-   "views": 7647903
+   "inscritos": 3860,
+   "videos": 177,
+   "views": 9090637
   },
   {
    "id": "UCw76vopgf7lgUIdOWwCKICQ",
    "nome": "Emerson Machado",
    "pais": "BR",
    "criado": "2022-09-26",
-   "inscritos": 3120,
-   "videos": 69,
-   "views": 349341
+   "inscritos": 3210,
+   "videos": 76,
+   "views": 366742
   },
   {
    "id": "UCfpkf3ol3fOKmCXYeaMovdA",
    "nome": "Amigo Sam",
    "pais": "EC",
    "criado": "2026-03-17",
-   "inscritos": 2110,
-   "videos": 25,
-   "views": 242499
+   "inscritos": 2890,
+   "videos": 28,
+   "views": 423982
+  },
+  {
+   "id": "UCVkLc1RlyPzTH6FwKEFs4yw",
+   "nome": "VICTU",
+   "pais": null,
+   "criado": "2026-03-13",
+   "inscritos": 2610,
+   "videos": 160,
+   "views": 598319
   },
   {
    "id": "UCSwSsvIYqXowkLfTBPR4gcQ",
    "nome": "Lucas Duarte",
    "pais": "BR",
    "criado": "2025-11-25",
-   "inscritos": 1030,
-   "videos": 19,
-   "views": 120742
+   "inscritos": 2480,
+   "videos": 22,
+   "views": 490114
+  },
+  {
+   "id": "UCwIyCreCX7vO-DsFyUZHs0A",
+   "nome": "Hendrick brayan",
+   "pais": "BR",
+   "criado": "2020-07-01",
+   "inscritos": 2470,
+   "videos": 107,
+   "views": 316248
+  },
+  {
+   "id": "UCf6z1FPONskm1IfpR32cmxQ",
+   "nome": "Pudiim",
+   "pais": "BR",
+   "criado": "2017-05-07",
+   "inscritos": 2210,
+   "videos": 48,
+   "views": 199923
+  },
+  {
+   "id": "UCp_ZM721XRIxVVjOCmkNyrA",
+   "nome": "Sem Juridiquês",
+   "pais": "BR",
+   "criado": "2026-05-09",
+   "inscritos": 1880,
+   "videos": 23,
+   "views": 487855
+  },
+  {
+   "id": "UCGA6DRiDj9lJ18g8rn7ms3A",
+   "nome": "Zac Dark",
+   "pais": "BR",
+   "criado": "2026-10-16",
+   "inscritos": 1700,
+   "videos": 17,
+   "views": 109711
   },
   {
    "id": "UCgWoSaaKXMwynC0cGPQf5kg",
    "nome": "Nikizin",
    "pais": null,
    "criado": "2018-01-26",
-   "inscritos": 697,
-   "videos": 6,
-   "views": 36555
+   "inscritos": 725,
+   "videos": 8,
+   "views": 40731
   },
   {
    "id": "UCVEilKeZl4mIAsTOdqA_b1Q",
    "nome": "JCARLOS COM VOCÊ",
    "pais": "BR",
    "criado": "2024-12-05",
-   "inscritos": 495,
-   "videos": 85,
-   "views": 115010
-  },
-  {
-   "id": "UCUIIVyoSVhWED11CItNRuNQ",
-   "nome": "Dilchand Soni",
-   "pais": "IN",
-   "criado": "2026-07-01",
-   "inscritos": 377,
-   "videos": 117,
-   "views": 1054239
+   "inscritos": 600,
+   "videos": 92,
+   "views": 130081
   }
  ]
 }
