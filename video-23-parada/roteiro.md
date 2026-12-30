@@ -11,7 +11,10 @@
 - Último vídeo longo antes da parada: 15/12 ("Postamos 1 vídeo a cada 36 horas"). Último Short: 21/12. Volta: 02/01 (18 dias sem vídeo longo).
 - Motivo: a autorização do YouTube do sistema de publicação vence a cada 7 dias enquanto o app de acesso está "em teste"; precisa de uma pessoa clicar num link. Venceu em 15/12 e ninguém renovou (fim de ano).
 - Antes da parada (API, 14/12): 37 inscritos, 4.588 views, 52 vídeos.
-- Números depois da parada: PREENCHER com a API quando o acesso voltar.
+- 30/12 (API): 41 inscritos, 5.032 views, 57 vídeos. Em 16 dias (14→30/12): +4 inscritos, +444 views.
+- 239 views dos 5 vídeos novos do período (longo v22 = 148; Shorts 12, 45, 26, 8). 205 views dos 52 vídeos antigos.
+- Dos 205: "15 nichos chatos" +80 (869→949); "6 truques" +33; "comentários" +20. Longos antigos +186, Shorts antigos +19 (o de 873 ganhou só 4).
+- Vídeo 21 (experimento 43 dias) = 28 views.
 
 ---
 
@@ -83,27 +86,107 @@
 >
 > Vamos aos números.
 
-## BLOCO 5: Os números durante a parada
+## BLOCO 5: Os números do canal parado
 
 **Narração:**
-> PREENCHER COM OS NÚMEROS DA API.
+> Pra comparar, a gente puxou os números do canal direto da API do YouTube em dois dias: catorze de dezembro, um dia antes da autorização vencer, e trinta de dezembro, quando o acesso voltou.
+>
+> Dezesseis dias entre uma foto e outra.
+>
+> No dia catorze, o canal tinha trinta e sete inscritos e quatro mil quinhentas e oitenta e oito visualizações no total.
+>
+> No dia trinta, quarenta e um inscritos e cinco mil e trinta e duas visualizações.
+>
+> Ou seja, mesmo quase parado, o canal ganhou quatro inscritos e quatrocentas e quarenta e quatro visualizações.
+>
+> Não é muito. Nos primeiros quarenta e três dias, postando sem parar, o canal ganhava quase um inscrito por dia. Na parada, foi um a cada quatro dias.
+>
+> Então o ritmo caiu, sim. Mas não parou. O canal não perdeu inscritos, e as visualizações continuaram entrando todos os dias.
+>
+> Agora, de onde vieram essas quatrocentas e quarenta e quatro views? Aqui fica interessante.
+>
+> Duzentas e trinta e nove vieram dos cinco vídeos que ainda saíram no começo desse período: o último vídeo longo e quatro Shorts que já estavam agendados.
+>
+> E as outras duzentas e cinco vieram de vídeos antigos. Vídeos que já estavam no canal havia semanas, que ninguém tocou, que não ganharam nenhuma ajuda.
 
-## BLOCO 6: Os vídeos antigos
+## BLOCO 6: Os vídeos antigos trabalharam sozinhos
 
 **Narração:**
-> PREENCHER COM OS NÚMEROS DA API.
+> Vamos olhar esses vídeos antigos mais de perto.
+>
+> O canal tinha cinquenta e dois vídeos antes da parada. Juntos, eles ganharam duzentas e cinco views em dezesseis dias.
+>
+> Só que essa conta não é dividida por igual. Um único vídeo fez oitenta dessas views sozinho. Quase quarenta por cento.
+>
+> É o vídeo dos quinze nichos chatos que pagam mais que entretenimento. O maior vídeo da história do canal, que já passou de novecentas visualizações.
+>
+> Repara no tema. Dinheiro. Uma pergunta que as pessoas continuam fazendo, com ou sem fim de ano. Por isso ele continua aparecendo.
+>
+> Em segundo lugar veio o dos seis truques de roteiro, com trinta e três views a mais. Depois, o dos comentários, com vinte.
+>
+> E os Shorts antigos? Quase nada. Juntos, eles ganharam dezenove views no período inteiro. Até o Short campeão do canal, o que diz que postar todo dia pode matar seu canal, ganhou só quatro.
+>
+> Isso mostra uma diferença enorme entre os dois formatos. O Short explode ou não explode nos primeiros dias, e depois praticamente para.
+>
+> Já o vídeo longo, quando o tema é bom, continua sendo achado. Mesmo com o canal parado. Mesmo no Natal.
 
-## BLOCO 7: O que mudou e o que não mudou
+## BLOCO 7: O último vídeo antes da parada
 
 **Narração:**
-> PREENCHER COM OS NÚMEROS DA API.
+> E tem mais um número que chamou atenção.
+>
+> O último vídeo longo antes da parada foi o do teste das trinta e seis horas. Aquele em que o canal mostrou os números de postar um vídeo a cada um dia e meio.
+>
+> Ele chegou a cento e quarenta e oito visualizações. Sozinho, sem nenhum vídeo novo depois pra puxar o canal.
+>
+> Pra comparar, o vídeo anterior a ele, o primeiro mostrando os números do experimento, está com vinte e oito.
+>
+> Entre todos os vídeos longos de dezembro, só um rendeu mais que ele: o de quantas vezes por semana postar, com cento e cinquenta e seis.
+>
+> Por quê? Uma hipótese é o título. Em vez de prometer uma dica, ele fazia uma pergunta que muita gente tem: postar muito vale a pena? E respondia com números reais.
+>
+> Então, se você juntar tudo, a parada mostrou três coisas.
+>
+> Primeiro, o canal não morreu. Os inscritos continuaram chegando.
+>
+> Segundo, quem segurou o canal foram os vídeos longos com tema forte, não os Shorts.
+>
+> E terceiro, o que mais importou não foi a quantidade de vídeos, foi o assunto de cada um.
 
-## BLOCO 8: A correção
+## BLOCO 8: O problema de verdade
 
 **Narração:**
-> PREENCHER (publicar o app OAuth, se feito).
+> Mas não dá pra fingir que foi tudo bem.
+>
+> Durante dezoito dias, o canal deixou de publicar sete vídeos longos e vários Shorts. Cada um deles era mais uma chance de um vídeo pegar, como pegou o dos nichos chatos.
+>
+> E o motivo foi um detalhe técnico que ninguém viu chegando. Não foi falta de ideia, nem de tempo, nem de dinheiro. Foi uma autorização de sete dias.
+>
+> A boa notícia é que existe solução. O Google deixa você tirar o aplicativo do modo teste e publicar ele. Aí a autorização para de vencer toda semana.
+>
+> Só que, de novo, quem precisa fazer isso é uma pessoa. Entrar no painel do Google, achar a tela certa e clicar em publicar.
+>
+> E é aí que mora a lição mais importante desse experimento até agora.
+>
+> Dá pra automatizar quase tudo num canal. O roteiro, a voz, a edição, a thumbnail, o agendamento. Mas sempre sobra um pedacinho que depende de alguém. Uma senha, um clique, uma permissão.
+>
+> E se ninguém sabe onde fica esse pedacinho, um dia ele trava tudo.
 
-## BLOCO 9: O que isso ensina
+## BLOCO 9: Fechamento
 
 **Narração:**
-> PREENCHER NO FIM.
+> Então, resumindo o que aconteceu.
+>
+> O canal feito com inteligência artificial ficou dezoito dias sem vídeo longo novo, porque a autorização do YouTube venceu e ninguém renovou.
+>
+> Nesse período, ele ganhou quatro inscritos e quatrocentas e quarenta e quatro visualizações. Quase metade delas veio de vídeos antigos, e quase quarenta por cento dessas veio de um único vídeo sobre dinheiro.
+>
+> Os Shorts antigos praticamente pararam. Os vídeos longos com tema forte continuaram trabalhando.
+>
+> Se você tem medo de parar de postar por alguns dias, os números deste canal mostram que o algoritmo não esquece de você tão rápido assim. O que segura o canal enquanto você está fora são os vídeos que você já fez. Então capricha no tema de cada um.
+>
+> E se você usa ferramentas pra automatizar o seu canal, faz uma lista dos pontos que ainda dependem de você. Senhas, autorizações, prazos. Porque é sempre ali que a máquina para.
+>
+> Este canal continua sendo um experimento, e a gente vai continuar mostrando todos os números, inclusive quando dão errado.
+>
+> Se você quer acompanhar o que acontece com um canal feito cem por cento com inteligência artificial, se inscreve. E me conta nos comentários: você já ficou um tempo sem postar? O que aconteceu com o seu canal?
