@@ -1,13 +1,23 @@
 """Leitura (só leitura) dos números públicos do canal e de canais do mesmo nicho, para a análise do canal."""
-# atualizado em 2026-12-14
+# atualizado em 2026-12-30 (se o acesso venceu, lê só números públicos com chave de API)
 import json, os, sys, urllib.parse, urllib.request, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from youtube import token, CANAL_CERTO
 
-T = token()
+try:
+    T = token()
+except SystemExit as e:
+    print("aviso:", e, "-> usando chave de API (só números públicos)")
+    T = None
+CHAVE = os.environ.get("YT_API_KEY") or os.environ.get("GEMINI_API_KEY")
 def api(path, **q):
+    if T is None:
+        if q.get("mine") == "true":
+            q.pop("mine"); q["id"] = CANAL_CERTO
+        q["key"] = CHAVE
     url = "https://www.googleapis.com/youtube/v3/" + path + "?" + urllib.parse.urlencode(q)
-    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"Authorization": f"Bearer {T}"}), timeout=60))
+    h = {"Authorization": f"Bearer {T}"} if T else {}
+    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=60))
 
 out = {}
 ch = api("channels", part="snippet,statistics,contentDetails,brandingSettings,status", mine="true")["items"][0]
