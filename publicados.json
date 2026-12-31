@@ -504,6 +504,15 @@
         "data": "2026-12-31",
         "sha256": "660acf1ed35e46f4efa7920713c3dcfe0286249c8cc39cc07d88ffa0ade236df",
         "agendado_para": "2027-01-01T12:00"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "SwC_K4FP9sI",
+        "url": "https://youtube.com/shorts/SwC_K4FP9sI",
+        "titulo": "A IA faz tudo neste canal. Menos um clique #shorts",
+        "data": "2026-12-31",
+        "sha256": "da066fbde854a77afaa174abed82fbd9b1894c6ae95b468330c17a29fcf97277",
+        "agendado_para": "2027-01-04T12:00"
       }
     }
   }
