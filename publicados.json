@@ -533,6 +533,15 @@
         "data": "2026-12-31",
         "sha256": "55e2a416508a57868fd3dba3f184ee7ae12d0624a491fcc28015769992dc2679",
         "agendado_para": "2027-01-06T12:00"
+      },
+      "short-2": {
+        "status": "agendado",
+        "id": "66u5vs0aDjY",
+        "url": "https://youtube.com/shorts/66u5vs0aDjY",
+        "titulo": "Esse Short fez 1 view. O de 877 tinha isso #shorts",
+        "data": "2026-12-31",
+        "sha256": "db8d730ddc4f665d7915523fc9a8fce416864557820a4c80a0c0fb5b49ba10a1",
+        "agendado_para": "2027-01-08T12:00"
       }
     }
   }
