@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "23a": dict(video="video-23-parada/video-23-final.mp4", palavras="motion/v23/palavras.json",
+                trechos=[(270.8, 302.64), (321.16, 335.38)], recorte="1440:860:240:14", capuz="motion/hf/v23/img/v34.jpg",  # "O canal tinha 52 vídeos..." ... "Mesmo no Natal."
+                musica="motion/hf/v23/out/batida.wav", musica_em=120.0,
+                manchete=("CANAL PARADO 16 DIAS.", "205 VIEWS SOZINHO"),
+                saida="video-23-parada/shorts/short-1.mp4"),
+    "23b": dict(video="video-23-parada/video-23-final.mp4", palavras="motion/v23/palavras.json",
+                trechos=[(0.0, 25.6), (438.74, 454.23)], recorte="1440:860:240:14", capuz="motion/hf/v23/img/v34.jpg",  # "Este canal é um experimento..." "Um clique." + "Dá pra automatizar quase tudo..."
+                musica="motion/hf/v23/out/batida.wav", musica_em=60.0,
+                manchete=("A IA FAZ TUDO.", "MENOS UM CLIQUE"),
+                saida="video-23-parada/shorts/short-2.mp4"),
     "22a": dict(video="video-22-36-horas/video-22-final.mp4", palavras="motion/v22/palavras.json",
                 trechos=[(214.29, 247.65)], recorte="1440:860:240:14", capuz="motion/hf/v22/img/v34.jpg",  # "Como isso é possível?" ... "de vez em quando um puxa tudo."
                 musica="motion/hf/v22/out/batida.wav", musica_em=120.0,
