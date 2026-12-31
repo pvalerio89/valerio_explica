@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "24a": dict(video="video-24-949-vs-6/video-24-final.mp4", palavras="motion/v24/palavras.json",
+                trechos=[(11.88, 28.9), (42.42, 52.1), (53.04, 63.2), (91.32, 97.4)], recorte="1440:860:240:14", capuz="motion/hf/v24/img/v34.jpg",  # "um vídeo fez 949... outro fez seis" + os dois lado a lado + "A diferença estava antes..."
+                musica="motion/hf/v24/out/batida.wav", musica_em=60.0,
+                manchete=("MESMA IA, MESMO CANAL.", "949 VIEWS CONTRA 6"),
+                saida="video-24-949-vs-6/shorts/short-1.mp4"),
+    "24b": dict(video="video-24-949-vs-6/video-24-final.mp4", palavras="motion/v24/palavras.json",
+                trechos=[(380.64, 394.3), (394.8, 406.95), (365.16, 378.7), (407.34, 412.4)], recorte="1440:860:240:14", capuz="motion/hf/v24/img/v34.jpg",  # Shorts de 1 view + por que + o campeão de 877 + padrão
+                musica="motion/hf/v24/out/batida.wav", musica_em=180.0,
+                manchete=("ESSE SHORT FEZ 1 VIEW.", "O DE 877 TINHA ISSO"),
+                saida="video-24-949-vs-6/shorts/short-2.mp4"),
     "23a": dict(video="video-23-parada/video-23-final.mp4", palavras="motion/v23/palavras.json",
                 trechos=[(270.8, 302.64), (321.16, 335.38)], recorte="1440:860:240:14", capuz="motion/hf/v23/img/v34.jpg",  # "O canal tinha 52 vídeos..." ... "Mesmo no Natal."
                 musica="motion/hf/v23/out/batida.wav", musica_em=120.0,
