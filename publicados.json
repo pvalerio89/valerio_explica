@@ -495,6 +495,15 @@
         "url": "https://youtu.be/nvRPWx_iEYM",
         "data": "2026-12-31",
         "sha256": "db1610ed04b2b13fd719a173d5e49f8836bc848b06afa55fc48f1ce49b64322d"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "wD_ORcDV7XQ",
+        "url": "https://youtube.com/shorts/wD_ORcDV7XQ",
+        "titulo": "O canal parou 16 dias e ganhou 205 views sozinho #shorts",
+        "data": "2026-12-31",
+        "sha256": "660acf1ed35e46f4efa7920713c3dcfe0286249c8cc39cc07d88ffa0ade236df",
+        "agendado_para": "2027-01-01T12:00"
       }
     }
   }
