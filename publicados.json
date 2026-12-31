@@ -514,6 +514,17 @@
         "sha256": "da066fbde854a77afaa174abed82fbd9b1894c6ae95b468330c17a29fcf97277",
         "agendado_para": "2027-01-04T12:00"
       }
+    },
+    "video-24-949-vs-6": {
+      "titulo": "Mesmo canal, mesma IA: um vídeo fez 949 views e outro fez 6. Por quê?",
+      "youtube": {
+        "status": "agendado",
+        "id": "fFDM45SkVfA",
+        "url": "https://youtu.be/fFDM45SkVfA",
+        "data": "2026-12-31",
+        "sha256": "fe996dfa97146c47a81f79ce03b72db44fe6ebd0cc318bb2baa289bfada0b9b2",
+        "agendado_para": "2027-01-02T12:00"
+      }
     }
   }
 }
