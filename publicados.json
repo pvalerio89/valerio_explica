@@ -486,6 +486,16 @@
         "sha256": "46ff419aab2ed29d482798933d86514f653c2d12e6841e681fa1f5caa977b491",
         "agendado_para": "2026-12-21T12:00"
       }
+    },
+    "video-23-parada": {
+      "titulo": "Nosso canal feito com IA parou 18 dias. Olha o que aconteceu com os números",
+      "youtube": {
+        "status": "publicado",
+        "id": "nvRPWx_iEYM",
+        "url": "https://youtu.be/nvRPWx_iEYM",
+        "data": "2026-12-31",
+        "sha256": "db1610ed04b2b13fd719a173d5e49f8836bc848b06afa55fc48f1ce49b64322d"
+      }
     }
   }
 }
