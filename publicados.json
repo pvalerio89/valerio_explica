@@ -524,6 +524,15 @@
         "data": "2026-12-31",
         "sha256": "fe996dfa97146c47a81f79ce03b72db44fe6ebd0cc318bb2baa289bfada0b9b2",
         "agendado_para": "2027-01-02T12:00"
+      },
+      "short-1": {
+        "status": "agendado",
+        "id": "bWjQoz2xp6g",
+        "url": "https://youtube.com/shorts/bWjQoz2xp6g",
+        "titulo": "Mesma IA, mesmo canal: 949 views contra 6 #shorts",
+        "data": "2026-12-31",
+        "sha256": "55e2a416508a57868fd3dba3f184ee7ae12d0624a491fcc28015769992dc2679",
+        "agendado_para": "2027-01-06T12:00"
       }
     }
   }
