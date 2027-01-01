@@ -1,0 +1,43 @@
+# Canal BR Curiosão: envia ao YouTube os Shorts de brcuriosao/fila.json (mp4 por URL; nada de vídeo no Git).
+# 1) Rode com "endereco" vazio: o resumo mostra o link (conta Google quizpalito -> escolher o canal BR Curiosão).
+# 2) A página final "não abre" (127.0.0.1): rode de novo colando o endereço inteiro. Nenhum token é salvo nem impresso.
+# Não envia de novo um título que já está no canal.
+name: BR Curiosão - Enviar ao YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      endereco:
+        description: "Endereço 127.0.0.1 depois do login (vazio = pegar o link)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: brcuriosao
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      ENDERECO: ${{ inputs.endereco }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Link de autorização
+        if: ${{ inputs.endereco == '' }}
+        run: |
+          { echo "### Abra e autorize com a conta do BR Curiosão"; echo; python brcuriosao/youtube_brcuriosao.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Enviar
+        if: ${{ inputs.endereco != '' }}
+        run: |
+          echo "::add-mask::$ENDERECO"
+          python brcuriosao/youtube_brcuriosao.py enviar "$ENDERECO" brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"
