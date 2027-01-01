@@ -16,7 +16,7 @@ import base64, datetime, glob, hashlib, hmac, json, os, re, sys, urllib.error, u
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRO = os.path.join(RAIZ, "publicados.json")
 API_UP = "https://www.googleapis.com/upload/youtube/v3"
-ESCOPOS = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"
+ESCOPOS = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly"
 REDIRECT = "http://127.0.0.1:8765"
 TAGS_FIXAS = ["youtube", "como crescer no youtube", "monetização", "dicas para youtubers", "valerio explica"]
 
@@ -28,6 +28,7 @@ def env(*nomes):
     return [os.environ[n] for n in nomes]
 
 
+CANAL_CERTO = "UCpt3lpOipp-lWumvdIUD9jg"
 TOKEN_ARQ = os.path.join(RAIZ, "automacao", "yt-token.enc")
 
 
@@ -86,7 +87,7 @@ def link():
     (cid,) = env("YT_CLIENT_ID")
     print("https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
         "client_id": cid, "redirect_uri": REDIRECT, "response_type": "code", "scope": ESCOPOS,
-        "access_type": "offline", "prompt": "consent", "state": "valerioexplica"}))
+        "access_type": "offline", "prompt": "consent select_account", "state": "valerioexplica"}))
 
 
 def trocar(endereco):
@@ -101,6 +102,11 @@ def trocar(endereco):
         sys.exit(f"ERRO na troca do código (HTTP {e.code}): {e.read().decode(errors='replace')[:300]}")
     if "refresh_token" not in r:
         sys.exit("O Google não devolveu o token de longa duração. Gere o link de novo e autorize outra vez.")
+    meu = json.load(urllib.request.urlopen(urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+        headers={"Authorization": f"Bearer {r['access_token']}"}), timeout=30)).get("items", [])
+    if [c["id"] for c in meu] != [CANAL_CERTO]:
+        sys.exit("PARADO: essa autorização é de OUTRO canal. Gere o link de novo e, na tela do Google, escolha o canal Valerio Explica. Nada foi guardado.")
     # repositório público: o token nunca aparece no log; vai cifrado para automacao/yt-token.enc
     open(TOKEN_ARQ, "w").write(cifrar(r["refresh_token"], cs) + "\n")
     print("OK: token novo guardado (cifrado) em automacao/yt-token.enc. Não precisa mexer nos Secrets.")
@@ -176,6 +182,12 @@ def enviar(pasta_arg, mp4, publico=False, agendar=None, short=None):
     meta = {"snippet": {"title": titulo, "description": descricao, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"}, "status": status}
     tk = token()
+    # trava: só envia se o token for do canal Valerio Explica (em 06/12 um token de outro canal fez os envios caírem lá)
+    meu = json.load(urllib.request.urlopen(urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/channels?part=id&mine=true",
+        headers={"Authorization": f"Bearer {tk}"}), timeout=30)).get("items", [])
+    if [c["id"] for c in meu] != [CANAL_CERTO]:
+        sys.exit("PARADO: o token do YouTube não é do canal Valerio Explica. Rode 'Autorizar YouTube' e escolha o canal certo. Nada foi enviado.")
     tam = os.path.getsize(mp4)
     req = urllib.request.Request(
         f"{API_UP}/videos?uploadType=resumable&part=snippet,status", data=json.dumps(meta).encode(),
