@@ -27,7 +27,7 @@ print(len(ids), "vídeos no canal;", len(agendados), "agendados")
 for it in agendados:
     if it["snippet"]["channelId"] != CERTO:
         continue
-    body = json.dumps({"id": it["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}).encode()
+    body = json.dumps({"id": it["id"], "status": {"privacyStatus": "private", "publishAt": None, "selfDeclaredMadeForKids": False}}).encode()
     out = json.load(urllib.request.urlopen(urllib.request.Request(
         "https://www.googleapis.com/youtube/v3/videos?part=status", data=body, headers=H, method="PUT"), timeout=30))
     print(it["id"], it["status"]["publishAt"], it["snippet"]["title"][:60], "->", out["status"]["privacyStatus"], out["status"].get("publishAt", "sem agendamento"))
