@@ -97,11 +97,19 @@ for n in sorted(rot):
         if i0 <= 2:
             i0, lo = 0, 0.08
         hi = t[j][0] if j < len(t) else dur - 0.1
+        # o vizinho da direita também pode estar mal posto (ex.: tempo 0 no começo do bloco): engole até caber
+        while j < len(t) and hi < lo + 0.12 * (j - i0 + 1):
+            j += 1
+            hi = t[j][0] if j < len(t) else dur - 0.1
         pesos = [max(2, len(a[k])) for k in range(i0, j)]
         P_, acc = sum(pesos), 0
         for k, pw in zip(range(i0, j), pesos):
             t[k] = (lo + (hi - lo) * acc / P_, lo + (hi - lo) * (acc + pw) / P_); acc += pw
         i = j
+    # garante ordem: nenhuma palavra começa antes da anterior nem termina antes de começar
+    for k in range(len(t)):
+        a0 = max(t[k][0], t[k - 1][1] if k else 0.0)
+        t[k] = (a0, max(t[k][1], a0 + 0.04))
     casadas = sum(1 for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks() for _ in range(blk.size))
     print(f"bloco {n}: {dur:.1f} s, {len(sw)} palavras, {casadas} casadas")
     fr = []
