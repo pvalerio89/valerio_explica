@@ -26,7 +26,6 @@ jobs:
     env:
       YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-      ENDERECO: ${{ inputs.endereco }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,5 +38,5 @@ jobs:
       - name: Enviar
         if: ${{ inputs.endereco != '' }}
         run: |
-          echo "::add-mask::$ENDERECO"
-          python brcuriosao/youtube_brcuriosao.py enviar "$ENDERECO" brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"
+          # O endereço é lido do evento (não vai para env nem para o log).
+          python brcuriosao/youtube_brcuriosao.py enviar evento brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"

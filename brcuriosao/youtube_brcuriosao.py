@@ -29,6 +29,8 @@ def link():
 
 
 def acesso(endereco):
+    if endereco == "evento":
+        endereco = json.load(open(os.environ["GITHUB_EVENT_PATH"]))["inputs"]["endereco"]
     cid, cs = env("YT_CLIENT_ID", "YT_CLIENT_SECRET")
     q = urllib.parse.parse_qs(urllib.parse.urlparse(endereco.strip()).query)
     code = (q.get("code") or [endereco.strip()])[0]
