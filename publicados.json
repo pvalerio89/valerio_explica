@@ -543,6 +543,17 @@
         "sha256": "db8d730ddc4f665d7915523fc9a8fce416864557820a4c80a0c0fb5b49ba10a1",
         "agendado_para": "2027-01-08T12:00"
       }
+    },
+    "video-25-mil-inscritos": {
+      "titulo": "Fizemos as contas: nesse ritmo, nosso canal feito com IA só monetiza em 2030",
+      "youtube": {
+        "status": "agendado",
+        "id": "fWua3BXlhJU",
+        "url": "https://youtu.be/fWua3BXlhJU",
+        "data": "2027-01-01",
+        "sha256": "20aac9d6c138bc22a127f1d7ade543e57b739a4504a3ccb4135e407aab3100b9",
+        "agendado_para": "2027-01-05T12:00"
+      }
     }
   }
 }
