@@ -57,6 +57,16 @@ SHORTS = {
                manchete=("PARE DE OLHAR", "ESSES 3 NÚMEROS"),
                saida="video-08-numeros-do-studio/shorts/short-2.mp4"),
     # vídeo 11 (estilo dinâmico, 5 negócios com um canal)
+    "25a": dict(video="video-25-mil-inscritos/video-25-final.mp4", palavras="motion/v25/palavras.json",
+                trechos=[(164.91, 175.57), (182.59, 215.83), (228.93, 235.19)], recorte="1440:860:240:14", capuz="motion/hf/v25/img/v34.jpg",  # as 4.000 horas: conta generosa, 414 horas, "ele não chega"
+                musica="motion/hf/v25/out/batida.wav", musica_em=60.0,
+                manchete=("NEM ASSISTINDO TUDO.", "414 HORAS EM 64 DIAS"),
+                saida="video-25-mil-inscritos/shorts/short-1.mp4"),
+    "25b": dict(video="video-25-mil-inscritos/video-25-final.mp4", palavras="motion/v25/palavras.json",
+                trechos=[(83.99, 94.71), (283.64, 291.23), (321.08, 355.32)], recorte="1440:860:240:14", capuz="motion/hf/v25/img/v34.jpg",  # produzir não é o problema + volume não fecha a conta + vídeos acima da média
+                musica="motion/hf/v25/out/batida.wav", musica_em=180.0,
+                manchete=("POSTAMOS 58 VÍDEOS.", "E A CONTA NÃO FECHOU"),
+                saida="video-25-mil-inscritos/shorts/short-2.mp4"),
     "24a": dict(video="video-24-949-vs-6/video-24-final.mp4", palavras="motion/v24/palavras.json",
                 trechos=[(11.88, 28.9), (42.42, 52.1), (53.04, 63.2), (91.32, 97.4)], recorte="1440:860:240:14", capuz="motion/hf/v24/img/v34.jpg",  # "um vídeo fez 949... outro fez seis" + os dois lado a lado + "A diferença estava antes..."
                 musica="motion/hf/v24/out/batida.wav", musica_em=60.0,
