@@ -78,3 +78,4 @@ out["nicho_canais"] = cs
 os.makedirs("saida", exist_ok=True)
 json.dump(out, open("saida/estatisticas.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("OK", len(vids), "videos do canal;", len(vr), "videos do nicho;", len(cs), "canais")
+# leitura 2027-01-01 (despedida)
