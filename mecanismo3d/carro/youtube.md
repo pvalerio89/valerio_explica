@@ -1,0 +1,12 @@
+TÍTULO:
+Quem inventou o carro? Como funcionava o primeiro automóvel, em 3D #shorts
+
+DESCRIÇÃO:
+Como o carro foi inventado, do jeito que um engenheiro explica, em 3D. Em 1769, o francês Nicolas-Joseph Cugnot construiu o fardier à vapeur, um trator de artilharia de três rodas: caldeira pendurada na frente, dois cilindros empurrando a roda dianteira por catracas, cerca de 2,5 t, uns 4 km/h e uma parada a cada 15 minutos para refazer o vapor (o original está no Musée des Arts et Métiers, em Paris). Em 1876, Nicolaus Otto fez rodar o motor de quatro tempos (admissão, compressão, explosão e escape). Karl Benz fez desse ciclo um motor leve para um veículo e pediu, em 29/01/1886, a patente DRP 37435, "veículo movido a motor a gás". O Patent-Motorwagen tinha um cilindro deitado de 954 cm³ (90 × 150 mm), 0,75 cv a 400 rpm, volante horizontal (para o efeito giroscópio não atrapalhar nas curvas), carburador de superfície com ligroína, ignição por bobina de alta tensão e vela, refrigeração por evaporação, correia que passava da polia solta para a fixa (não havia embreagem), diferencial e duas correntes, chassi de tubos de aço, cerca de 265 kg e 16 km/h. No mesmo ano, Daimler e Maybach puseram um motor numa carruagem de quatro rodas. Em agosto de 1888, Bertha Benz fez a primeira viagem longa, com os dois filhos, de Mannheim a Pforzheim (~100 km): comprou ligroína na farmácia de Wiesloch (o primeiro posto de combustível), desentupiu o cano com um grampo de chapéu, isolou um fio com a liga da meia e um sapateiro pôs couro no freio. Em 1913, a linha de montagem móvel da Ford levou a montagem do chassi do Modelo T de 12h30 para 93 minutos. E em 1891 a família de Santos Dumont trouxe ao Brasil um Peugeot, o primeiro carro a rodar no país.
+
+Fontes: Mercedes-Benz Group (história 1885–1886); DPMA (Bertha Benz); Motor1 Alemanha (ficha técnica do Patent-Motorwagen); Wikipedia (Benz Patent-Motorwagen, Nicolas-Joseph Cugnot); ETHW (Cugnot's Fardier); Technik Museum Speyer (motor de Otto, patente DRP 532); History.com e The Henry Ford (linha de montagem); AutoPapo (Santos Dumont e o Peugeot de 1891).
+
+#carro #historia #engenharia #benz #3d #mecanismo3d #shorts
+
+TAGS: quem inventou o carro, primeiro carro, karl benz, bertha benz, motor de quatro tempos, cugnot, história do carro, engenharia, como funciona, ford modelo t, 3d, mecanismo 3d
+CATEGORIA: Educação (27) · Não é conteúdo para crianças · Público
