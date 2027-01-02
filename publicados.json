@@ -572,6 +572,16 @@
         "sha256": "b9860587ed057bc4b6274d6421eef636a88586b34f00f6324e5a60e35fc4d8d4",
         "agendado_para": "2027-01-13T12:00"
       }
+    },
+    "video-26-despedida": {
+      "titulo": "Vamos parar com o nosso canal feito com IA. Os números não deixaram escolha",
+      "youtube": {
+        "status": "publicado",
+        "id": "S0V_9lAVmxs",
+        "url": "https://youtu.be/S0V_9lAVmxs",
+        "data": "2027-01-02",
+        "sha256": "b5978721dd23300cfd349fae0cb8b3190265c91717bc04dc7693a206ff356776"
+      }
     }
   }
 }
