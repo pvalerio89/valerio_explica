@@ -1,19 +1,25 @@
 # Canal BR Curiosão: envia ao YouTube os Shorts de brcuriosao/fila.json (mp4 por URL; nada de vídeo no Git).
-# 1) Rode com "endereco" vazio: o resumo mostra o link (conta Google quizpalito -> escolher o canal BR Curiosão).
-# 2) A página final "não abre" (127.0.0.1): rode de novo colando o endereço inteiro. Nenhum token é salvo nem impresso.
-# Não envia de novo um título que já está no canal.
+# Autorizar UMA vez (acao=link, depois acao=autorizar colando o endereço 127.0.0.1): o acesso fica
+# cifrado em brcuriosao/acesso.enc (chave tirada do Secret YT_CLIENT_SECRET). Depois, acao=enviar roda sozinho.
+# Nenhum token é impresso. Não envia de novo um título que já está no canal.
 name: BR Curiosão - Enviar ao YouTube
 
 on:
   workflow_dispatch:
     inputs:
+      acao:
+        description: "enviar = posta a fila; link = pega o link de autorização; autorizar = cola o endereço abaixo"
+        required: true
+        default: enviar
+        type: choice
+        options: [enviar, link, autorizar]
       endereco:
-        description: "Endereço 127.0.0.1 depois do login (vazio = pegar o link)"
+        description: "Só para autorizar: endereço 127.0.0.1 depois do login"
         required: false
         type: string
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: brcuriosao
@@ -31,12 +37,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install -q cryptography
       - name: Link de autorização
-        if: ${{ inputs.endereco == '' }}
+        if: ${{ inputs.acao == 'link' }}
         run: |
           { echo "### Abra e autorize com a conta do BR Curiosão"; echo; python brcuriosao/youtube_brcuriosao.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Enviar
-        if: ${{ inputs.endereco != '' }}
+      - name: Guardar acesso (cifrado)
+        if: ${{ inputs.acao == 'autorizar' }}
         run: |
           # O endereço é lido do evento (não vai para env nem para o log).
-          python brcuriosao/youtube_brcuriosao.py enviar evento brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"
+          python brcuriosao/youtube_brcuriosao.py guardar evento | tee -a "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add brcuriosao/acesso.enc
+          git commit -m "BR Curiosão: acesso ao YouTube renovado (cifrado)"
+          git pull --rebase origin "refs/heads/$GITHUB_REF_NAME"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+      - name: Enviar a fila
+        if: ${{ inputs.acao == 'enviar' }}
+        run: |
+          python brcuriosao/youtube_brcuriosao.py enviar token brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"
