@@ -1,14 +1,20 @@
 # Canal BR Curiosão: envia ao YouTube os Shorts de brcuriosao/fila.json (mp4 por URL; nada de vídeo no Git).
-# 1) Rode com "endereco" vazio: o resumo mostra o link (conta Google quizpalito -> escolher o canal BR Curiosão).
-# 2) A página final "não abre" (127.0.0.1): rode de novo colando o endereço inteiro. Nenhum token é salvo nem impresso.
-# Não envia de novo um título que já está no canal.
+# Autorizar UMA vez (acao=link, depois acao=autorizar colando o endereço 127.0.0.1): o acesso vai direto
+# para o Secret YT_BRC_REFRESH_TOKEN (gravado com o Secret BRC_PAT). Depois, acao=enviar roda sozinho.
+# Nenhum token é impresso. Não envia de novo um título que já está no canal.
 name: BR Curiosão - Enviar ao YouTube
 
 on:
   workflow_dispatch:
     inputs:
+      acao:
+        description: "enviar = posta a fila; link = pega o link de autorização; autorizar = cola o endereço abaixo"
+        required: true
+        default: enviar
+        type: choice
+        options: [enviar, link, autorizar]
       endereco:
-        description: "Endereço 127.0.0.1 depois do login (vazio = pegar o link)"
+        description: "Só para autorizar: endereço 127.0.0.1 depois do login"
         required: false
         type: string
 
@@ -26,17 +32,24 @@ jobs:
     env:
       YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_BRC_REFRESH_TOKEN: ${{ secrets.YT_BRC_REFRESH_TOKEN }}
+      BRC_PAT: ${{ secrets.BRC_PAT }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install -q pynacl
       - name: Link de autorização
-        if: ${{ inputs.endereco == '' }}
+        if: ${{ inputs.acao == 'link' }}
         run: |
           { echo "### Abra e autorize com a conta do BR Curiosão"; echo; python brcuriosao/youtube_brcuriosao.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Enviar
-        if: ${{ inputs.endereco != '' }}
+      - name: Guardar acesso no Secret
+        if: ${{ inputs.acao == 'autorizar' }}
         run: |
           # O endereço é lido do evento (não vai para env nem para o log).
-          python brcuriosao/youtube_brcuriosao.py enviar evento brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"
+          python brcuriosao/youtube_brcuriosao.py guardar evento | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Enviar a fila
+        if: ${{ inputs.acao == 'enviar' }}
+        run: |
+          python brcuriosao/youtube_brcuriosao.py enviar token brcuriosao/fila.json | tee -a "$GITHUB_STEP_SUMMARY"
