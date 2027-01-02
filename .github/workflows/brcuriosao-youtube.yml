@@ -1,6 +1,6 @@
 # Canal BR Curiosão: envia ao YouTube os Shorts de brcuriosao/fila.json (mp4 por URL; nada de vídeo no Git).
-# Autorizar UMA vez (acao=link, depois acao=autorizar colando o endereço 127.0.0.1): o acesso fica
-# cifrado em brcuriosao/acesso.enc (chave tirada do Secret YT_CLIENT_SECRET). Depois, acao=enviar roda sozinho.
+# Autorizar UMA vez (acao=link, depois acao=autorizar colando o endereço 127.0.0.1): o acesso vai direto
+# para o Secret YT_BRC_REFRESH_TOKEN (gravado com o Secret BRC_PAT). Depois, acao=enviar roda sozinho.
 # Nenhum token é impresso. Não envia de novo um título que já está no canal.
 name: BR Curiosão - Enviar ao YouTube
 
@@ -19,7 +19,7 @@ on:
         type: string
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: brcuriosao
@@ -32,27 +32,23 @@ jobs:
     env:
       YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_BRC_REFRESH_TOKEN: ${{ secrets.YT_BRC_REFRESH_TOKEN }}
+      BRC_PAT: ${{ secrets.BRC_PAT }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q cryptography
+      - run: pip install -q pynacl
       - name: Link de autorização
         if: ${{ inputs.acao == 'link' }}
         run: |
           { echo "### Abra e autorize com a conta do BR Curiosão"; echo; python brcuriosao/youtube_brcuriosao.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Guardar acesso (cifrado)
+      - name: Guardar acesso no Secret
         if: ${{ inputs.acao == 'autorizar' }}
         run: |
           # O endereço é lido do evento (não vai para env nem para o log).
           python brcuriosao/youtube_brcuriosao.py guardar evento | tee -a "$GITHUB_STEP_SUMMARY"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add brcuriosao/acesso.enc
-          git commit -m "BR Curiosão: acesso ao YouTube renovado (cifrado)"
-          git pull --rebase origin "refs/heads/$GITHUB_REF_NAME"
-          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
       - name: Enviar a fila
         if: ${{ inputs.acao == 'enviar' }}
         run: |
